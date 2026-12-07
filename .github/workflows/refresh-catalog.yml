@@ -17,8 +17,8 @@ concurrency:
 jobs:
   catalog:
     runs-on: ubuntu-latest
-    # The store search takes about 250 slow pages at 1.5 s apart.
-    timeout-minutes: 75
+    # The store search is about 250 pages, 1.5 s apart: ~10 minutes, plus SteamSpy retries.
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6

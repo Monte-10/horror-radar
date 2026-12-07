@@ -53,8 +53,8 @@ def cmd_catalog(args) -> int:
         store_rows = list(steam_store.crawl(client, max_pages=args.max_pages, log=log))
         log(f"store search: {len(store_rows)} rows")
         try:
-            spy_rows = steamspy.fetch_tag(client, "Horror")
-            log(f"steamspy: {len(spy_rows)} games tagged Horror")
+            spy_rows = steamspy.fetch_tags(client, rules.steamspy_tags, log=log)
+            log(f"steamspy: {len(spy_rows)} games across {len(rules.steamspy_tags)} tags")
         except Exception as e:
             # SteamSpy is the cross-check, not the source: note it and carry on.
             log(f"warning: SteamSpy unavailable ({e}); building without the cross-check")

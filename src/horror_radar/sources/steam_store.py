@@ -42,7 +42,7 @@ def search_params(start: int, count: int = PAGE_SIZE) -> dict:
         "infinite": 1,
         "start": start,
         "count": count,
-        "sort_by": "_ASC",
+        "sort_by": "Name_ASC",  # a stable order: relevance reshuffles between pages
         "ignore_preferences": 1,
         "cc": "us",
         "l": "english",

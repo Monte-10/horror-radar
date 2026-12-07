@@ -131,3 +131,29 @@ def test_steamspy_empty_answer_means_unavailable():
 
     with pytest.raises(ValueError, match="no games"):
         steamspy.fetch_tag(Throttled(), wait=0)
+
+
+def test_steamspy_union_survives_one_empty_tag(monkeypatch):
+    monkeypatch.setattr(steamspy.time, "sleep", lambda s: None)
+
+    class OneTagThrottled:
+        def get_json(self, url, params=None, accept=(200,)):
+            if params["tag"] == "Horror":
+                return {}
+            return {"1": {"name": "A"}, "2": {"name": "B"}}
+
+    rows = steamspy.fetch_tags(
+        OneTagThrottled(), ["Horror", "Survival Horror", "Lovecraftian"], log=lambda m: None
+    )
+    assert sorted(r.appid for r in rows) == [1, 2]
+
+
+def test_steamspy_union_fails_when_every_tag_is_empty(monkeypatch):
+    monkeypatch.setattr(steamspy.time, "sleep", lambda s: None)
+
+    class Down:
+        def get_json(self, url, params=None, accept=(200,)):
+            return {}
+
+    with pytest.raises(ValueError, match="any horror tag"):
+        steamspy.fetch_tags(Down(), ["Horror", "Lovecraftian"], log=lambda m: None)

@@ -9,6 +9,9 @@ horror_tag_ids = [
     7432,  # Lovecraftian
 ]
 
+# The same tags by name, for the SteamSpy cross-check.
+steamspy_tags = ["Horror", "Psychological Horror", "Survival Horror", "Lovecraftian"]
+
 # The store shows each game's 7 most-voted tags in vote order (rank 1 = most votes).
 # A horror tag must sit at this rank or better; lower means horror is marginal to the game.
 max_horror_rank = 5

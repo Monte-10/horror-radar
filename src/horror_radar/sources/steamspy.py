@@ -54,3 +54,24 @@ def fetch_tag(client, tag: str = "Horror", attempts: int = 2, wait: float = 65.0
         if attempt + 1 < attempts:
             time.sleep(wait)
     raise ValueError(f"SteamSpy returned no games for tag {tag!r} after {attempts} attempts")
+
+
+def fetch_tags(client, tags: list[str], log=print) -> list[SpyRow]:
+    """Union of several tags. One tag answering {} is common (on 2026-12-07 "Horror" did while
+    "Survival Horror" did not), so only all of them failing counts as SteamSpy being down."""
+    merged: dict[int, SpyRow] = {}
+    failures = []
+    for i, tag in enumerate(tags):
+        try:
+            rows = fetch_tag(client, tag, attempts=1 if i else 2)
+        except Exception as e:
+            failures.append(f"{tag}: {e}")
+            continue
+        log(f"steamspy: {len(rows)} games tagged {tag}")
+        for r in rows:
+            merged.setdefault(r.appid, r)
+    for f in failures:
+        log(f"warning: steamspy {f}")
+    if not merged:
+        raise ValueError("SteamSpy returned no games for any horror tag")
+    return list(merged.values())

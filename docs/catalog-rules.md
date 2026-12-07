@@ -1,6 +1,6 @@
 # Catalog rules
 
-Steam has about 25,000 games carrying the Horror tag. Most are tiny, unreleased, or games where
+Steam has about 24,600 games carrying the Horror tag. Most are tiny, unreleased, or games where
 horror is a side flavour (a battle royale with a zombie mode). The catalog is the subset worth
 polling every 6 hours. The rules live in [`config/catalog.toml`](../config/catalog.toml) and the
 code that applies them in [`src/horror_radar/catalog.py`](../src/horror_radar/catalog.py).
@@ -11,7 +11,7 @@ code that applies them in [`src/horror_radar/catalog.py`](../src/horror_radar/ca
    `infinite=1` flavour returns the store's own HTML rows. Each row has the appid, the name,
    the release date, the review summary and the game's **7 most-voted tags in vote order**.
    Category 998 already leaves out DLC, soundtracks, demos, videos and software.
-2. **SteamSpy, tag Horror** (`request=tag&tag=Horror`). About 500 games with owners estimates
+2. **SteamSpy, the same four horror tags** (`request=tag&tag=...`, merged). Several hundred games with owners estimates
    and all-language review totals. It is noisy (PUBG and Apex Legends come first), so it never
    adds a game by itself. It is a cross-check: the catalog records `in_steamspy`, and SteamSpy
    games the store rules turned away are listed in `data/catalog_excluded.csv` so you can see
@@ -39,8 +39,11 @@ without reaching it. `first_seen` keeps the date a game first entered the catalo
 
 ### Choices worth challenging
 
-- **Tag rank 5 of 7.** Rank 3 drops games like *Resident Evil Requiem*, where the community
-  votes Survival Horror third behind Action. Rank 7 lets in shooters with a zombie mode.
+- **Tag rank 5 of 7.** On the 2026-12-07 crawl, rank 5 still keeps *Inscryption* (Horror
+  5th) and *Buckshot Roulette* (Horror 4th), and rank 6 or 7 is where *Resident Evil 5*,
+  *The Last of Us Part II*, *Darkest Dungeon* and *Dead Island 2* sit: horror-flavoured, not
+  horror games. Among released games with 50+ reviews, moving the limit from 5 to 7 adds about
+  550 games; moving it to 3 drops about 800.
 - **Review floor of 50.** The store count is the one the store shows to an English-language
   visitor, not the all-language total (see the README). 50 there means a few hundred sales.
 - **60-day window.** Indie horror breakouts (a streamer picks it up, it spreads) tend to happen

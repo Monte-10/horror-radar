@@ -25,6 +25,7 @@ class Rules:
     min_reviews: int
     new_release_days: int
     name_deny_patterns: tuple[re.Pattern, ...] = field(default_factory=tuple)
+    steamspy_tags: tuple[str, ...] = ("Horror",)
 
     @classmethod
     def load(cls, path: Path) -> Rules:
@@ -35,6 +36,7 @@ class Rules:
             min_reviews=int(raw["min_reviews"]),
             new_release_days=int(raw["new_release_days"]),
             name_deny_patterns=tuple(re.compile(p, re.I) for p in raw["name_deny_patterns"]),
+            steamspy_tags=tuple(raw.get("steamspy_tags", ["Horror"])),
         )
 
 

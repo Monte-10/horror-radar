@@ -22,7 +22,7 @@ This is phase 1 of 4:
  daily 03:41 UTC   refresh-catalog                   every 6 h   collect-players
  ┌─────────────────────────────────────────┐         ┌──────────────────────────────────┐
  │ Steam store search, tag Horror, games   │         │ data/catalog.csv                 │
- │ SteamSpy tag Horror (cross-check)       │         │   → GetNumberOfCurrentPlayers    │
+ │ SteamSpy horror tags (cross-check)      │         │   → GetNumberOfCurrentPlayers    │
  │   → rules (docs/catalog-rules.md)       │         │     for each game                │
  │   → data/catalog.csv                    │ ──────► │   → data/players/dt=…/HHMM.parquet│
  │   → data/reviews/dt=….parquet           │         │   → data/runs.csv                │
@@ -30,7 +30,7 @@ This is phase 1 of 4:
         both commit data/ to main; a failed or thin run opens a GitHub issue
 ```
 
-**Catalog.** About 25,000 Steam games carry the Horror tag. The catalog keeps the released
+**Catalog.** About 24,600 Steam games carry the Horror tag. The catalog keeps the released
 games whose top-voted store tags put horror in the first 5, that have at least 50 store reviews
 or came out in the last 60 days, minus demos, soundtracks, bundles and a manual deny list.
 Every decision is recorded with the rule that made it. The rules, their order and the
@@ -87,7 +87,7 @@ Needs [uv](https://docs.astral.sh/uv/) and Python 3.13 (uv installs it).
 uv sync
 uv run pytest -q
 uv run horror-radar catalog --max-pages 2   # try the store crawl; writes nothing
-uv run horror-radar catalog                 # full rebuild, ~25 minutes (about 250 store pages)
+uv run horror-radar catalog                 # full rebuild, ~10 minutes (about 250 store pages)
 uv run horror-radar players --limit 50      # first 50 catalog games
 uv run horror-radar players                 # every catalog game, a few minutes
 ```
@@ -99,8 +99,8 @@ uv run horror-radar players                 # every catalog game, a few minutes
   API key and within the [Steam Web API Terms of Use](https://steamcommunity.com/dev/apiterms).
   This project is not affiliated with or endorsed by Valve. Steam and the game names are
   trademarks of their owners.
-- **SteamSpy** ([steamspy.com](https://steamspy.com/), by Sergey Galyonkin): the Horror tag
-  list, owners estimates and all-language review counts. Data from SteamSpy.
+- **SteamSpy** ([steamspy.com](https://steamspy.com/), by Sergey Galyonkin): the lists for
+  the four horror tags, owners estimates and all-language review counts. Data from SteamSpy.
 
 ## Limits and caveats
 
@@ -119,7 +119,10 @@ uv run horror-radar players                 # every catalog game, a few minutes
   to the store home page when this was built, so it is not used.
 - **Player counts are instantaneous.** A snapshot every 6 hours misses intraday peaks; a game
   that peaks between snapshots looks smaller than it is.
-- **SteamSpy is noisy and lags.** It is only a cross-check, never a source of catalog entries.
+- **SteamSpy is noisy, lags and is flaky.** It is only a cross-check, never a source of
+  catalog entries. On 2026-12-07 its `Horror` tag list answered `{}` for hours while the
+  other horror tags answered normally, so the four tags are fetched separately and merged,
+  and the catalog is still built (without the cross-check) if all of them come back empty.
 
 ### Scheduled workflows stop after 60 days without activity
 
