@@ -1,0 +1,136 @@
+# horror-radar
+
+Tracks Steam horror games every 6 hours to spot the ones taking off before anyone covers them.
+
+A scheduled GitHub Actions workflow polls the current player count of every game in a curated
+horror catalog and commits the numbers to this repository (the
+[git-scraping](https://simonwillison.net/2020/Oct/9/git-scraping/) pattern). The history is
+plain Parquet and CSV, queryable with DuckDB, and costs nothing to run.
+
+This is phase 1 of 4:
+
+1. **Catalog and collection** (this): which games count as horror, players every 6 h, review
+   counts daily, alerts when a run breaks.
+2. Detect games rising against their own baseline, with a minimum-players floor, backtested on
+   known indie horror breakouts.
+3. Cross-check YouTube coverage, to rank games that are rising and barely covered.
+4. A local agent with tools over this data, evals, and a weekly report.
+
+## How it works
+
+```
+ daily 03:41 UTC   refresh-catalog                   every 6 h   collect-players
+ ┌─────────────────────────────────────────┐         ┌──────────────────────────────────┐
+ │ Steam store search, tag Horror, games   │         │ data/catalog.csv                 │
+ │ SteamSpy tag Horror (cross-check)       │         │   → GetNumberOfCurrentPlayers    │
+ │   → rules (docs/catalog-rules.md)       │         │     for each game                │
+ │   → data/catalog.csv                    │ ──────► │   → data/players/dt=…/HHMM.parquet│
+ │   → data/reviews/dt=….parquet           │         │   → data/runs.csv                │
+ └─────────────────────────────────────────┘         └──────────────────────────────────┘
+        both commit data/ to main; a failed or thin run opens a GitHub issue
+```
+
+**Catalog.** About 25,000 Steam games carry the Horror tag. The catalog keeps the released
+games whose top-voted store tags put horror in the first 5, that have at least 50 store reviews
+or came out in the last 60 days, minus demos, soundtracks, bundles and a manual deny list.
+Every decision is recorded with the rule that made it. The rules, their order and the
+reasoning are in [docs/catalog-rules.md](docs/catalog-rules.md); the manual overrides are
+[config/allowlist.csv](config/allowlist.csv) and [config/denylist.csv](config/denylist.csv).
+
+**Players.** Every 6 hours, one call per catalog game to the Steam Web API. Each run writes
+one new Parquet file and never rewrites an old one, so git stores each snapshot once.
+
+**Reviews.** Once a day, the review count and percentage shown in the store search results,
+plus SteamSpy's all-language positive and negative counts for the games SteamSpy knows.
+
+**Alerts.** A run fails, and opens (or comments on) a GitHub issue labelled
+`collector-alert`, when more than 10% of the requests fail, when fewer than 70% of the usual
+number of games answer (compared with the median of the previous 8 runs), or when a catalog
+rebuild would shrink the catalog by more than 30%. In that last case the old catalog is kept.
+Whatever was collected is committed before the run fails.
+
+## Data
+
+| Path | What | Written |
+|------|------|---------|
+| `data/catalog.csv` | the games tracked, with the rule that let each in | daily |
+| `data/catalog_excluded.csv` | notable games left out, with the rule that left them out | daily |
+| `data/catalog_summary.json` | counts per rule for the last build | daily |
+| `data/tags.csv` | Steam tag id to name | daily |
+| `data/reviews/dt=YYYY-MM-DD.parquet` | `appid, reviews_total, reviews_pct_positive, steamspy_positive, steamspy_negative` | daily |
+| `data/players/dt=YYYY-MM-DD/HHMM.parquet` | `ts, appid, players` (`players` is null when Steam has no count) | every 6 h |
+| `data/runs.csv` | one line per run: expected, answered, no data, failed, seconds | every run |
+
+Query it with the built-in DuckDB views (`catalog`, `players`, `reviews`, `runs`):
+
+```bash
+uv run horror-radar query "
+  SELECT c.name, p.players
+  FROM players p JOIN catalog c USING (appid)
+  WHERE p.ts = (SELECT max(ts) FROM players)
+  ORDER BY p.players DESC LIMIT 20"
+```
+
+Or straight from DuckDB, without this package:
+
+```sql
+SELECT appid, ts, players
+FROM read_parquet('data/players/*/*.parquet', hive_partitioning = true)
+WHERE appid = 739630 ORDER BY ts;
+```
+
+## Run it locally
+
+Needs [uv](https://docs.astral.sh/uv/) and Python 3.13 (uv installs it).
+
+```bash
+uv sync
+uv run pytest -q
+uv run horror-radar catalog --max-pages 2   # try the store crawl; writes nothing
+uv run horror-radar catalog                 # full rebuild, ~25 minutes (about 250 store pages)
+uv run horror-radar players --limit 50      # first 50 catalog games
+uv run horror-radar players                 # every catalog game, a few minutes
+```
+
+## Sources and attribution
+
+- **Steam** (Valve Corporation): store search results and the Steam Web API
+  `ISteamUserStats/GetNumberOfCurrentPlayers` and `IStoreService/GetTagList`. Used without an
+  API key and within the [Steam Web API Terms of Use](https://steamcommunity.com/dev/apiterms).
+  This project is not affiliated with or endorsed by Valve. Steam and the game names are
+  trademarks of their owners.
+- **SteamSpy** ([steamspy.com](https://steamspy.com/), by Sergey Galyonkin): the Horror tag
+  list, owners estimates and all-language review counts. Data from SteamSpy.
+
+## Limits and caveats
+
+- **Request budget.** The Steam Web API allows 100,000 calls a day; four runs over a catalog
+  of a few thousand games use well under a fifth of that. The client keeps at least 1.5 s
+  between store requests and 1.1 s between SteamSpy requests (SteamSpy asks for at most one
+  per second), retries 429 and 5xx with exponential backoff and jitter, and sends a
+  `User-Agent` that points back to this repository.
+- **The store search is not a documented API.** Its HTML can change without notice. The tests
+  pin the parser to real rows in `tests/fixtures/`, and the catalog guard refuses a rebuild
+  that loses more than 30% of the games.
+- **Review counts are language-filtered.** The store search shows the count for the store's
+  English-language view, not the all-language total: *Dead by Daylight* showed 267,142 there
+  against roughly 684,000 in SteamSpy on 2026-12-07. Fine for growth, wrong as an absolute.
+  The per-game `appreviews` endpoint, which gives all-language totals, redirected every request
+  to the store home page when this was built, so it is not used.
+- **Player counts are instantaneous.** A snapshot every 6 hours misses intraday peaks; a game
+  that peaks between snapshots looks smaller than it is.
+- **SteamSpy is noisy and lags.** It is only a cross-check, never a source of catalog entries.
+
+### Scheduled workflows stop after 60 days without activity
+
+GitHub disables scheduled workflows in a public repository after 60 days with no repository
+activity. The collectors commit data several times a day, which should count as activity, but
+if the repository ever goes quiet (for example, because the collectors broke and nobody fixed
+them), the schedules stop silently. To restart them, open the **Actions** tab, pick the
+workflow and select **Enable workflow**, or run it once with **Run workflow** (both workflows
+accept `workflow_dispatch`).
+
+## License
+
+Code under the [MIT License](LICENSE). The collected data comes from Steam and SteamSpy and
+stays subject to their terms.

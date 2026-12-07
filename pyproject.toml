@@ -1,0 +1,34 @@
+[project]
+name = "horror-radar"
+version = "0.1.0"
+description = "Tracks Steam horror games every 6 hours to spot the ones taking off before anyone covers them."
+license = "MIT"
+readme = "README.md"
+authors = [{ name = "Monte-10" }]
+requires-python = ">=3.13"
+dependencies = [
+    "duckdb>=1.1",
+    "httpx>=0.28.1",
+]
+
+[project.scripts]
+horror-radar = "horror_radar.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.8",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

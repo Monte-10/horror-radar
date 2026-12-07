@@ -1,0 +1,34 @@
+# Rules that turn "every Steam game tagged Horror" into the list we track.
+# docs/catalog-rules.md explains each one. The allow and deny lists win over every rule.
+
+# Steam tag ids that count as horror. A game qualifies on the best-ranked of them.
+horror_tag_ids = [
+    1667,  # Horror
+    1721,  # Psychological Horror
+    3978,  # Survival Horror
+    7432,  # Lovecraftian
+]
+
+# The store shows each game's 7 most-voted tags in vote order (rank 1 = most votes).
+# A horror tag must sit at this rank or better; lower means horror is marginal to the game.
+max_horror_rank = 5
+
+# Size floor: store review count (see README, it is language-filtered) ...
+min_reviews = 50
+# ... unless the game came out in the last N days, so new releases are tracked from day one.
+new_release_days = 60
+
+# Product names that are not a playable game even when Steam files them as one.
+name_deny_patterns = [
+    '\bdemo\b',
+    '\bplaytest\b',
+    '\bsoundtrack\b',
+    '\bost\b',
+    '\bdlc\b',
+    '\bart ?book\b',
+    '\bseason pass\b',
+    '\bbenchmark\b',
+    '\bdedicated server\b',
+    '\bwallpaper\b',
+    '\bsdk\b',
+]
