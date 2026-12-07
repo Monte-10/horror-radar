@@ -3,44 +3,44 @@ appid,name,reason,horror_rank,reviews_total,in_steamspy
 1135560,The Thing at the Window,below_size_floor,3,15,1
 550,Left 4 Dead 2,horror_marginal,,235778,1
 221100,DayZ,horror_marginal,,180100,1
-1118200,People Playground,horror_marginal,,179768,1
-548430,Deep Rock Galactic,horror_marginal,,172886,0
+1118200,People Playground,horror_marginal,,179767,1
+548430,Deep Rock Galactic,horror_marginal,,172887,0
 250900,The Binding of Isaac: Rebirth,horror_marginal,,169657,0
-976730,Halo: The Master Chief Collection,horror_marginal,,165885,0
+976730,Halo: The Master Chief Collection,horror_marginal,,165886,0
 391540,Undertale,horror_marginal,,154901,1
 1144200,Ready or Not,horror_marginal,7,153435,1
-3527290,PEAK,horror_marginal,,151775,0
+3527290,PEAK,horror_marginal,,151771,0
 238960,Path of Exile,horror_marginal,,144060,0
 251570,7 Days to Die,horror_marginal,,125471,1
 782330,DOOM Eternal,horror_marginal,,121362,0
-2694490,Path of Exile 2,horror_marginal,,99789,0
+2694490,Path of Exile 2,horror_marginal,,99791,0
 594650,Hunt: Showdown 1896,horror_marginal,,95793,1
 220,Half-Life 2,horror_marginal,,92504,0
 379720,DOOM,horror_marginal,,85615,1
-322330,Don't Starve Together,horror_marginal,,83091,1
-1332010,Stray,horror_marginal,,80458,0
+322330,Don't Starve Together,horror_marginal,,83092,1
+1332010,Stray,horror_marginal,,80455,0
 1361210,"Warhammer 40,000: Darktide",horror_marginal,,76168,1
 362890,Black Mesa,horror_marginal,,71148,0
 534380,Dying Light 2 Stay Human: Reloaded Edition,horror_marginal,6,69882,1
-376210,The Isle,horror_marginal,,64281,0
-1222140,Detroit: Become Human,horror_marginal,,61289,0
+376210,The Isle,horror_marginal,,64283,0
+1222140,Detroit: Become Human,horror_marginal,,61285,0
 262060,Darkest Dungeon®,horror_marginal,6,57746,0
 383870,Firewatch,horror_marginal,,57385,1
 848450,Subnautica: Below Zero,horror_marginal,6,55837,1
-203160,Tomb Raider Game of the Year,horror_marginal,,54346,0
-753640,Outer Wilds,horror_marginal,,54260,1
+203160,Tomb Raider Game of the Year,horror_marginal,,54347,0
+753640,Outer Wilds,horror_marginal,,54257,1
 208650,Batman™: Arkham Knight,horror_marginal,,52609,0
 1151340,Fallout 76,horror_marginal,,47560,0
-2406770,Bodycam,horror_marginal,7,43443,0
+2406770,Bodycam,horror_marginal,7,43445,0
 232090,Killing Floor 2,horror_marginal,,42364,1
 305620,The Long Dark,horror_marginal,,41660,1
 962130,Grounded,horror_marginal,,41545,0
-1259420,Days Gone,horror_marginal,,37698,1
+1259420,Days Gone,horror_marginal,,37701,1
 412020,Metro Exodus,horror_marginal,,35315,1
-686060,Mewgenics,horror_marginal,,35094,0
+686060,Mewgenics,horror_marginal,,35093,0
 10090,Call of Duty: World at War,horror_marginal,,33762,0
 219740,Don't Starve,horror_marginal,,33160,1
-35140,Batman: Arkham Asylum Game of the Year Edition,horror_marginal,,31891,0
+35140,Batman: Arkham Asylum Game of the Year Edition,horror_marginal,,31892,0
 823500,BONEWORKS,horror_marginal,,29525,0
 414340,Hellblade: Senua's Sacrifice,horror_marginal,,28839,0
 1282100,REMNANT II®,horror_marginal,,27637,0
@@ -48,7 +48,7 @@ appid,name,reason,horror_rank,reviews_total,in_steamspy
 418460,Rising Storm 2: Vietnam,horror_marginal,,26914,0
 1017180,The Long Drive,horror_marginal,,26220,1
 976310,Mortal Kombat 11,horror_marginal,,26158,0
-924970,Back 4 Blood,horror_marginal,,25517,1
+924970,Back 4 Blood,horror_marginal,,25516,1
 207610,The Walking Dead,horror_marginal,,25264,0
 1703340,The Stanley Parable: Ultra Deluxe,horror_marginal,,24684,0
 617290,Remnant: From the Ashes,horror_marginal,,24553,0
@@ -60,7 +60,7 @@ appid,name,reason,horror_rank,reviews_total,in_steamspy
 500,Left 4 Dead,horror_marginal,6,20505,0
 774361,Blasphemous,horror_marginal,,20170,0
 21690,Resident Evil 5,horror_marginal,6,19590,1
-2378900,The Coffin of Andy and Leyley,horror_marginal,6,19270,1
+2378900,The Coffin of Andy and Leyley,horror_marginal,6,19271,1
 653530,Return of the Obra Dinn,horror_marginal,,19038,0
 501300,What Remains of Edith Finch,horror_marginal,,18924,1
 704270,Generation Zero®,horror_marginal,,18476,1
@@ -71,7 +71,7 @@ appid,name,reason,horror_rank,reviews_total,in_steamspy
 1880330,Sanfu,horror_marginal,,17377,0
 519860,DUSK,horror_marginal,6,17126,0
 2828860,The Forever Winter,horror_marginal,7,16422,0
-2531310,The Last of Us™ Part II Remastered,horror_marginal,6,15652,1
+2531310,The Last of Us™ Part II Remastered,horror_marginal,6,15651,1
 3097560,Liar's Bar,horror_marginal,,15474,0
 1256670,Library Of Ruina,horror_marginal,,15338,1
 42700,Call of Duty®: Black Ops,horror_marginal,,15063,0
@@ -81,20 +81,20 @@ appid,name,reason,horror_rank,reviews_total,in_steamspy
 1549970,Aliens: Fireteam Elite,horror_marginal,6,14416,0
 476600,Call of Duty®: WWII,horror_marginal,,14392,1
 2707900,NIGHT-RUNNERS™ PROLOGUE,horror_marginal,,14220,0
-2661300,Grounded 2,horror_marginal,,13846,0
+2661300,Grounded 2,horror_marginal,,13848,0
 413420,Danganronpa 2: Goodbye Despair,horror_marginal,,13754,1
 434570,Blood and Bacon,horror_marginal,7,13407,1
 48000,LIMBO,horror_marginal,,13241,0
 813230,ANIMAL WELL,horror_marginal,7,13216,0
 261030,The Walking Dead: Season Two,horror_marginal,,13058,0
 1966900,20 Minutes Till Dawn,horror_marginal,7,12969,0
-7670,BioShock™,horror_marginal,6,12840,0
+7670,BioShock™,horror_marginal,6,12841,0
 202970,Call of Duty®: Black Ops II,horror_marginal,,12795,0
 409720,BioShock™ 2 Remastered,horror_marginal,6,12443,0
 3156770,Witchfire,horror_marginal,,12191,0
 307780,Mortal Kombat X,horror_marginal,,11971,0
 299740,Miscreated,horror_marginal,,11541,0
-934700,Dead Island 2,horror_marginal,7,11382,1
+934700,Dead Island 2,horror_marginal,7,11381,1
 812810,missed messages.,horror_marginal,7,11250,1
 226700,Infestation: The New Beginning,horror_marginal,,11004,0
 555570,Infestation: The New Z,horror_marginal,,10807,1
@@ -151,10 +151,10 @@ appid,name,reason,horror_rank,reviews_total,in_steamspy
 2495100,Hello Kitty Island Adventure,horror_marginal,,6578,0
 866800,The Walking Dead: The Final Season,horror_marginal,,6575,0
 760060,Mutant Year Zero: Road to Eden,horror_marginal,,6525,0
-1684930,CULTIC,horror_marginal,7,6455,0
+1684930,CULTIC,horror_marginal,7,6457,0
 2114740,Blasphemous 2,horror_marginal,,6409,0
 578620,GORN,horror_marginal,,6393,0
-4231820,Castlevania: Belmont's Curse,horror_marginal,,6305,0
+4231820,Castlevania: Belmont's Curse,horror_marginal,,6306,0
 1032430,Blood Trail,horror_marginal,7,6262,0
 456750,The Room Three,horror_marginal,,6209,1
 536220,The Walking Dead: A New Frontier,horror_marginal,,6126,0
@@ -196,7 +196,7 @@ appid,name,reason,horror_rank,reviews_total,in_steamspy
 648390,Marie's Room,horror_marginal,,4450,0
 1276790,Ruined King: A League of Legends Story™,horror_marginal,,4439,0
 2930160,Nightmare Kart,horror_marginal,,4424,0
-999220,Amnesia: Rebirth,horror_marginal,6,4390,0
+999220,Amnesia: Rebirth,horror_marginal,6,4389,0
 49540,Aliens: Colonial Marines Collection,horror_marginal,,4372,0
 378610,Valley,horror_marginal,,4332,0
 9010,Return to Castle Wolfenstein,horror_marginal,,4251,0
@@ -225,7 +225,7 @@ appid,name,reason,horror_rank,reviews_total,in_steamspy
 790740,Tick Tock: A Tale for Two,horror_marginal,,3720,0
 1343240,Thymesia,horror_marginal,,3719,0
 1283220,Devolverland Expo,horror_marginal,,3669,0
-555950,Danganronpa Another Episode: Ultra Despair Girls,horror_marginal,,3650,0
+555950,Danganronpa Another Episode: Ultra Despair Girls,horror_marginal,,3651,0
 633460,Tannenberg,horror_marginal,,3632,0
 45740,Dead Rising® 2,horror_marginal,,3629,0
 312670,Strange Brigade,horror_marginal,,3572,0
@@ -257,7 +257,7 @@ appid,name,reason,horror_rank,reviews_total,in_steamspy
 3470560,Millennium Dream,horror_marginal,7,2963,0
 2098350,Escape Memoirs: Mini Stories,horror_marginal,7,2957,0
 559210,Rakuen,horror_marginal,,2928,0
-2121980,Void Stranger,horror_marginal,,2904,0
+2121980,Void Stranger,horror_marginal,,2905,0
 942970,Unheard - Voices of Crime,horror_marginal,,2843,1
 868520,killer7,horror_marginal,,2832,0
 1281800,Samsara Room,horror_marginal,,2801,0
@@ -296,7 +296,7 @@ appid,name,reason,horror_rank,reviews_total,in_steamspy
 3341650,PIGFACE,horror_marginal,,2315,0
 779640,妄想症：Deliver Me,horror_marginal,,2293,0
 543900,METAL GEAR SURVIVE,horror_marginal,,2266,0
-242880,"Sir, You Are Being Hunted",horror_marginal,,2248,0
+242880,"Sir, You Are Being Hunted",horror_marginal,,2247,0
 307670,Hard West,horror_marginal,,2243,0
 518580,Accounting (Legacy),horror_marginal,,2241,0
 435530,The Final Station,horror_marginal,,2224,0
@@ -306,7 +306,7 @@ appid,name,reason,horror_rank,reviews_total,in_steamspy
 233740,Organ Trail: Director's Cut,horror_marginal,,2187,0
 3052450,Morimens,horror_marginal,,2182,0
 290770,The Fall,horror_marginal,,2181,0
-4312190,CRACK,horror_marginal,,2175,0
+4312190,CRACK,horror_marginal,,2173,0
 1437760,Peripeteia,horror_marginal,,2163,0
 1138190,Poker Championship,horror_marginal,,2146,0
 552590,The Sexy Brutale,horror_marginal,,2126,0
@@ -336,8 +336,8 @@ appid,name,reason,horror_rank,reviews_total,in_steamspy
 770390,Draugen,horror_marginal,,1933,0
 530890,Haydee,horror_marginal,,1931,0
 951240,Obenseuer,horror_marginal,,1916,0
+1035990,Dialtown: Phone Dating Sim,horror_marginal,7,1915,0
 236510,Takedown: Red Sabre,horror_marginal,,1915,0
-1035990,Dialtown: Phone Dating Sim,horror_marginal,7,1914,0
 3636770,Servant of the Lake,horror_marginal,,1912,0
 802200,Hellbound: Survival Mode,horror_marginal,,1910,0
 2487070,Anonymous Hacker Simulator: Prologue,horror_marginal,,1908,0
@@ -437,10 +437,10 @@ appid,name,reason,horror_rank,reviews_total,in_steamspy
 1008020,Lust Epidemic,horror_marginal,,1568,0
 2231890,The Test: Secrets of the Soul,horror_marginal,6,1568,0
 679110,Werewolf: The Apocalypse - Earthblood,horror_marginal,,1552,0
+1752080,HUNGER,horror_marginal,,1548,0
 551770,ECHO,horror_marginal,,1547,0
 733990,I Can't Believe It's Not Gambling,horror_marginal,,1546,0
 313630,The Solus Project,horror_marginal,6,1545,0
-1752080,HUNGER,horror_marginal,,1533,0
 639490,Umineko When They Cry - Answer Arcs,horror_marginal,6,1532,0
 1955330,Save Room - Organization Puzzle,horror_marginal,,1530,0
 433170,Die Young,horror_marginal,,1529,0
@@ -465,8 +465,8 @@ appid,name,reason,horror_rank,reviews_total,in_steamspy
 2233770,"The Thief, the Witch, the Toad, and the Mushroom.",horror_marginal,7,1468,0
 274290,Gods Will Be Watching,horror_marginal,,1467,0
 242840,In Verbis Virtus,horror_marginal,,1465,0
+1299690,Gori: Cuddly Carnage,horror_marginal,,1464,0
 1210030,노베나 디아볼로스,horror_marginal,,1464,0
-1299690,Gori: Cuddly Carnage,horror_marginal,,1463,0
 526740,hack_me,horror_marginal,,1457,0
 555880,Sairento VR,horror_marginal,,1451,0
 2153310,Buriedbornes - Dungeon RPG,horror_marginal,,1449,0
@@ -589,8 +589,8 @@ appid,name,reason,horror_rank,reviews_total,in_steamspy
 2433470,Romance Club - Stories I Play,horror_marginal,,1080,0
 3399780,HexBreaker Ⅱ,horror_marginal,7,1075,0
 1846460,Burnhouse Lane,horror_marginal,,1074,0
-1373550,BloodRayne 2: Terminal Cut,horror_marginal,,1071,0
 914020,Gibbous - A Cthulhu Adventure,horror_marginal,,1071,0
+1373550,BloodRayne 2: Terminal Cut,horror_marginal,,1070,0
 435300,We Know the Devil,horror_marginal,7,1070,0
 1741640,Shadows of Forbidden Gods,horror_marginal,,1068,0
 474210,BUTCHER,horror_marginal,,1067,0
@@ -781,7 +781,7 @@ appid,name,reason,horror_rank,reviews_total,in_steamspy
 726360,BOOBS SAGA: Prepare To Hentai Edition,horror_marginal,,675,0
 2193720,Super Dark Deception,horror_marginal,,671,0
 3604800,Whimsical Artefacts,horror_marginal,,668,0
-382140,SKYHILL,horror_marginal,,665,0
+382140,SKYHILL,horror_marginal,,664,0
 3194070,全网公敌：诡村,horror_marginal,7,664,0
 2193050,Bleak Sword DX,horror_marginal,,660,0
 3116700,Reap and Rush,horror_marginal,,660,0
@@ -986,8 +986,8 @@ appid,name,reason,horror_rank,reviews_total,in_steamspy
 200080,Nancy Drew®: Shadow at the Water's Edge,horror_marginal,,419,0
 965810,Kara no Shojo,horror_marginal,7,417,0
 3470610,Dawn Break,horror_marginal,,416,0
+4429930,Water You Doing?,horror_marginal,,416,0
 4045370,Anomaly Zone Renovation,horror_marginal,,415,0
-4429930,Water You Doing?,horror_marginal,,415,0
 3100210,My Sweet! Housemate,horror_marginal,,412,0
 509570,In Celebration of Violence,horror_marginal,,411,0
 1348970,Ego In A Coma (自我、状態、昏睡。),horror_marginal,,410,0
