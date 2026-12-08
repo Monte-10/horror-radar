@@ -883,7 +883,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1012840,Moons of Madness,2019-10-22,established,2,Horror,Adventure|Horror|Lovecraftian|Sci-fi|Space|First-Person|Exploration,0,2026-12-07
 1015130,Wounded - The Beginning,2019-02-28,established,4,Horror,Action|Adventure|Indie|Horror|Violent|First-Person|Survival Horror,0,2026-12-07
 1016790,West of Dead,2020-06-18,established,5,Horror,Replay Value|Roguelike|Western|Roguelite|Horror|Difficult|Twin Stick Shooter,0,2026-12-07
-1016800,Chernobylite Complete Edition,2021-07-28,established,3,Horror,Survival|Post-apocalyptic|Horror|RPG|Singleplayer|Atmospheric|Adventure,1,2026-12-07
+1016800,Chernobylite Complete Edition,2021-07-28,established,3,Horror,Survival|Post-apocalyptic|Horror|RPG|Singleplayer|Atmospheric|Adventure,0,2026-12-07
 1016930,The Great Perhaps,2019-08-14,established,4,Horror,Adventure|Indie|Casual|Horror|Time Travel|Post-apocalyptic|Sci-fi,0,2026-12-07
 1020640,R.I.C.A,2019-02-15,established,5,Horror,Adventure|Free to Play|RPG|Indie|Horror|Pixel Graphics|Puzzle,0,2026-12-07
 1021950,When the Darkness comes,2019-03-01,established,1,Psychological Horror,Psychological Horror|Free to Play|Walking Simulator|Indie|First-Person|Horror|Dynamic Narration,0,2026-12-07
@@ -915,9 +915,9 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1059280,The Renovator,2019-04-17,established,2,Horror,Indie|Horror|Adventure,0,2026-12-07
 1059430,PAGAN PEAK VR,2019-10-30,established,3,Horror,Adventure|VR|Horror|Escape Room|Thriller,0,2026-12-07
 1060310,Great Toilet Simulator,2019-08-23,established,3,Horror,Indie|Simulation|Horror|Action|Adventure|Singleplayer|First-Person,0,2026-12-07
-1061090,Jump King,2019-05-03,established,1,Psychological Horror,Psychological Horror|Difficult|Precision Platformer|Indie|Pixel Graphics|Adventure|Platformer,1,2026-12-07
+1061090,Jump King,2019-05-03,established,1,Psychological Horror,Psychological Horror|Difficult|Precision Platformer|Indie|Pixel Graphics|Adventure|Platformer,0,2026-12-07
 1062060,Rhome,2020-02-21,established,5,Horror,Adventure|Indie|Casual|Free to Play|Horror|Multiplayer|Psychological Horror,0,2026-12-07
-1063660,Bendy and the Dark Revival,2022-11-15,established,1,Horror,Horror|Singleplayer|First-Person|Action|Survival Horror|Adventure|Indie,1,2026-12-07
+1063660,Bendy and the Dark Revival,2022-11-15,established,1,Horror,Horror|Singleplayer|First-Person|Action|Survival Horror|Adventure|Indie,0,2026-12-07
 1063890,Fat Dude Simulator,2019-05-21,established,5,Horror,Indie|Action|Adventure|Simulation|Horror|Psychological Horror|Funny,0,2026-12-07
 1064010,Escape until Friday,2020-10-01,established,4,Horror,Indie|Action|Violent|Horror|Multiplayer,0,2026-12-07
 1064460,Murder House,2020-10-22,established,1,Horror,Horror|Retro|1980s|Survival Horror|Old School|Psychological Horror|Gore,0,2026-12-07
@@ -947,9 +947,9 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1092710,Hello Neighbor Alpha 1,2019-10-12,established,2,Horror,Cartoony|Horror|Survival Horror|Investigation|Sandbox|3D Platformer|Stealth,0,2026-12-07
 1092720,Hello Neighbor Alpha 2,2019-10-15,established,1,Horror,Horror|Stealth|Survival Horror|Sandbox|Investigation|First-Person|3D,0,2026-12-07
 1092730,Hello Neighbor Alpha 3,2019-10-17,established,2,Horror,Adventure|Horror|Free to Play|Indie|Strategy|Stealth|First-Person,0,2026-12-07
-1092790,Inscryption,2021-10-19,established,5,Horror,Card Battler|Card Game|Story Rich|Deckbuilding|Horror|Roguelike|Dark,1,2026-12-07
+1092790,Inscryption,2021-10-19,established,5,Horror,Card Battler|Card Game|Story Rich|Deckbuilding|Horror|Roguelike|Dark,0,2026-12-07
 1093840,NiGHT SIGNAL,2022-11-07,established,3,Horror,Simulation|Indie|Horror|Dark Comedy|Atmospheric|Mystery|Survival Horror,0,2026-12-07
-1093910,Tales of the Black Forest,2019-09-25,established,3,Horror,Pixel Graphics|RPG|Horror|Indie|Adventure|Story Rich|Female Protagonist,1,2026-12-07
+1093910,Tales of the Black Forest,2019-09-25,established,3,Horror,Pixel Graphics|RPG|Horror|Indie|Adventure|Story Rich|Female Protagonist,0,2026-12-07
 1094030,Lurk in the Dark : Prologue,2019-11-08,established,1,Horror,Horror|Free to Play|Singleplayer|Multiplayer|Indie|First-Person|Dark,0,2026-12-07
 1094060,Escape First 2,2019-06-20,established,5,Horror,Adventure|Puzzle|Casual|Co-op|Horror|VR|Exploration,0,2026-12-07
 1094660,EBOLA,2019-07-10,established,1,Survival Horror,Survival Horror|Horror|First-Person|Singleplayer|Atmospheric|Zombies|Psychological Horror,0,2026-12-07
@@ -989,75 +989,75 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1135700,Welcome To The Dark Place,2025-10-24,established,5,Psychological Horror,Indie|Adventure|Free to Play|Text-Based|Psychological Horror|Violent|Gore,0,2026-12-07
 1138410,Demons Never Lie,2019-10-22,established,4,Horror,Adventure|Indie|Casual|Horror|Point & Click|Story Rich|Voxel,0,2026-12-07
 1140100,The Persistence,2020-05-20,established,1,Horror,Horror|FPS|Survival Horror|Sci-fi|Stealth|VR|Survival,0,2026-12-07
-1140890,Morbid: The Seven Acolytes,2020-12-03,established,4,Lovecraftian,Souls-like|Action|Adventure|Lovecraftian|RPG|Pixel Graphics|Action RPG,1,2026-12-07
-1142390,Remothered: Broken Porcelain,2020-10-13,established,4,Horror,Action|Violent|Gore|Horror|Female Protagonist|Survival Horror|Stealth,1,2026-12-07
+1140890,Morbid: The Seven Acolytes,2020-12-03,established,4,Lovecraftian,Souls-like|Action|Adventure|Lovecraftian|RPG|Pixel Graphics|Action RPG,0,2026-12-07
+1142390,Remothered: Broken Porcelain,2020-10-13,established,4,Horror,Action|Violent|Gore|Horror|Female Protagonist|Survival Horror|Stealth,0,2026-12-07
 1142480,Anthophobia,2020-02-28,established,3,Survival Horror,Sexual Content|Zombies|Survival Horror|Action|Indie|Side Scroller|Horror,0,2026-12-07
-1146510,Deep Sleep Trilogy,2019-10-25,established,3,Horror,Indie|Adventure|Horror|Point & Click|Pixel Graphics|Singleplayer|Atmospheric,1,2026-12-07
-1147030,The Terrible Old Man,2019-10-10,established,1,Lovecraftian,Lovecraftian|Horror|Point & Click|Interactive Fiction|2D|Story Rich|Hand-drawn,1,2026-12-07
-1147960,[Chilla's Art] Okaeri | おかえり,2019-09-06,established,1,Horror,Horror|Adventure|Indie|Simulation|Action|Casual|Psychological Horror,1,2026-12-07
-1149710,Tesla Force,2020-11-19,established,4,Lovecraftian,Roguelite|Procedural Generation|Action|Lovecraftian|Indie|Top-Down|Great Soundtrack,1,2026-12-07
-1150690,OMORI,2020-12-25,established,1,Psychological Horror,Psychological Horror|Story Rich|Indie|Pixel Graphics|Great Soundtrack|RPG|Multiple Endings,1,2026-12-07
+1146510,Deep Sleep Trilogy,2019-10-25,established,3,Horror,Indie|Adventure|Horror|Point & Click|Pixel Graphics|Singleplayer|Atmospheric,0,2026-12-07
+1147030,The Terrible Old Man,2019-10-10,established,1,Lovecraftian,Lovecraftian|Horror|Point & Click|Interactive Fiction|2D|Story Rich|Hand-drawn,0,2026-12-07
+1147960,[Chilla's Art] Okaeri | おかえり,2019-09-06,established,1,Horror,Horror|Adventure|Indie|Simulation|Action|Casual|Psychological Horror,0,2026-12-07
+1149710,Tesla Force,2020-11-19,established,4,Lovecraftian,Roguelite|Procedural Generation|Action|Lovecraftian|Indie|Top-Down|Great Soundtrack,0,2026-12-07
+1150690,OMORI,2020-12-25,established,1,Psychological Horror,Psychological Horror|Story Rich|Indie|Pixel Graphics|Great Soundtrack|RPG|Multiple Endings,0,2026-12-07
 1151060,Before Arriving at the Terminal,2019-10-31,established,5,Horror,Free to Play|Indie|Adventure|Visual Novel|Horror,0,2026-12-07
-1151250,Horror Story: Hallowseed,2021-10-28,established,1,Horror,Horror|Psychological Horror|Atmospheric|Thriller|Indie|Supernatural|First-Person,1,2026-12-07
-1152950,Blackberry,2021-02-05,established,4,Horror,Adventure|Action|Indie|Horror|Casual|Survival Horror|Survival,1,2026-12-07
-1156250,Exorcism of the Legion (Last Rites) VR,2019-10-10,established,4,Horror,Adventure|Indie|Simulation|Horror|Action|VR,1,2026-12-07
-1156990,Return to Shironagasu Island,2020-03-02,established,4,Horror,Adventure|Visual Novel|Mystery|Horror|Anime|Psychological Horror|Detective,1,2026-12-07
-1158720,Causality,2021-04-16,established,3,Survival Horror,Adventure|Supernatural|Survival Horror|Thriller|Psychological Horror|Horror|2D,1,2026-12-07
-1159540,Fear the Dark Unknown,2019-12-02,established,4,Horror,Action|Adventure|Indie|Horror|Survival Horror|Psychological Horror|Female Protagonist,1,2026-12-07
-1161430,Noosphere,2021-07-23,established,4,Horror,Psychedelic|Adventure|Indie|Horror|Cinematic|First-Person|Atmospheric,1,2026-12-07
-1162070,Nyakori's Rabbit Doll,2020-02-02,established,3,Horror,Indie|RPG|Horror|Cute|Adventure|Anime|Female Protagonist,1,2026-12-07
-1162680,[Chilla's Art] Stigmatized Property | 事故物件,2019-10-25,established,2,Horror,Indie|Horror|Adventure|Casual|Simulation|Action|Strategy,1,2026-12-07
-1164390,Haunted Gas Station,2019-10-16,established,2,Horror,Free to Play|Horror|Indie|Violent|Casual|Multiplayer|First-Person,1,2026-12-07
-1164750,Hospitality VR,2020-08-17,established,1,Horror,Horror|VR|Psychological Horror|Dynamic Narration|Atmospheric|Jump Scare|Walking Simulator,1,2026-12-07
-1164940,Trepang2,2023-06-21,established,4,Horror,Shooter|Singleplayer|FPS|Horror|Gore|Violent|Action,1,2026-12-07
+1151250,Horror Story: Hallowseed,2021-10-28,established,1,Horror,Horror|Psychological Horror|Atmospheric|Thriller|Indie|Supernatural|First-Person,0,2026-12-07
+1152950,Blackberry,2021-02-05,established,4,Horror,Adventure|Action|Indie|Horror|Casual|Survival Horror|Survival,0,2026-12-07
+1156250,Exorcism of the Legion (Last Rites) VR,2019-10-10,established,4,Horror,Adventure|Indie|Simulation|Horror|Action|VR,0,2026-12-07
+1156990,Return to Shironagasu Island,2020-03-02,established,4,Horror,Adventure|Visual Novel|Mystery|Horror|Anime|Psychological Horror|Detective,0,2026-12-07
+1158720,Causality,2021-04-16,established,3,Survival Horror,Adventure|Supernatural|Survival Horror|Thriller|Psychological Horror|Horror|2D,0,2026-12-07
+1159540,Fear the Dark Unknown,2019-12-02,established,4,Horror,Action|Adventure|Indie|Horror|Survival Horror|Psychological Horror|Female Protagonist,0,2026-12-07
+1161430,Noosphere,2021-07-23,established,4,Horror,Psychedelic|Adventure|Indie|Horror|Cinematic|First-Person|Atmospheric,0,2026-12-07
+1162070,Nyakori's Rabbit Doll,2020-02-02,established,3,Horror,Indie|RPG|Horror|Cute|Adventure|Anime|Female Protagonist,0,2026-12-07
+1162680,[Chilla's Art] Stigmatized Property | 事故物件,2019-10-25,established,2,Horror,Indie|Horror|Adventure|Casual|Simulation|Action|Strategy,0,2026-12-07
+1164390,Haunted Gas Station,2019-10-16,established,2,Horror,Free to Play|Horror|Indie|Violent|Casual|Multiplayer|First-Person,0,2026-12-07
+1164750,Hospitality VR,2020-08-17,established,1,Horror,Horror|VR|Psychological Horror|Dynamic Narration|Atmospheric|Jump Scare|Walking Simulator,0,2026-12-07
+1164940,Trepang2,2023-06-21,established,4,Horror,Shooter|Singleplayer|FPS|Horror|Gore|Violent|Action,0,2026-12-07
 1165750,PAGAN: Autogeny,2019-10-31,established,3,Horror,RPG|Indie|Horror|Atmospheric|Surreal|Souls-like,0,2026-12-07
-1166140,Forbidden Art,2024-03-25,established,3,Horror,3D|VR|Horror|Puzzle|Singleplayer|First-Person|Survival Horror,1,2026-12-07
-1166740,Centralia: Homecoming,2019-10-26,established,1,Survival Horror,Survival Horror|Open World|Post-apocalyptic|Walking Simulator|Psychological Horror|First-Person|FPS,1,2026-12-07
-1168690,HELLSEED: All Chapters,2024-10-31,established,1,Horror,Horror|Puzzle|Action|Stealth|Exploration|Atmospheric|Psychological Horror,1,2026-12-07
-1169020,Dark Fall: Ghost Vigil,2020-01-10,established,4,Horror,Adventure|Indie|Point & Click|Horror|Mystery|Singleplayer|Story Rich,1,2026-12-07
-1169490,Interactive Horror Stories,2019-10-25,established,5,Horror,Interactive Fiction|Choices Matter|Free to Play|Choose Your Own Adventure|Horror|Adventure|Indie,1,2026-12-07
+1166140,Forbidden Art,2024-03-25,established,3,Horror,3D|VR|Horror|Puzzle|Singleplayer|First-Person|Survival Horror,0,2026-12-07
+1166740,Centralia: Homecoming,2019-10-26,established,1,Survival Horror,Survival Horror|Open World|Post-apocalyptic|Walking Simulator|Psychological Horror|First-Person|FPS,0,2026-12-07
+1168690,HELLSEED: All Chapters,2024-10-31,established,1,Horror,Horror|Puzzle|Action|Stealth|Exploration|Atmospheric|Psychological Horror,0,2026-12-07
+1169020,Dark Fall: Ghost Vigil,2020-01-10,established,4,Horror,Adventure|Indie|Point & Click|Horror|Mystery|Singleplayer|Story Rich,0,2026-12-07
+1169490,Interactive Horror Stories,2019-10-25,established,5,Horror,Interactive Fiction|Choices Matter|Free to Play|Choose Your Own Adventure|Horror|Adventure|Indie,0,2026-12-07
 1170320,Hentai energy: Halloween,2019-10-21,established,2,Horror,Sexual Content|Horror|Nudity|Comedy|Anime|Casual|Indie,0,2026-12-07
 1170820,Lust from Beyond: Prologue,2019-10-31,established,4,Horror,Sexual Content|Nudity|Free to Play|Horror|Adventure|Gore|Violent,0,2026-12-07
-1171240,Reiko's Fragments,2019-10-28,established,4,Horror,Action|Indie|VR|Horror|Asymmetric VR|Early Access|First-Person,1,2026-12-07
+1171240,Reiko's Fragments,2019-10-28,established,4,Horror,Action|Indie|VR|Horror|Asymmetric VR|Early Access|First-Person,0,2026-12-07
 1172090,In Passing,2019-10-24,established,5,Horror,Free to Play|Adventure|Indie|Action|Horror|Multiplayer,0,2026-12-07
-1172690,ESCAPE: The Cabin,2026-11-05,new_release,5,Horror,Escape Room|Puzzle|Mystery|First-Person|Horror|Procedural Generation|Detective,1,2026-12-07
-1174940,Kill or Love,2020-02-07,established,3,Psychological Horror,Free to Play|Visual Novel|Psychological Horror|Anime|Romance|Indie|Casual,0,2026-12-07
-1177660,Escape the Ayurok,2019-11-26,established,1,Survival Horror,Survival Horror|Psychological Horror|Horror|First-Person|Violent|Gore|Atmospheric,0,2026-12-07
+1172690,ESCAPE: The Cabin,2026-11-05,new_release,5,Horror,Escape Room|Puzzle|Mystery|First-Person|Horror|Procedural Generation|Detective,0,2026-12-07
+1174940,Kill or Love,2020-02-07,established,3,Psychological Horror,Free to Play|Visual Novel|Psychological Horror|Anime|Romance|Indie|Casual,1,2026-12-07
+1177660,Escape the Ayurok,2019-11-26,established,1,Survival Horror,Survival Horror|Psychological Horror|Horror|First-Person|Violent|Gore|Atmospheric,1,2026-12-07
 1177690,The Summoning,2019-11-22,established,2,Psychological Horror,Simulation|Psychological Horror|Visual Novel|Horror|Choices Matter|Atmospheric|Story Rich,0,2026-12-07
-1178210,Stirring Abyss,2020-10-29,established,1,Lovecraftian,Lovecraftian|Underwater|RPG|Tactical RPG|Psychological Horror|Adventure|Strategy,0,2026-12-07
+1178210,Stirring Abyss,2020-10-29,established,1,Lovecraftian,Lovecraftian|Underwater|RPG|Tactical RPG|Psychological Horror|Adventure|Strategy,1,2026-12-07
 1178490,港詭實錄ParanormalHK,2020-01-06,established,1,Horror,Horror|Sexual Content|Dating Sim|Nudity|Psychological Horror|Multiplayer|Funny,1,2026-12-07
-1179080,FAITH: The Unholy Trinity,2022-10-21,established,1,Horror,Horror|Pixel Graphics|Psychological Horror|Indie|Retro|Story Rich|Dark,0,2026-12-07
-1180030,Wardwell House,2020-01-14,established,1,Horror,Horror|Atmospheric|Exploration|Walking Simulator|Point & Click|Story Rich|Psychological Horror,0,2026-12-07
-1181550,Carnival Hunt,2026-07-23,established,1,Horror,Horror|Multiplayer|Online Co-Op|Survival Horror|Survival|Violent|Stealth,0,2026-12-07
+1179080,FAITH: The Unholy Trinity,2022-10-21,established,1,Horror,Horror|Pixel Graphics|Psychological Horror|Indie|Retro|Story Rich|Dark,1,2026-12-07
+1180030,Wardwell House,2020-01-14,established,1,Horror,Horror|Atmospheric|Exploration|Walking Simulator|Point & Click|Story Rich|Psychological Horror,1,2026-12-07
+1181550,Carnival Hunt,2026-07-23,established,1,Horror,Horror|Multiplayer|Online Co-Op|Survival Horror|Survival|Violent|Stealth,1,2026-12-07
 1182040,3 Blind Mice: A Remediation Game for Improper Children,2019-11-07,established,3,Horror,Indie|Simulation|Horror|Free to Play|Short|Dark Humor|Experimental,0,2026-12-07
-1182310,The Excavation of Hob's Barrow,2022-09-28,established,3,Horror,Point & Click|Adventure|Horror|Pixel Graphics|Female Protagonist|Puzzle|Atmospheric,0,2026-12-07
-1182370,Mr. Hopp's Playhouse,2019-11-15,established,1,Horror,Horror|Free to Play|Indie|Singleplayer|Pixel Graphics|Survival Horror|Strategy,0,2026-12-07
-1183030,Layers of Fear VR,2019-12-10,established,3,Horror,Indie|Adventure|Horror|VR|Psychological Horror|Atmospheric|First-Person,0,2026-12-07
-1183700,Biolum,2021-12-02,established,1,Horror,Horror|Sci-fi|Exploration|VR|Indie|Action-Adventure|Underwater,0,2026-12-07
-1183850,Pneumata,2024-09-19,established,1,Horror,Horror|Survival Horror|FPS|Exploration|Psychological Horror|Atmospheric|Lovecraftian,0,2026-12-07
-1184160,RUSSIAPHOBIA,2020-12-25,established,4,Horror,Action-Adventure|Idler|Political Sim|Horror|Relaxing|Strategy|Psychological Horror,0,2026-12-07
-1184210,Fragile,2020-11-11,established,5,Horror,Gore|Violent|Indie|Adventure|Horror|Dark|Puzzle,0,2026-12-07
-1184570,Last Neighbor,2019-11-13,established,1,Horror,Horror|Psychological Horror|Survival Horror|Action|Jump Scare|Indie|First-Person,0,2026-12-07
-1184790,SCP: Fragmented Minds,2025-01-27,established,2,Horror,Early Access|Horror|FPS|Combat|Psychological Horror|Survival Horror|Sci-fi,0,2026-12-07
-1185160,[Chilla's Art] Inunaki Tunnel | 犬鳴トンネル,2019-11-19,established,1,Horror,Horror|Adventure|Indie|Casual|Simulation|Action|Psychological Horror,0,2026-12-07
+1182310,The Excavation of Hob's Barrow,2022-09-28,established,3,Horror,Point & Click|Adventure|Horror|Pixel Graphics|Female Protagonist|Puzzle|Atmospheric,1,2026-12-07
+1182370,Mr. Hopp's Playhouse,2019-11-15,established,1,Horror,Horror|Free to Play|Indie|Singleplayer|Pixel Graphics|Survival Horror|Strategy,1,2026-12-07
+1183030,Layers of Fear VR,2019-12-10,established,3,Horror,Indie|Adventure|Horror|VR|Psychological Horror|Atmospheric|First-Person,1,2026-12-07
+1183700,Biolum,2021-12-02,established,1,Horror,Horror|Sci-fi|Exploration|VR|Indie|Action-Adventure|Underwater,1,2026-12-07
+1183850,Pneumata,2024-09-19,established,1,Horror,Horror|Survival Horror|FPS|Exploration|Psychological Horror|Atmospheric|Lovecraftian,1,2026-12-07
+1184160,RUSSIAPHOBIA,2020-12-25,established,4,Horror,Action-Adventure|Idler|Political Sim|Horror|Relaxing|Strategy|Psychological Horror,1,2026-12-07
+1184210,Fragile,2020-11-11,established,5,Horror,Gore|Violent|Indie|Adventure|Horror|Dark|Puzzle,1,2026-12-07
+1184570,Last Neighbor,2019-11-13,established,1,Horror,Horror|Psychological Horror|Survival Horror|Action|Jump Scare|Indie|First-Person,1,2026-12-07
+1184790,SCP: Fragmented Minds,2025-01-27,established,2,Horror,Early Access|Horror|FPS|Combat|Psychological Horror|Survival Horror|Sci-fi,1,2026-12-07
+1185160,[Chilla's Art] Inunaki Tunnel | 犬鳴トンネル,2019-11-19,established,1,Horror,Horror|Adventure|Indie|Casual|Simulation|Action|Psychological Horror,1,2026-12-07
 1185360,Alan Sharp,2021-05-23,established,2,Psychological Horror,Indie|Psychological Horror|Survival Horror|Adventure|Puzzle|Action|Gore,0,2026-12-07
-1186030,Death Park,2019-11-25,established,1,Horror,Horror|Survival Horror|Sci-fi|Atmospheric|Adventure|Indie|Action,0,2026-12-07
-1186220,Wire Lips,2020-01-17,established,4,Horror,Adventure|Indie|Gore|Horror|Third Person|Psychological Horror|Female Protagonist,0,2026-12-07
-1189230,Door in the Woods,2019-12-04,established,4,Lovecraftian,RPG|Traditional Roguelike|Roguelike|Lovecraftian|Dark|Singleplayer|Perma Death,0,2026-12-07
-1190130,Araha : Curse of Yieun Island,2020-01-06,established,3,Horror,Indie|Adventure|Horror|Survival Horror|Multiplayer|First-Person,0,2026-12-07
-1191070,[Chilla's Art] Yuki Onna | 雪女,2020-01-02,established,2,Horror,Violent|Horror|Indie|Action|Adventure|Gore|Strategy,0,2026-12-07
-1193990,Trapped,2019-12-28,established,3,Horror,Indie|Adventure|Horror|First-Person|Atmospheric|Singleplayer|Psychological Horror,0,2026-12-07
+1186030,Death Park,2019-11-25,established,1,Horror,Horror|Survival Horror|Sci-fi|Atmospheric|Adventure|Indie|Action,1,2026-12-07
+1186220,Wire Lips,2020-01-17,established,4,Horror,Adventure|Indie|Gore|Horror|Third Person|Psychological Horror|Female Protagonist,1,2026-12-07
+1189230,Door in the Woods,2019-12-04,established,4,Lovecraftian,RPG|Traditional Roguelike|Roguelike|Lovecraftian|Dark|Singleplayer|Perma Death,1,2026-12-07
+1190130,Araha : Curse of Yieun Island,2020-01-06,established,3,Horror,Indie|Adventure|Horror|Survival Horror|Multiplayer|First-Person,1,2026-12-07
+1191070,[Chilla's Art] Yuki Onna | 雪女,2020-01-02,established,2,Horror,Violent|Horror|Indie|Action|Adventure|Gore|Strategy,1,2026-12-07
+1193990,Trapped,2019-12-28,established,3,Horror,Indie|Adventure|Horror|First-Person|Atmospheric|Singleplayer|Psychological Horror,1,2026-12-07
 1194390,The Land of Crows,2019-12-23,established,5,Lovecraftian,Adventure|Indie|Casual|Gothic|Lovecraftian|Atmospheric|Dark,0,2026-12-07
-1194630,The Dark Pictures Anthology: Little Hope,2020-10-29,established,1,Horror,Horror|Multiple Endings|Story Rich|Co-op|Psychological Horror|Survival Horror|Multiplayer,0,2026-12-07
-1195360,Re:Turn - One Way Trip,2020-10-14,established,2,Horror,Exploration|Horror|Trains|Side Scroller|Puzzle Platformer|Puzzle|Visual Novel,0,2026-12-07
-1195460,Last Year,2019-12-09,established,3,Horror,Action|Multiplayer|Horror|Co-op|Survival Horror|Gore|Violent,0,2026-12-07
-1195910,Dead Dreams,2020-02-06,established,1,Horror,Horror|2D|Puzzle|Story Rich|Pixel Graphics|Atmospheric|Retro,0,2026-12-07
+1194630,The Dark Pictures Anthology: Little Hope,2020-10-29,established,1,Horror,Horror|Multiple Endings|Story Rich|Co-op|Psychological Horror|Survival Horror|Multiplayer,1,2026-12-07
+1195360,Re:Turn - One Way Trip,2020-10-14,established,2,Horror,Exploration|Horror|Trains|Side Scroller|Puzzle Platformer|Puzzle|Visual Novel,1,2026-12-07
+1195460,Last Year,2019-12-09,established,3,Horror,Action|Multiplayer|Horror|Co-op|Survival Horror|Gore|Violent,1,2026-12-07
+1195910,Dead Dreams,2020-02-06,established,1,Horror,Horror|2D|Puzzle|Story Rich|Pixel Graphics|Atmospheric|Retro,1,2026-12-07
 1196590,Resident Evil Village,2021-05-07,established,1,Survival Horror,Survival Horror|Horror|First-Person|Singleplayer|Action|Sexual Content|Zombies,1,2026-12-07
-1197370,Suite 776,2019-12-06,established,4,Horror,Indie|Adventure|Action|Horror|Gore|Psychological Horror|First-Person,0,2026-12-07
-1199910,S.W.A.N.: Chernobyl Unexplored,2021-04-26,established,1,Psychological Horror,Psychological Horror|Horror|Survival Horror|Story Rich|Adventure|First-Person|Dark,0,2026-12-07
-1200770,Deathground,2025-10-07,established,2,Horror,Early Access|Horror|Dinosaurs|Survival Horror|PvE|Stealth|Hunting,0,2026-12-07
-1205040,Granny: Chapter Two,2019-12-30,established,2,Horror,Adventure|Horror|Indie|Gore|Violent|First-Person|Stealth,0,2026-12-07
-1206060,Happy Game,2021-10-28,established,1,Horror,Horror|Psychedelic|Dark|Adventure|Point & Click|Surreal|Atmospheric,0,2026-12-07
+1197370,Suite 776,2019-12-06,established,4,Horror,Indie|Adventure|Action|Horror|Gore|Psychological Horror|First-Person,1,2026-12-07
+1199910,S.W.A.N.: Chernobyl Unexplored,2021-04-26,established,1,Psychological Horror,Psychological Horror|Horror|Survival Horror|Story Rich|Adventure|First-Person|Dark,1,2026-12-07
+1200770,Deathground,2025-10-07,established,2,Horror,Early Access|Horror|Dinosaurs|Survival Horror|PvE|Stealth|Hunting,1,2026-12-07
+1205040,Granny: Chapter Two,2019-12-30,established,2,Horror,Adventure|Horror|Indie|Gore|Violent|First-Person|Stealth,1,2026-12-07
+1206060,Happy Game,2021-10-28,established,1,Horror,Horror|Psychedelic|Dark|Adventure|Point & Click|Surreal|Atmospheric,1,2026-12-07
 1208520,The Alchemist's House,2019-12-24,established,2,Horror,Free to Play|Horror|Adventure|Indie|Gore|First-Person|Psychological,0,2026-12-07
 1209970,Blind Descent,2026-12-02,established,3,Horror,Multiplayer|Survival|Horror|Exploration|Space Sim|Action-Adventure|Immersive Sim,0,2026-12-07
 1210220,Circle,2020-01-17,established,5,Horror,Adventure|Free to Play|Indie|Short|Horror|Psychological Horror|Dark,0,2026-12-07
@@ -1110,7 +1110,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1273260,Corpse Party (2021),2021-10-20,established,1,Horror,Horror|Psychological Horror|Pixel Graphics|Choices Matter|Multiple Endings|Dark|Story Rich,0,2026-12-07
 1273480,The Highrise,2023-11-29,established,1,Survival Horror,Survival Horror|Open World|Crafting|First-Person|Stealth|Open World Survival Craft|Horror,0,2026-12-07
 1274360,幽灵高校(Ghost College),2021-05-28,established,1,Survival Horror,Survival Horror|RPG|2D Platformer|Action-Adventure|2D|Horror|Text-Based,0,2026-12-07
-1274570,DEVOUR,2021-01-28,established,1,Horror,Horror|Online Co-Op|Multiplayer|Survival Horror|Sexual Content|Co-op|Psychological Horror,0,2026-12-07
+1274570,DEVOUR,2021-01-28,established,1,Horror,Horror|Online Co-Op|Multiplayer|Survival Horror|Sexual Content|Co-op|Psychological Horror,1,2026-12-07
 1275660,Sanity of Morris,2021-03-23,established,1,Psychological Horror,Psychological Horror|Detective|First-Person|Action-Adventure|Survival Horror|Horror|Action,0,2026-12-07
 1275890,Baldi's Basics Plus,2020-06-11,established,2,Horror,Roguelike|Horror|Stealth|Procedural Generation|Funny|Retro|Indie,0,2026-12-07
 1277970,I'mitation The Eight Suicide Note,2020-04-19,established,2,Horror,Free to Play|Horror|Action|Indie|Multiplayer|FPS|Gore,0,2026-12-07
@@ -1123,7 +1123,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1283230,Autopsy Simulator,2024-06-06,established,5,Horror,Simulation|Indie|Gore|Nudity|Horror|Medical Sim|First-Person,0,2026-12-07
 1286990,CONSCRIPT: Director’s Cut,2024-07-23,established,1,Survival Horror,Survival Horror|World War I|Horror|Pixel Graphics|Atmospheric|Isometric|Top-Down,0,2026-12-07
 1287250,! Wild Russia !,2020-04-28,established,4,Horror,Adventure|Casual|Action|Horror|Post-apocalyptic|Atmospheric,0,2026-12-07
-1288310,Firework,2021-02-03,established,1,Horror,Horror|Indie|Puzzle|2D|Mystery|Psychological Horror|Atmospheric,0,2026-12-07
+1288310,Firework,2021-02-03,established,1,Horror,Horror|Indie|Puzzle|2D|Mystery|Psychological Horror|Atmospheric,1,2026-12-07
 1291170,Terrordrome - Reign of the Legends,2024-10-17,established,3,Horror,2D Fighter|Action|Horror|Fighting|Dark|Gothic|3D,0,2026-12-07
 1291660,Deeply Dark: Found Footage,2023-10-31,established,1,Psychological Horror,Psychological Horror|Mystery|Horror|Atmospheric|Singleplayer|First-Person|Exploration,0,2026-12-07
 1291790,Lakeview Cabin 2,2023-10-19,established,1,Horror,Horror|Survival Horror|Psychological Horror|Sandbox|Exploration|Tactical|Survival,0,2026-12-07
@@ -1140,13 +1140,13 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1298530,Self-Isolation,2020-12-02,established,5,Horror,Indie|Atmospheric|Dark|Adventure|Horror|Simulation|Singleplayer,0,2026-12-07
 1299060,NOROI KAGO: the Grudged Domain,2025-04-30,established,2,Horror,Co-op|Horror|Online Co-Op|Action-Adventure|3D Platformer|Action|3D,0,2026-12-07
 1301720,Escape Room - Der kranke Kollege,2020-09-05,established,3,Horror,Multiplayer|Free to Play|Horror|Puzzle|Investigation|Adventure|Logic,0,2026-12-07
-1302240,Labyrinthine,2023-08-18,established,1,Horror,Horror|Online Co-Op|Co-op|Multiplayer|Puzzle|Psychological Horror|Procedural Generation,0,2026-12-07
+1302240,Labyrinthine,2023-08-18,established,1,Horror,Horror|Online Co-Op|Co-op|Multiplayer|Puzzle|Psychological Horror|Procedural Generation,1,2026-12-07
 1302800,Chair F*cking Simulator,2020-07-07,established,1,Psychological Horror,Psychological Horror|Dating Sim|Creature Collector|Horror|LGBTQ+|Romance|Incremental,0,2026-12-07
 1303390,screamdown,2023-12-23,established,4,Horror,Multiplayer|Casual|Indie|Horror|PvP|Action|Satire,0,2026-12-07
 1304350,Urge,2021-11-15,established,2,Survival Horror,Open World Survival Craft|Survival Horror|Atmospheric|Base Building|Sandbox|Exploration|Building,0,2026-12-07
 1304510,SCP: Nine-Tailed Fox,2022-02-02,established,3,Horror,Early Access|Free to Play|Horror|Multiplayer|FPS|Action|Exploration,0,2026-12-07
 1304640,Related,2020-05-14,established,5,Psychological Horror,Adventure|Indie|Gore|Violent|Psychological Horror|Story Rich|Hand-drawn,0,2026-12-07
-1304930,The Outlast Trials,2024-03-05,established,1,Horror,Horror|Multiplayer|Co-op|Survival Horror|Psychological Horror|First-Person|PvE,0,2026-12-07
+1304930,The Outlast Trials,2024-03-05,established,1,Horror,Horror|Multiplayer|Co-op|Survival Horror|Psychological Horror|First-Person|PvE,1,2026-12-07
 1305050,Lightless,2020-06-19,established,2,Horror,Free to Play|Horror|Indie|Puzzle|Point & Click|Adventure|Atmospheric,0,2026-12-07
 1305300,Love Love School Days,2023-02-06,established,3,Horror,Cute|Dating Sim|Horror|Action Roguelike|Exploration|Roguelike|FPS,0,2026-12-07
 1306750,黑色花与红山羊 / Black Datura & Red Goat,2020-08-20,established,3,Horror,RPG|Adventure|Horror|Thriller|Mystery|Anime|Psychological Horror,0,2026-12-07
@@ -1167,7 +1167,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1322300,Tsugunohi,2021-08-12,established,1,Horror,Horror|Psychological Horror|Adventure|Story Rich|Walking Simulator|2D|Side Scroller,0,2026-12-07
 1325890,SILT,2022-06-01,established,4,Horror,Puzzle|Adventure|Atmospheric|Horror|Dark|Surreal|Indie,0,2026-12-07
 1325970,Ghost of Tomorrow: Chapter 1,2021-03-23,established,5,Horror,Gore|Indie|Casual|Simulation|Horror|First-Person|Survival Horror,0,2026-12-07
-1326470,Sons Of The Forest,2024-02-22,established,5,Survival Horror,Survival|Open World|Multiplayer|Co-op|Survival Horror|Base Building|Horror,0,2026-12-07
+1326470,Sons Of The Forest,2024-02-22,established,5,Survival Horror,Survival|Open World|Multiplayer|Co-op|Survival Horror|Base Building|Horror,1,2026-12-07
 1329540,CROSSBOW: Bloodnight,2020-09-24,established,5,Horror,Arena Shooter|Boomer Shooter|FPS|Action|Horror|Difficult|Shooter,0,2026-12-07
 1333920,"A Place, Forbidden",2020-06-25,established,1,Horror,Horror|Lovecraftian|Atmospheric|Singleplayer|Puzzle|Adventure|First-Person,0,2026-12-07
 1334010,Last Room,2021-06-14,established,4,Horror,Exploration|Hidden Object|Strategy|Horror|3D|Action|Choices Matter,0,2026-12-07
@@ -1198,7 +1198,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1359900,Gone Golfing,2020-11-04,established,1,Horror,Horror|Survival Horror|Atmospheric|Physics|Action-Adventure|First-Person|Story Rich,0,2026-12-07
 1360620,"20,000 Miles Under the Sea",2020-07-27,established,1,Horror,Horror|Simulation|Underwater|Submarine|Idler|Experimental|3D,0,2026-12-07
 1361000,In Silence,2021-10-29,established,1,Horror,Horror|Multiplayer|Online Co-Op|Survival Horror|Co-op|Psychological Horror|Survival,0,2026-12-07
-1361320,The Room 4: Old Sins,2021-02-11,established,5,Lovecraftian,Puzzle|Mystery|Point & Click|Adventure|Lovecraftian|Escape Room|Singleplayer,0,2026-12-07
+1361320,The Room 4: Old Sins,2021-02-11,established,5,Lovecraftian,Puzzle|Mystery|Point & Click|Adventure|Lovecraftian|Escape Room|Singleplayer,1,2026-12-07
 1361810,be you 2,2020-07-18,established,4,Horror,Visual Novel|Choices Matter|Choose Your Own Adventure|Horror|Life Sim|RPG|Interactive Fiction,0,2026-12-07
 1363360,Noch,2023-10-01,established,5,Survival Horror,Atmospheric|Exploration|Post-apocalyptic|Story Rich|Survival Horror|Gothic|Adventure,0,2026-12-07
 1363430,Propagation VR,2020-09-25,established,3,Horror,VR|Action|Horror|Free to Play|Zombies|Multiplayer|Gore,0,2026-12-07
@@ -1232,7 +1232,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1389160,Dark Fracture: Prologue,2020-08-25,established,1,Horror,Horror|Adventure|First-Person|Exploration|Indie|Free to Play|Survival Horror,0,2026-12-07
 1390070,Ad Infernum,2024-02-29,established,2,Survival Horror,Immersive Sim|Survival Horror|Psychological Horror|Atmospheric|Demons|Action|Dark,0,2026-12-07
 1391450,Case 00: The Cannibal Boy,2020-09-18,established,4,Horror,Visual Novel|LGBTQ+|Psychological|Horror|Mystery|Dark Humor|Dark Comedy,0,2026-12-07
-1392820,Milk inside a bag of milk inside a bag of milk,2020-08-26,established,2,Psychological Horror,Visual Novel|Psychological Horror|Horror|Experimental|Psychological|Abstract|Interactive Fiction,0,2026-12-07
+1392820,Milk inside a bag of milk inside a bag of milk,2020-08-26,established,2,Psychological Horror,Visual Novel|Psychological Horror|Horror|Experimental|Psychological|Abstract|Interactive Fiction,1,2026-12-07
 1392860,Little Nightmares III,2025-10-09,established,3,Horror,Co-op|Adventure|Horror|Multiplayer|Puzzle|Online Co-Op|Atmospheric,0,2026-12-07
 1393210,Dashie's Puh-ranormal Activity,2021-11-04,established,1,Horror,Horror|Action|Adventure|Survival Horror|Survival|Supernatural|Thriller,0,2026-12-07
 1393830,INFLUXIS,2026-01-26,established,5,Horror,Open World|Casual|Survival|Open World Survival Craft|Horror|Survival Horror|3D,0,2026-12-07
@@ -1264,7 +1264,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1418540,SEARCH PARTY: Director's Cut,2021-03-04,established,1,Horror,Horror|Exploration|Action|Survival|Action-Adventure|Adventure|2D,0,2026-12-07
 1419370,Cooking Companions: Appetizer Edition,2020-10-06,established,2,Psychological Horror,Visual Novel|Psychological Horror|Anime|Cute|Horror|Free to Play|Casual,0,2026-12-07
 1420740,Your amazing T-Gotchi!,2020-10-08,established,1,Horror,Horror|Pixel Graphics|Dating Sim|Multiple Endings|Nudity|Choices Matter|Story Rich,0,2026-12-07
-1421250,Tiny Bunny,2025-12-05,established,2,Horror,Visual Novel|Horror|Story Rich|Atmospheric|Dark|Psychological Horror|Choices Matter,0,2026-12-07
+1421250,Tiny Bunny,2025-12-05,established,2,Horror,Visual Novel|Horror|Story Rich|Atmospheric|Dark|Psychological Horror|Choices Matter,1,2026-12-07
 1425130,Forgotten Hill First Steps,2021-06-10,established,4,Horror,Adventure|Puzzle|Point & Click|Horror|Investigation|2D|First-Person,0,2026-12-07
 1426010,STASIS: BONE TOTEM,2023-05-31,established,5,Horror,Point & Click|Adventure|Isometric|Puzzle|Horror|Psychological Horror|Story Rich,0,2026-12-07
 1426280,Hello Puppets! VR,2020-10-22,established,4,Horror,Adventure|Exploration|VR|Horror|Walking Simulator|Story Rich|Gore,0,2026-12-07
@@ -1274,7 +1274,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1431850,The Tartarus Key,2023-05-31,established,2,Psychological Horror,Adventure|Psychological Horror|Exploration|Singleplayer|Choices Matter|Escape Room|Multiple Endings,0,2026-12-07
 1432620,Aimi,2020-10-20,established,4,Psychological Horror,Story Rich|Dark|Puzzle|Psychological Horror|Choices Matter|Exploration|Psychological,0,2026-12-07
 1432960,Eight,2020-11-04,established,1,Horror,Horror|Psychological Horror|Interactive Fiction|First-Person|Indie|Exploration|Story Rich,0,2026-12-07
-1433140,The Texas Chain Saw Massacre,2023-08-18,established,1,Horror,Horror|Multiplayer|Gore|Survival Horror|Team-Based|PvP|Third Person,0,2026-12-07
+1433140,The Texas Chain Saw Massacre,2023-08-18,established,1,Horror,Horror|Multiplayer|Gore|Survival Horror|Team-Based|PvP|Third Person,1,2026-12-07
 1433320,Mortal Decay,2020-10-28,established,1,Horror,Horror|First-Person|Survival Horror|Psychological Horror|Atmospheric|Singleplayer|Survival,0,2026-12-07
 1433340,Happy's Humble Burger Farm,2021-12-03,established,1,Horror,Horror|First-Person|Atmospheric|Dark Humor|Adventure|Pixel Graphics|Immersive Sim,0,2026-12-07
 1435970,Anomalous,2024-09-22,established,4,Horror,Action|FPS|Shooter|Horror|Stylized|Old School|Combat,0,2026-12-07
@@ -1296,7 +1296,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1448000,迷离诡夜 blurred weird night,2023-11-16,established,1,Horror,Horror|Puzzle|Sexual Content|Exploration|FPS|Nudity|Adventure,0,2026-12-07
 1448760,The Plane Effect,2021-09-23,established,5,Horror,Isometric|Atmospheric|Adventure|Dystopian |Horror|Cinematic|2.5D,0,2026-12-07
 1448800,BioCrisis,2020-11-09,established,3,Horror,Action|Pixel Graphics|Horror|Arcade|Singleplayer|On-Rails Shooter|Score Attack,0,2026-12-07
-1449690,The Walking Dead: The Telltale Definitive Series,2020-10-29,established,5,Horror,Choices Matter|Story Rich|Interactive Fiction|Multiple Endings|Horror|Zombies|Comic Book,0,2026-12-07
+1449690,The Walking Dead: The Telltale Definitive Series,2020-10-29,established,5,Horror,Choices Matter|Story Rich|Interactive Fiction|Multiple Endings|Horror|Zombies|Comic Book,1,2026-12-07
 1450180,Haunt Chaser,2021-10-06,established,2,Horror,Online Co-Op|Horror|Action|Early Access|Psychological Horror|Co-op|Co-op Campaign,0,2026-12-07
 1450830,At Dead Of Night,2020-11-19,established,1,Survival Horror,Survival Horror|Horror|Strategy|Investigation|Supernatural|Point & Click|First-Person,0,2026-12-07
 1451740,Children of Silentown: Prologue,2020-11-25,established,1,Horror,Horror|Point & Click|Female Protagonist|Cute|2D|Psychological Horror|Story Rich,0,2026-12-07
@@ -1306,7 +1306,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1456230,Cthulhu: Death Escape / 克苏鲁:死亡逃脱 Prototype,2022-01-15,established,1,Lovecraftian,Lovecraftian|Psychological Horror|Horror|Shooter|Post-apocalyptic|Puzzle|Hidden Object,0,2026-12-07
 1456940,Level Zero: Extraction,2025-01-29,established,1,Survival Horror,Survival Horror|PvP|Extraction Shooter|Aliens|FPS|PvE|Multiplayer,0,2026-12-07
 1457740,Stars Die,2020-12-04,established,2,Psychological Horror,Sci-fi|Psychological Horror|Multiple Endings|Walking Simulator|Lovecraftian|Story Rich|Nonlinear,0,2026-12-07
-1458140,Pacific Drive,2024-02-21,established,5,Survival Horror,Driving|Survival|Exploration|Story Rich|Survival Horror|Crafting|Atmospheric,0,2026-12-07
+1458140,Pacific Drive,2024-02-21,established,5,Survival Horror,Driving|Survival|Exploration|Story Rich|Survival Horror|Crafting|Atmospheric,1,2026-12-07
 1458560,I'm on Observation Duty 3,2020-11-13,established,2,Psychological Horror,VR|Psychological Horror|Survival Horror|Psychological|Horror|Adventure|Puzzle,0,2026-12-07
 1458980,Misery Mansion,2021-01-19,established,1,Horror,Horror|Psychological Horror|Survival Horror|Stealth|Psychological|Artificial Intelligence|Dark,0,2026-12-07
 1459910,Isolomus,2020-12-04,established,3,Psychological Horror,Indie|Short|Psychological Horror|Casual|Surreal|Dark Humor|Adventure,0,2026-12-07
@@ -1320,7 +1320,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1469370,Lighthouse Keeper,2020-11-22,established,3,Horror,Adventure|Experimental|Horror|Survival Horror|Cinematic|Minimalist|Noir,0,2026-12-07
 1470420,Re:Turn 2 - Runaway,2022-01-28,established,2,Horror,Adventure|Horror|Indie|Psychological Horror|Singleplayer|2D|Atmospheric,0,2026-12-07
 1473960,Wreck Runners,2026-07-16,established,1,Horror,Horror|Online Co-Op|Physics|Comedy|Multiplayer|Funny|PvE,0,2026-12-07
-1475810,Ghostwire: Tokyo,2022-03-24,established,5,Horror,Singleplayer|Open World|Supernatural|First-Person|Horror|Action-Adventure|Action,0,2026-12-07
+1475810,Ghostwire: Tokyo,2022-03-24,established,5,Horror,Singleplayer|Open World|Supernatural|First-Person|Horror|Action-Adventure|Action,1,2026-12-07
 1479500,Rail of Möbius,2021-08-31,established,3,Psychological Horror,Visual Novel|Time Travel|Psychological Horror|Story Rich|Horror|Puzzle|Word Game,0,2026-12-07
 1480830,Evil Tonight,2021-10-14,established,2,Survival Horror,Pixel Graphics|Survival Horror|Action-Adventure|Female Protagonist|Mystery|Horror|2D,0,2026-12-07
 1480990,Mother Hub,2025-04-23,established,1,Horror,Horror|Sci-fi|Space|FPS|Lore-Rich|Action-Adventure|Shooter,0,2026-12-07
@@ -1565,6 +1565,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1738710,SCP: Observer,2023-04-25,established,1,Horror,Horror|Survival Horror|Resource Management|Difficult|Multiplayer|Supernatural|First-Person,0,2026-12-07
 1740100,At Home Alone Final,2021-12-31,established,2,Psychological Horror,Free to Play|Psychological Horror|Pixel Graphics|RPG|Horror|Multiple Endings|Mystery,0,2026-12-07
 1740730,Flesh Water,2021-11-03,established,2,Horror,Free to Play|Horror|Psychological Horror|Female Protagonist|Multiple Endings|Walking Simulator|Dark,0,2026-12-07
+1743380,SCP: Doki Doki Anomaly,2021-10-07,established,1,Psychological Horror,Psychological Horror|Anime|Cute|Dating Sim|Story Rich|Romance|Visual Novel,0,2026-12-08
 1745430,Beasts of Burden,2022-04-06,established,3,Psychological Horror,RPG|2D|Psychological Horror|Horror|Dark|Puzzle|Pixel Graphics,0,2026-12-07
 1745480,Phantom Project,2021-10-12,established,5,Horror,Third Person|Supernatural|Singleplayer|Female Protagonist|Horror|Adventure|Indie,0,2026-12-07
 1746870,Serene Asylum,2021-10-05,established,3,Psychological Horror,Exploration|Puzzle|Psychological Horror|Story Rich|Casual|Free to Play|Multiplayer,0,2026-12-07
@@ -1578,7 +1579,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1763050,Fears to Fathom - Norwood Hitchhike,2022-01-06,established,1,Psychological Horror,Psychological Horror|Horror|Atmospheric|Retro|Thriller|Story Rich|Dark,0,2026-12-07
 1763110,PROJECT: Halloween,2021-10-21,established,3,Psychological Horror,Visual Novel|Casual|Psychological Horror|Horror|Female Protagonist|2D|Linear,0,2026-12-07
 1765780,ADACA,2022-07-25,established,5,Horror,FPS|Old School|Atmospheric|Exploration|Horror|Retro|Action,0,2026-12-07
-1766740,Choo-Choo Charles,2022-12-09,established,1,Survival Horror,Survival Horror|Open World|Horror|Singleplayer|First-Person|Trains|Shooter,1,2026-12-07
+1766740,Choo-Choo Charles,2022-12-09,established,1,Survival Horror,Survival Horror|Horror|Open World|Singleplayer|First-Person|Trains|Shooter,1,2026-12-07
 1767320,그레텔과 윈슬로의 별장,2022-01-19,established,5,Horror,Adventure|Puzzle|Point & Click|Exploration|Horror|Free to Play|2D,0,2026-12-07
 1769320,Athanasy,2022-04-13,established,3,Horror,Visual Novel|Text-Based|Horror|2D|Lore-Rich|Post-apocalyptic|Sci-fi,0,2026-12-07
 1770460,Halloween SEX Party [18+],2021-10-29,established,3,Horror,Nudity|Sexual Content|Horror|Hentai|Casual|Dating Sim|Survival Horror,0,2026-12-07
@@ -1944,7 +1945,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 2171440,Fear & Hunger 2: Termina,2022-12-09,established,1,Survival Horror,Survival Horror|Dark Fantasy|Horror|RPG|JRPG|Psychological Horror|Party-Based RPG,0,2026-12-07
 2171560,Morbid: The Lords of Ire,2024-05-17,established,5,Horror,Hack and Slash|Souls-like|Female Protagonist|Difficult|Horror|Action-Adventure|3D,0,2026-12-07
 2171650,Walking In The Abyss - Definitive Edition,2022-10-17,established,2,Survival Horror,Action|Survival Horror|Psychological Horror|2D|Singleplayer|Text-Based|Indie,0,2026-12-07
-2172010,Until Dawn™,2024-10-04,established,2,Horror,Choices Matter|Horror|Multiple Endings|Adventure|Choose Your Own Adventure|Singleplayer|Interactive Fiction,0,2026-12-07
+2172010,Until Dawn™,2024-10-04,established,2,Horror,Choices Matter|Horror|Multiple Endings|Adventure|Choose Your Own Adventure|Singleplayer|Story Rich,0,2026-12-07
 2172260,The Complex: Expedition,2025-07-18,established,1,Horror,Horror|Exploration|Realistic|Singleplayer|Psychological Horror|Story Rich|Action,0,2026-12-07
 2173460,Echoes of the Living,2025-10-31,established,2,Survival Horror,Early Access|Survival Horror|Zombies|Horror|Post-apocalyptic|Dark|Psychological Horror,0,2026-12-07
 2174620,Agelast,2022-11-09,established,1,Horror,Horror|Realistic|Survival Horror|3D Platformer|3D|Psychological Horror|First-Person,0,2026-12-07
@@ -2036,7 +2037,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 2255370,Directive 8020,2026-05-12,established,3,Horror,Choices Matter|Adventure|Horror|Survival Horror|Psychological Horror|Multiple Endings|Choose Your Own Adventure,0,2026-12-07
 2257460,File Destined,2023-02-25,established,2,Psychological Horror,Adventure|Psychological Horror|Survival Horror|Dark|Walking Simulator|Singleplayer|Exploration,0,2026-12-07
 2258670,Crawlspace 2,2023-01-18,established,1,Horror,Horror|Strategy|Action|Singleplayer|VR|Survival Horror|Supernatural,0,2026-12-07
-2259310,ORDER 13,2025-03-10,established,1,Survival Horror,Survival Horror|Cats|Immersive Sim|Psychological Horror|Horror|First-Person|Simulation,0,2026-12-07
+2259310,ORDER 13,2025-03-10,established,1,Survival Horror,Survival Horror|Immersive Sim|Psychological Horror|Cats|Horror|First-Person|Simulation,0,2026-12-07
 2262770,Garten of Banban 2,2023-03-03,established,1,Horror,Horror|Singleplayer|First-Person|Puzzle|Psychological Horror|Cartoony|Dark,0,2026-12-07
 2264020,Saiko no sutoka no shiki,2024-01-23,established,3,Horror,Action|Adventure|Horror|Action-Adventure|3D|Anime|FPS,0,2026-12-07
 2267930,MITE - Terror in the forest,2023-04-14,established,1,Horror,Horror|Exploration|Narrative|Psychological Horror|Survival Horror|Action-Adventure|Demons,0,2026-12-07
@@ -2176,6 +2177,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 2444470,Terminal 81,2023-07-28,established,4,Psychological Horror,Action|Job Simulator|Mystery|Psychological Horror|Retro|Casual|Noir,0,2026-12-07
 2446540,SLEEP AWAKE,2025-12-02,established,1,Psychological Horror,Psychological Horror|First-Person|Dystopian |Walking Simulator|Immersive|Atmospheric|Psychedelic,0,2026-12-07
 2447100,Scarred,2025-04-16,established,2,Horror,Adventure|Horror|Psychological Horror|Dark|Atmospheric|3D|Survival Horror,0,2026-12-07
+2448980,Ticy Adventure Club : Queen of the Spring,2025-04-30,established,3,Psychological Horror,RPG|Story Rich|Psychological Horror|Horror|Puzzle|Female Protagonist|Interactive Fiction,0,2026-12-08
 2450040,Aftershock: Coastline,2025-11-18,established,4,Horror,Atmospheric|Dark|FPS|Horror|Old School|Lovecraftian|Dystopian ,0,2026-12-07
 2450780,Rainbow Gate,2026-01-30,established,2,Horror,Adventure|Horror|Survival|Survival Horror|Puzzle|3D|Cinematic,0,2026-12-07
 2453060,Dreamcore,2025-01-23,established,3,Psychological Horror,Exploration|Walking Simulator|Psychological Horror|First-Person|Surreal|3D|Horror,0,2026-12-07
@@ -2378,6 +2380,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 2714970,Backrooms Media,2025-12-16,established,4,Psychological Horror,Co-op|Multiplayer|Casual|Psychological Horror|Horror|Online Co-Op|Survival Horror,0,2026-12-07
 2715280,Meet Your Oshi,2024-01-05,established,1,Horror,Horror|Robots|Survival Horror|Simulation|Point & Click|First-Person|Strategy,0,2026-12-07
 2716110,[Chilla's Art] Jisatsu | 自撮,2023-12-15,established,1,Horror,Horror|Psychological Horror|Immersive Sim|Realistic|Demons|First-Person|Atmospheric,0,2026-12-07
+2716830,Don't Fret,2026-12-08,new_release,1,Horror,Horror|Psychological Horror|Survival Horror|Puzzle|Stealth|First-Person|Story Rich,0,2026-12-08
 2719940,The Bonerooms,2024-10-30,established,1,Horror,Horror|Multiplayer|Free to Play|First-Person|Action|Surreal|Casual,0,2026-12-07
 2720430,Deteriorate.1,2024-01-19,established,3,Horror,RPG|Side Scroller|Horror|Puzzle|Difficult|2D|Dialogue Heavy,0,2026-12-07
 2720950,Grunn,2024-10-04,established,1,Horror,Horror|Multiple Endings|Choices Matter|Mystery|Simulation|Adventure|Farming Sim,0,2026-12-07
@@ -2595,7 +2598,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 2947440,SILENT HILL f,2025-09-24,established,1,Psychological Horror,Psychological Horror|Horror|Female Protagonist|Survival Horror|Story Rich|Souls-like|Action,0,2026-12-07
 2947800,Paranormal place,2024-07-24,established,1,Horror,Horror|Psychological Horror|Walking Simulator|Atmospheric|Adventure|Psychedelic|Realistic,0,2026-12-07
 2947840,Dead Blue Rose,2024-06-17,established,2,Horror,Free to Play|Horror|Multiplayer|Survival Horror|Psychological Horror|Co-op|Atmospheric,0,2026-12-07
-2948120,Cursed Profit,2026-11-07,new_release,2,Horror,Early Access|Horror|Co-op|Online Co-Op|Psychological Horror|Survival Horror|Loot,1,2026-12-07
+2948120,Cursed Profit,2026-11-07,new_release,2,Horror,Early Access|Horror|Co-op|Online Co-Op|Psychological Horror|Survival Horror|Loot,0,2026-12-07
 2948790,CROWDED. FOLLOWED.,2024-10-24,established,1,Horror,Horror|Psychological Horror|Survival Horror|Supernatural|Thriller|First-Person|Jump Scare,0,2026-12-07
 2949120,No Vacation for an Executioner,2026-03-23,established,1,Horror,Horror|Survival Horror|Action|Retro|Adventure|Dystopian |Indie,0,2026-12-07
 2949910,ANGST: A TALE OF SURVIVAL,2025-12-05,established,5,Horror,Exploration|Sandbox|Action-Adventure|Third Person|Horror|Post-apocalyptic|Open World,0,2026-12-07
@@ -2661,7 +2664,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3002510,REPOSE,2025-04-14,established,1,Horror,Horror|Pixel Graphics|Sci-fi|Grid-Based Movement|Singleplayer|Puzzle|Shooter,0,2026-12-07
 3004140,LockYourDoor,2025-11-17,established,1,Horror,Horror|Multiplayer|Psychological Horror|First-Person|Online Co-Op|Co-op|Exploration,0,2026-12-07
 3004390,The Cave Diver,2026-08-12,established,4,Psychological Horror,Philosophical|Underground|Indie|Psychological Horror|Difficult|Puzzle Platformer|Adventure,0,2026-12-07
-3005700,The last keeper,2026-11-10,new_release,1,Psychological Horror,Psychological Horror|Job Simulator|Survival Horror|Horror|First-Person|Survival|Atmospheric,1,2026-12-07
+3005700,The last keeper,2026-11-10,new_release,1,Psychological Horror,Psychological Horror|Job Simulator|Survival Horror|Horror|First-Person|Survival|Atmospheric,0,2026-12-07
 3007660,Bella Wants Blood,2024-07-24,established,3,Horror,Tower Defense|Roguelike|Horror|Funny|Hand-drawn|Choices Matter|Dark,0,2026-12-07
 3008130,Dying Light: The Beast,2025-09-18,established,5,Horror,Zombies|Open World|Multiplayer|Parkour|Horror|First-Person|Action,0,2026-12-07
 3009040,Roswell Ranch,2024-08-22,established,1,Horror,Horror|Survival Horror|Sci-fi|Shooter|First-Person|Singleplayer|3D,0,2026-12-07
@@ -2680,7 +2683,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3018430,7th Floor,2025-10-31,established,1,Horror,Horror|Story Rich|Puzzle|Psychological Horror|Shooter|Action|First-Person,0,2026-12-07
 3018830,One Night With Kawaii,2024-06-21,established,4,Psychological Horror,Stealth|RPG|Hack and Slash|Psychological Horror|Romance|Action|Anime,0,2026-12-07
 3018910,Homeless,2024-08-03,established,2,Horror,Adventure|Horror|Action|FPS|3D|1990's|Atmospheric,0,2026-12-07
-3019020,Unseen Beings,2026-11-27,new_release,2,Horror,Retro|Horror|Adventure|Stealth|First-Person|Atmospheric|Puzzle,1,2026-12-07
+3019020,Unseen Beings,2026-11-27,new_release,2,Horror,Retro|Horror|Adventure|Stealth|First-Person|Atmospheric|Puzzle,0,2026-12-07
 3019060,7Years,2026-10-27,new_release,2,Horror,Early Access|Horror|Multiplayer|Online Co-Op|Psychological Horror|Action|Co-op,0,2026-12-07
 3019550,Riddlewood Manor,2025-10-22,established,5,Horror,Puzzle|Dark Humor|Story Rich|Adventure|Horror|Point & Click|Funny,0,2026-12-07
 3021620,MUG 🍺,2024-06-18,established,3,Horror,Action|Incremental|Horror|Psychological Horror|2D|Indie|Casual,0,2026-12-07
@@ -2701,6 +2704,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3037620,The Nightmare Chronicles - Horror In Da Hood,2024-10-28,established,1,Horror,Horror|Psychological Horror|Survival Horror|Thriller|Action-Adventure|Realistic|Demons,0,2026-12-07
 3037930,[Bober Bros] The Hole,2024-12-05,established,2,Horror,Adventure|Horror|Psychological Horror|Casual|Action|Atmospheric|Cooking,0,2026-12-07
 3038290,EXPEDITION TO THE BACKROOMS,2025-07-20,established,5,Horror,Walking Simulator|Multiplayer|Exploration|Co-op|Horror|First-Person|Immersive Sim,0,2026-12-07
+3042270,Alex's Sketchbook World,2026-12-07,new_release,4,Psychological Horror,Story Rich|Surreal|Multiple Endings|Psychological Horror|Hand-drawn|Dark Comedy|Psychedelic,0,2026-12-08
 3044030,Ten Bells,2024-08-30,established,2,Psychological Horror,Walking Simulator|Psychological Horror|Horror|Dark|3D|First-Person|Nonlinear,0,2026-12-07
 3048140,Daemonologie,2024-10-01,established,1,Horror,Horror|Choices Matter|Detective|Mystery|Singleplayer|Gothic|Short,0,2026-12-07
 3053390,家屋探索 -Japanese House Exploration-,2024-08-01,established,2,Horror,FPS|Horror|Hidden Object|Action-Adventure|Action|3D|Multiple Endings,0,2026-12-07
@@ -2734,6 +2738,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3080960,Unlucky Chicken,2025-02-05,established,3,Psychological Horror,Adventure|Strategy|Psychological Horror|Female Protagonist|Casual|Combat|Singleplayer,0,2026-12-07
 3083270,Dogs,2024-07-18,established,3,Psychological Horror,Free to Play|Incremental|Psychological Horror|Action|Simulation|Horror|Survival Horror,0,2026-12-07
 3083990,Imaginary Friend Institution,2025-11-18,established,1,Horror,Horror|Exploration|Action RPG|Psychological Horror|RPG|Action-Adventure|Character Customization,0,2026-12-07
+3084700,Whispers Of The Shadow,2026-12-08,new_release,1,Horror,Horror|Psychological Horror|Survival Horror|Story Rich|Dark|Thriller|Action,0,2026-12-08
 3088180,Waffle Cone Willie,2024-10-28,established,1,Horror,Horror|Survival Horror|Psychological Horror|Supernatural|Singleplayer|Atmospheric|Thriller,0,2026-12-07
 3088440,Behind The Backrooms,2024-07-25,established,1,Horror,Horror|Thriller|Puzzle|Co-op|Exploration|RPG|First-Person,0,2026-12-07
 3088670,Fragile Reflection,2025-09-02,established,2,Survival Horror,Gore|Survival Horror|Horror|Third Person|Third-Person Shooter|Female Protagonist|Story Rich,0,2026-12-07
@@ -2784,6 +2789,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3133610,Sivi's Factory,2024-09-27,established,2,Horror,Free to Play|Horror|Singleplayer|Puzzle|Action|Robots|Psychological Horror,0,2026-12-07
 3134550,Kaf village,2024-08-16,established,2,Horror,Action|Horror|Singleplayer|Multiplayer|Action RPG|3D Platformer|Free to Play,0,2026-12-07
 3135050,Cursed Ones,2024-10-25,established,1,Horror,Horror|Online Co-Op|Multiplayer|Stealth|Violent|Survival Horror|Mystery,0,2026-12-07
+3137560,The Liminal Dimension,2024-11-27,established,5,Psychological Horror,Adventure|Casual|Simulation|Walking Simulator|Psychological Horror|Horror|Video Production,0,2026-12-08
 3137930,IMPETUM,2024-11-05,established,1,Psychological Horror,Psychological Horror|Horror|Supernatural|Hack and Slash|Walking Simulator|Simulation|Thriller,0,2026-12-07
 3139140,This Is Not Your House,2024-08-23,established,2,Horror,Interactive Fiction|Horror|Visual Novel|Psychological Horror|Surreal|Choose Your Own Adventure|Choices Matter,0,2026-12-07
 3143990,Restless Grounds,2024-12-12,established,1,Horror,Horror|Exploration|FPS|Boomer Shooter|Action-Adventure|Retro|Shooter,0,2026-12-07
@@ -2988,7 +2994,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3370490,Giggleland,2026-10-26,established,1,Psychological Horror,Psychological Horror|Singleplayer|Story Rich|Adventure|First-Person|Lore-Rich|Horror,0,2026-12-07
 3370870,Berry Bury Berry,2026-01-29,established,3,Psychological Horror,Incremental|3D|Psychological Horror|First-Person|Physics|Singleplayer|Surreal,0,2026-12-07
 3372090,HELL OF FEAR: Mind Breach,2025-12-05,established,1,Horror,Horror|Space|First-Person|Shooter|Sci-fi|Survival Horror|Action-Adventure,0,2026-12-07
-3372990,The Backrooms: Liminalphobia,2026-11-07,new_release,2,Horror,Early Access|Horror|Multiplayer|Online Co-Op|Psychological Horror|Co-op|Survival Horror,1,2026-12-07
+3372990,The Backrooms: Liminalphobia,2026-11-07,new_release,2,Horror,Early Access|Horror|Multiplayer|Online Co-Op|Psychological Horror|Co-op|Survival Horror,0,2026-12-07
 3373660,Look Outside,2025-03-21,established,3,Horror,RPG|Pixel Graphics|Horror|Survival Horror|Lovecraftian|Turn-Based Combat|Adventure,0,2026-12-07
 3373960,holo8,2025-02-12,established,3,Psychological Horror,Escape Room|Walking Simulator|Psychological Horror|Cute|Horror|Relaxing|Simulation,0,2026-12-07
 3376250,Nine-Ball Roulette,2025-12-04,established,4,Horror,Multiplayer|Billiards|Dark|Horror|Simulation|Online Co-Op|Casual,0,2026-12-07
@@ -3048,8 +3054,8 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3451970,BACKROOMS ANOMALY,2026-07-24,established,4,Horror,Exploration|Puzzle|Immersive Sim|Horror|Walking Simulator|Underground|Psychological Horror,0,2026-12-07
 3453910,Happy's Humble Burger Cult,2026-07-16,established,4,Horror,Online Co-Op|Simulation|Cooking|Horror|Comedy|Atmospheric|Dark Humor,0,2026-12-07
 3459210,Veil of Sanity,2025-04-01,established,3,Horror,Exploration|First-Person|Horror|Action-Adventure|Action|Psychological Horror|Story Rich,0,2026-12-07
-3459340,Lacey's Flash Games,2026-10-31,established,1,Psychological Horror,Psychological Horror|Cute|Horror|Point & Click|Puzzle|Action|2D,0,2026-12-07
-3460230,Rake: The lake,2026-11-16,new_release,1,Survival Horror,Survival Horror|Online Co-Op|Hunting|First-Person|Atmospheric|Horror|3D,1,2026-12-07
+3459340,Lacey's Flash Games,2026-10-31,established,1,Psychological Horror,Psychological Horror|Cute|Horror|Point & Click|Puzzle|Action|Singleplayer,0,2026-12-07
+3460230,Rake: The lake,2026-11-16,new_release,1,Survival Horror,Survival Horror|Online Co-Op|Hunting|First-Person|Atmospheric|Horror|3D,0,2026-12-07
 3460910,Whale Flesh,2025-02-10,established,2,Psychological Horror,Adventure|Psychological Horror|Horror|Dystopian |Indie|Atmospheric|Short,0,2026-12-07
 3461060,New Face On The Block,2026-02-02,established,2,Psychological Horror,Atmospheric|Psychological Horror|Horror|First-Person|Realistic|Thriller|Walking Simulator,0,2026-12-07
 3461300,I'm Truely a Good Guy!,2025-04-01,established,5,Horror,Social Deduction|Casual|Dark|First-Person|Horror|Cartoony|Sci-fi,0,2026-12-07
@@ -3065,12 +3071,13 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3480930,Midnight Taco,2025-03-21,established,1,Horror,Horror|Psychological Horror|Atmospheric|Psychological|First-Person|Indie,0,2026-12-07
 3481320,Deckline,2025-05-07,established,2,Psychological Horror,Card Game|Psychological Horror|Atmospheric|Tabletop|War|Board Game|Card Battler,0,2026-12-07
 3481710,My Sleeping Girlfriend,2025-10-17,established,1,Horror,Horror|Psychological Horror|Thriller|Walking Simulator|Survival Horror|Adventure|Story Rich,0,2026-12-07
+3484010,Immortum,2026-12-08,new_release,1,Psychological Horror,Psychological Horror|Sci-fi|Atmospheric|Dark|Survival Horror|Horror|Puzzle,0,2026-12-08
 3491960,Lost Liminal,2026-11-04,new_release,1,Horror,Horror|Atmospheric|Psychological Horror|First-Person|Mystery|Puzzle|Action,0,2026-12-07
 3493610,THREAT -SCREAM AND ESCAPE-,2025-04-02,established,3,Horror,Action|Casual|Horror|Realistic|3D|Survival Horror|Psychological Horror,0,2026-12-07
 3495730,Lucid Blocks,2026-03-12,established,5,Psychological Horror,Psychedelic|Surreal|Atmospheric|Sandbox|Psychological Horror|Open World|Voxel,0,2026-12-07
 3500750,Score the Fear,2025-07-03,established,2,Horror,Adventure|Horror|Emotional|Dark Comedy|Walking Simulator|Singleplayer|Indie,0,2026-12-07
 3500800,DreadOut Remastered Collection,2025-05-14,established,2,Survival Horror,Adventure|Survival Horror|Horror|3D|Third Person|Female Protagonist|Exploration,0,2026-12-07
-3504050,Hillthorn,2026-11-10,established,5,Lovecraftian,Investigation|Adventure|Puzzle|Detective|Lovecraftian|Horror|Point & Click,1,2026-12-07
+3504050,Hillthorn,2026-11-10,established,5,Lovecraftian,Investigation|Adventure|Puzzle|Detective|Lovecraftian|Horror|Point & Click,0,2026-12-07
 3505850,Schizo Dark,2025-02-20,established,4,Horror,Action|Hidden Object|Shooter|Horror|Combat|Singleplayer|2D,0,2026-12-07
 3506630,Thin Threads,2025-02-18,established,4,Horror,Simulation|Realistic|Cinematic|Horror|Psychological Horror|Psychological|Walking Simulator,0,2026-12-07
 3506830,Out of the Shadows,2026-10-20,new_release,1,Horror,Horror|Online Co-Op|Escape Room|Puzzle|First-Person|Exploration|Atmospheric,0,2026-12-07
@@ -3085,7 +3092,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3525970,Horripilant,2026-02-20,established,3,Horror,Incremental|Idler|Horror|Pixel Graphics|Casual|Puzzle|Dungeon Crawler,0,2026-12-07
 3528280,Crime Detective: Red Flags,2025-10-21,established,1,Psychological Horror,Psychological Horror|Horror|Detective|Adventure|Realistic|Dark|Casual,0,2026-12-07
 3528970,Unmourned,2025-11-17,established,1,Psychological Horror,Psychological Horror|Horror|Survival Horror|Action|Exploration|Adventure|Mystery Dungeon,0,2026-12-07
-3529660,HOMEPAGE,2026-11-06,new_release,1,Horror,Horror|Puzzle|Hidden Object|Psychological Horror|Dark|Investigation|Point & Click,1,2026-12-07
+3529660,HOMEPAGE,2026-11-06,new_release,1,Horror,Horror|Puzzle|Hidden Object|Psychological Horror|Dark|Investigation|Point & Click,0,2026-12-07
 3529690,Creepy Tale: Snow Child,2026-05-14,established,5,Horror,Dark|Hand-drawn|Point & Click|2D|Horror|Adventure|Puzzle,0,2026-12-07
 3531640,You Shouldn't Be Here,2025-07-01,established,2,Psychological Horror,Visual Novel|Psychological Horror|Text-Based|Adventure|Psychedelic|Horror|Atmospheric,0,2026-12-07
 3532360,Pirate's Gambit,2026-02-05,established,5,Horror,Strategy|Card Game|Roguelite|3D|Horror|Deckbuilding|Singleplayer,0,2026-12-07
@@ -3157,7 +3164,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3629200,Synthesis of Corruption,2026-01-26,established,1,Horror,Horror|Survival Horror|First-Person|Sci-fi|FPS|Exploration|1990's,0,2026-12-07
 3629290,Paragnosia: Museum,2026-03-30,established,1,Psychological Horror,Psychological Horror|Hidden Object|Atmospheric|Time Manipulation|Stealth|Puzzle|Horror,0,2026-12-07
 3629360,Sanity Loops,2025-09-16,established,2,Horror,Adventure|Horror|Psychological Horror|Thriller|Atmospheric|Psychedelic|Minimalist,0,2026-12-07
-3629430,DREADMOOR,2026-11-09,established,4,Lovecraftian,Early Access|Adventure|Fishing|Lovecraftian|Exploration|Simulation|First-Person,1,2026-12-07
+3629430,DREADMOOR,2026-11-09,established,4,Lovecraftian,Early Access|Adventure|Fishing|Lovecraftian|Exploration|Simulation|First-Person,0,2026-12-07
 3629780,Tingus Goose,2025-12-01,established,1,Psychological Horror,Psychological Horror|Incremental|Strategy|Idler|Management|Simulation|Casual,0,2026-12-07
 3631850,Kyoto Anomaly,2025-05-26,established,1,Psychological Horror,Psychological Horror|Simulation|Walking Simulator|Horror|Hidden Object|Exploration|Realistic,0,2026-12-07
 3633250,Junji Ito Maniac: An Infinite Gaol,2025-11-11,established,2,Horror,Exploration|Horror|Survival Horror|3D|First-Person|Adventure|Puzzle,0,2026-12-07
@@ -3168,14 +3175,15 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3642730,Backrooms: Exit from Supermarket,2025-11-18,established,2,Horror,Early Access|Horror|Psychological Horror|Atmospheric|Dark|Story Rich|Survival Horror,0,2026-12-07
 3645890,GONE Fishing,2026-10-20,established,2,Horror,Action|Horror|Adventure|Fishing|Multiplayer|Online Co-Op|Co-op,0,2026-12-07
 3646810,Mara,2025-11-19,established,1,Psychological Horror,Psychological Horror|Walking Simulator|Horror|Indie|Dark|First-Person|Puzzle,0,2026-12-07
-3646950,Ghost Hunting Journal,2026-11-16,new_release,3,Horror,Visual Novel|Adventure|Horror|Anime|Story Rich|Dark Humor|Interactive Fiction,1,2026-12-07
+3646950,Ghost Hunting Journal,2026-11-16,new_release,3,Horror,Visual Novel|Adventure|Horror|Anime|Story Rich|Dark Humor|Interactive Fiction,0,2026-12-07
 3647480,Unknown Host,2025-05-09,established,1,Horror,Horror|Atmospheric|Psychological Horror|Exploration|Walking Simulator|First-Person|Dark,0,2026-12-07
 3648240,DEATH BURGER,2025-08-05,established,3,Horror,Action|Adventure|Horror|Puzzle|Mystery Dungeon|Exploration|3D,0,2026-12-07
 3648400,The Wellmonts Case,2026-01-20,established,2,Horror,Adventure|Horror|Psychological Horror|Thriller|Walking Simulator|Dark|Atmospheric,0,2026-12-07
 3648450,White Room Protocol,2025-08-15,established,1,Horror,Horror|Psychological Horror|Singleplayer|Walking Simulator|Atmospheric|Realistic|Dark,0,2026-12-07
 3651020,Forest Ranger Services: Episode 2,2025-09-10,established,2,Horror,Casual|Horror|Adventure|Psychological Horror|Walking Simulator|Exploration|1990's,0,2026-12-07
 3651370,Sombie,2026-11-26,new_release,2,Survival Horror,Early Access|Survival Horror|Sandbox|MMORPG|Survival|Exploration|Post-apocalyptic,0,2026-12-07
-3652920,Netherwake,2026-11-20,new_release,1,Horror,Horror|Psychological Horror|Atmospheric|First-Person|Exploration|Stealth|Mystery,1,2026-12-07
+3652920,Netherwake,2026-11-20,new_release,1,Horror,Horror|Psychological Horror|Atmospheric|First-Person|Exploration|Stealth|Mystery,0,2026-12-07
+3655100,Worker: 7549,2026-12-08,new_release,5,Horror,Puzzle Platformer|Atmospheric|Dark|Singleplayer|Horror|Indie|Adventure,0,2026-12-08
 3655930,Greed's Grub,2025-04-29,established,1,Horror,Horror|Psychological Horror|Survival Horror|Singleplayer|First-Person|Immersive Sim|Atmospheric,0,2026-12-07
 3657210,Amanda the Adventurer 3,2025-11-06,established,4,Horror,Adventure|Puzzle|Interactive Fiction|Horror|Choose Your Own Adventure|Exploration|3D,0,2026-12-07
 3666820,Evil Origin,2026-11-19,new_release,4,Horror,RPG|JRPG|3D|Horror|Story Rich|Indie|Turn-Based Combat,0,2026-12-07
@@ -3189,8 +3197,8 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3672540,Backrooms Loop,2025-05-08,established,2,Horror,First-Person|Horror|Funny|Comedy|Multiple Endings|Psychological Horror|Singleplayer,0,2026-12-07
 3675470,The Aquarium does not dance Special Edition,2025-07-31,established,2,Horror,Female Protagonist|Horror|Psychological Horror|Multiple Endings|Indie|RPG|Cute,0,2026-12-07
 3676960,THE LAST TRAIN: Baquedano,2025-05-14,established,1,Horror,Horror|Singleplayer|Dark|First-Person|Assassins|Psychological Horror|Cartoony,0,2026-12-07
-3681220,The Light Switch,2026-11-07,new_release,1,Horror,Horror|Action|Linear|Arcade|Multiple Endings|Hidden Object|Point & Click,1,2026-12-07
-3681450,DUMMY HOUSE,2026-11-20,new_release,1,Horror,Horror|Survival Horror|First-Person|Psychological Horror|Atmospheric|Mystery|Story Rich,1,2026-12-07
+3681220,The Light Switch,2026-11-07,new_release,1,Horror,Horror|Action|Linear|Arcade|Multiple Endings|Hidden Object|Point & Click,0,2026-12-07
+3681450,DUMMY HOUSE,2026-11-20,new_release,1,Horror,Horror|Survival Horror|First-Person|Psychological Horror|Atmospheric|Mystery|Story Rich,0,2026-12-07
 3684610,s.p.l.i.t,2025-07-24,established,3,Psychological Horror,Simulation|Hacking|Psychological Horror|Atmospheric|Interactive Fiction|Short|Singleplayer,0,2026-12-07
 3686930,TOUQI,2025-08-13,established,1,Psychological Horror,Psychological Horror|Interactive Fiction|Visual Novel|Word Game|RPG|Horror|Story Rich,0,2026-12-07
 3686940,Uncanny Tales: 1992,2025-09-10,established,1,Horror,Horror|Thriller|Walking Simulator|Exploration|3D|First-Person|Psychological Horror,0,2026-12-07
@@ -3227,7 +3235,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3743090,Deadly Delivery,2025-12-04,established,2,Horror,VR|Horror|Comedy|Online Co-Op|Multiplayer|Funny|Physics,0,2026-12-07
 3744190,Cyan Heart,2026-10-08,established,1,Psychological Horror,Psychological Horror|Sci-fi|Atmospheric|Psychological|Psychedelic|Horror|Walking Simulator,0,2026-12-07
 3748640,Wasteland Bites,2026-04-03,established,1,Horror,Horror|Cooking|Simulation|Time Management|Post-apocalyptic|Shop Keeper|Jump Scare,0,2026-12-07
-3751490,Sitter,2026-11-12,new_release,1,Psychological Horror,Psychological Horror|Adventure|Dark|Horror|Atmospheric|Psychological|Simulation,1,2026-12-07
+3751490,Sitter,2026-11-12,new_release,1,Psychological Horror,Psychological Horror|Adventure|Dark|Horror|Atmospheric|Psychological|Simulation,0,2026-12-07
 3751730,Loan Shark,2025-08-08,established,3,Psychological Horror,Adventure|Fishing|Psychological Horror|Story Rich|Dark Humor|3D|Interactive Fiction,0,2026-12-07
 3754180,The Test: Reimagined,2026-02-09,established,3,Psychological Horror,Simulation|Choices Matter|Psychological Horror|Visual Novel|Multiple Endings|Choose Your Own Adventure|Dialogue Heavy,0,2026-12-07
 3758440,Maja Island,2026-10-26,new_release,1,Survival Horror,Survival Horror|Horror|Open World|First-Person|Sailing|Adventure|Action,0,2026-12-07
@@ -3272,7 +3280,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3819330,Den: A Short Horror Story,2026-10-31,new_release,3,Psychological Horror,Indie|Cozy|Psychological Horror|Free to Play|Gore|Violent|Horror,0,2026-12-07
 3820460,Last On Duty,2026-10-11,new_release,4,Psychological Horror,Walking Simulator|Thriller|Casual|Psychological Horror|Survival Horror|First-Person|Indie,0,2026-12-07
 3820860,Touch of Madness,2026-08-10,established,3,Horror,Indie|Adventure|Horror|Action|Survival Horror|Pixel Graphics|Atmospheric,0,2026-12-07
-3822240,Strange island,2026-11-14,new_release,2,Psychological Horror,Early Access|Psychological Horror|Horror|Open World|Exploration|Mystery|Atmospheric,1,2026-12-07
+3822240,Strange island,2026-11-14,new_release,2,Psychological Horror,Early Access|Psychological Horror|Horror|Open World|Exploration|Mystery|Atmospheric,0,2026-12-07
 3823130,YetiParty,2025-08-21,established,2,Horror,Parody |Horror|Atmospheric|Memes|Dark Comedy|Adventure|Dark Humor,0,2026-12-07
 3823450,Terminus,2025-07-11,established,2,Horror,Action|Horror|Third-Person Shooter|Realistic|Shooter|3D|Third Person,0,2026-12-07
 3823950,The Strange Lights,2026-02-07,established,1,Horror,Horror|Psychological Horror|Walking Simulator|Atmospheric|Realistic|Cinematic|Supernatural,0,2026-12-07
@@ -3315,7 +3323,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3889480,Thekku Island,2026-02-26,established,5,Horror,Exploration|3D|Adventure|First-Person|Horror|Psychological Horror|Story Rich,0,2026-12-07
 3889990,rest: in a dark room,2026-11-04,new_release,3,Psychological Horror,Visual Novel|Interactive Fiction|Psychological Horror|Story Rich|Atmospheric|Surreal|Psychological,0,2026-12-07
 3891620,久美子之死：昭和少女血色告白,2026-03-17,established,5,Psychological Horror,Visual Novel|Interactive Fiction|Puzzle|RPG|Psychological Horror|Adventure|Casual,0,2026-12-07
-3891660,The House Dreams Along With Them,2026-11-10,new_release,5,Horror,Adventure|Puzzle|Exploration|Mystery|Horror|Logic|Realistic,1,2026-12-07
+3891660,The House Dreams Along With Them,2026-11-10,new_release,5,Horror,Adventure|Puzzle|Exploration|Mystery|Horror|Logic|Realistic,0,2026-12-07
 3893210,Haze of Lucidity (Halu) - The Fracture,2025-08-28,established,1,Psychological Horror,Psychological Horror|Horror|Story Rich|Casual|Indie|Simulation|Action,0,2026-12-07
 3894170,Trench Face,2025-09-02,established,3,Survival Horror,RPG|Strategy|Survival Horror|World War I|Horror|Turn-Based Combat|Action,0,2026-12-07
 3894440,NO BACKUP,2026-05-09,established,1,Horror,Horror|FPS|Online Co-Op|Multiplayer|Psychological Horror|Action|Realistic,0,2026-12-07
@@ -3337,7 +3345,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3916300,SHE WAS 98,2026-01-14,established,1,Horror,Horror|Indie|Atmospheric|Psychological Horror|Walking Simulator|First-Person|Dark,0,2026-12-07
 3916370,Butcher of the North,2025-12-15,established,1,Horror,Horror|Indie|Singleplayer|Action|Thriller|3D|Walking Simulator,0,2026-12-07
 3916390,Scream under the house,2026-04-21,established,1,Psychological Horror,Psychological Horror|Horror|Walking Simulator|First-Person|Exploration|Atmospheric|Story Rich,0,2026-12-07
-3916430,771: Smile and work,2026-11-16,established,2,Psychological Horror,Indie|Psychological Horror|Horror|Exploration|Gore|Mystery|Walking Simulator,1,2026-12-07
+3916430,771: Smile and work,2026-11-16,established,2,Psychological Horror,Indie|Psychological Horror|Horror|Exploration|Gore|Mystery|Walking Simulator,0,2026-12-07
 3916440,771,2026-09-14,established,2,Psychological Horror,Indie|Psychological Horror|Horror|Exploration|Gore|Mystery|Walking Simulator,0,2026-12-07
 3919190,Obey the Voice™,2026-01-27,established,1,Horror,Horror|Adventure|Atmospheric|Dark|Exploration|First-Person|Walking Simulator,0,2026-12-07
 3919230,Inferis: Dead Below,2025-10-24,established,3,Horror,Indie|Gore|Horror|Psychological Horror|First-Person|Psychological|Supernatural,0,2026-12-07
@@ -3408,7 +3416,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4034000,Box of Broken Nails,2025-11-11,established,1,Psychological Horror,Psychological Horror|Psychological|Atmospheric|Exploration|Horror|Action|Surreal,0,2026-12-07
 4042160,Static Dread: The Submarine,2026-08-14,established,1,Psychological Horror,Psychological Horror|Horror|Story Rich|Atmospheric|Retro|Lovecraftian|Indie,0,2026-12-07
 4043580,RADZIMA,2026-11-12,new_release,5,Horror,Early Access|Action|Indie|Survival|Horror|Co-op|Stealth,0,2026-12-07
-4044900,Evades X,2026-11-19,new_release,4,Horror,Difficult|Multiplayer|Parkour|Horror|2D|Indie|Exploration,1,2026-12-07
+4044900,Evades X,2026-11-19,new_release,4,Horror,Difficult|Multiplayer|Parkour|Horror|2D|Indie|Exploration,0,2026-12-07
 4046950,Uh Oh!,2025-12-11,established,1,Horror,Horror|Survival Horror|Adventure|Puzzle|First-Person|Dark|Action,0,2026-12-07
 4053130,Abyss Depth: Control,2026-10-29,new_release,2,Horror,Point & Click|Horror|Anime|Simulation|Time Management|Survival Horror|2D,0,2026-12-07
 4057670,The Midnighters,2026-10-28,new_release,2,Horror,Online Co-Op|Horror|Psychological Horror|Survival Horror|Co-op|Exploration|Puzzle,0,2026-12-07
@@ -3416,7 +3424,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4064510,MOLE,2026-06-15,established,2,Horror,Simulation|Horror|Adventure|Psychological Horror|Puzzle|Retro|Atmospheric,0,2026-12-07
 4064960,The Ice Cream Shop,2026-02-11,established,1,Horror,Horror|Psychological Horror|Simulation|Cozy|Job Simulator|Management|FPS,0,2026-12-07
 4071650,Stream Train,2026-10-16,established,2,Horror,Online Co-Op|Horror|Funny|Trains|Investigation|Dark Comedy|Atmospheric,0,2026-12-07
-4073100,Dreadnut,2026-11-11,new_release,1,Horror,Horror|Psychological Horror|Cooking|Time Management|Retro|Atmospheric|Short,1,2026-12-07
+4073100,Dreadnut,2026-11-11,new_release,1,Horror,Horror|Psychological Horror|Cooking|Time Management|Retro|Atmospheric|Short,0,2026-12-07
 4074010,"Dig, Dig, Die",2026-08-06,established,1,Horror,Horror|Online Co-Op|Multiplayer|Comedy|Action|Co-op|Physics,0,2026-12-07
 4074770,The Empty Eyes,2026-01-15,established,1,Horror,Horror|Indie|Psychological Horror|Survival Horror|Mystery|Thriller|Story Rich,0,2026-12-07
 4075080,The Roach Hotel,2025-10-17,established,5,Horror,FPS|Puzzle|Strategy|First-Person|Horror|Pixel Graphics|Thriller,0,2026-12-07
@@ -3433,20 +3441,20 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4093970,The Ramen Shop,2026-05-14,established,1,Psychological Horror,Psychological Horror|Horror|Simulation|Cooking|Immersive Sim|First-Person|Casual,0,2026-12-07
 4095020,Midnight Hoops,2026-04-22,established,2,Horror,Adventure|Horror|Simulation|Sports|Atmospheric|Basketball|Psychological Horror,0,2026-12-07
 4101750,PHOBOS,2026-10-14,new_release,3,Horror,Early Access|Online Co-Op|Horror|Multiplayer|Social Deduction|Co-op|Funny,0,2026-12-07
-4102120,Resequence: The Orchard,2026-11-19,new_release,3,Horror,Adventure|Visual Novel|Horror|Story Rich|Psychological Horror|Indie|Supernatural,1,2026-12-07
+4102120,Resequence: The Orchard,2026-11-19,new_release,3,Horror,Adventure|Visual Novel|Horror|Story Rich|Psychological Horror|Indie|Supernatural,0,2026-12-07
 4104530,"No, I'm not a Femboy",2025-11-09,established,2,Horror,Indie|Horror|Hentai|Psychological Horror|Action|Choices Matter|Sexual Content,0,2026-12-07
 4111260,Dread Neighbor,2026-05-07,established,3,Psychological Horror,Walking Simulator|Female Protagonist|Psychological Horror|First-Person|Horror|Thriller|Singleplayer,0,2026-12-07
 4112790,Sacrifice,2026-04-17,established,4,Horror,Sexual Content|Nudity|Adventure|Horror|RPG|Psychological Horror|Pixel Graphics,0,2026-12-07
 4113260,みつめ,2026-02-20,established,3,Horror,Walking Simulator|Online Co-Op|Horror|Simulation|3D Platformer|First-Person|Free to Play,0,2026-12-07
 4113470,魔王跳 《More Jump》,2025-11-27,established,2,Psychological Horror,Indie|Psychological Horror|Difficult|Precision Platformer|Adventure|Platformer|Singleplayer,0,2026-12-07
 4117440,The Trailer Incident,2026-11-13,new_release,1,Horror,Horror|Aliens|Supernatural|Adventure|Time Management|Action|Simulation,0,2026-12-07
-4119020,Doomed Crew,2026-11-11,new_release,3,Horror,Early Access|Online Co-Op|Horror|Multiplayer|Co-op|Psychological Horror|First-Person,1,2026-12-07
+4119020,Doomed Crew,2026-11-11,new_release,3,Horror,Early Access|Online Co-Op|Horror|Multiplayer|Co-op|Psychological Horror|First-Person,0,2026-12-07
 4119100,Until They Burn,2026-05-05,established,3,Horror,Simulation|Walking Simulator|Horror|Psychological Horror|Indie|Exploration|Psychological,0,2026-12-07
 4119360,It Reaches,2026-05-17,established,1,Horror,Horror|Action|Survival Horror|Realistic|Dark|Mystery|Atmospheric,0,2026-12-07
 4119830,The Holiday Story,2025-11-15,established,1,Horror,Horror|Walking Simulator|Psychological Horror|Survival Horror|Atmospheric|First-Person|Adventure,0,2026-12-07
 4121170,Fears to Fathom® - Scratch Creek,2026-06-10,established,1,Horror,Horror|Co-op|Multiplayer|Psychological Horror|Adventure|Casual|First-Person,0,2026-12-07
 4127390,Montone,2026-10-30,new_release,1,Horror,Horror|Psychological Horror|Adventure|Escape Room|Action|Stealth|Singleplayer,0,2026-12-07
-4132280,PHUY,2026-11-05,established,2,Horror,Action|Horror|Co-op|Physics|Comedy|Survival Horror|First-Person,0,2026-12-07
+4132280,PHUY,2026-11-05,established,3,Horror,Multiplayer|Physics|Horror|Comedy|Co-op|Action|Hidden Object,0,2026-12-07
 4132890,Fright Train,2026-09-15,established,1,Survival Horror,Survival Horror|Third-Person Shooter|Roguelike|Exploration|Horror|Shooter|3D,0,2026-12-07
 4137770,咒影 Curse of the Shadow,2026-03-20,established,4,Horror,Word Game|Visual Novel|LGBTQ+|Horror|Interactive Fiction|RPG|Story Rich,0,2026-12-07
 4140530,The Plant Shop,2026-09-16,established,1,Psychological Horror,Psychological Horror|Simulation|Horror|Casual|First-Person|Atmospheric|Immersive Sim,0,2026-12-07
@@ -3454,16 +3462,17 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4149590,Project Exodus,2026-10-30,new_release,1,Horror,Horror|Comedy|Action|Adventure|Psychological Horror|Survival Horror|First-Person,0,2026-12-07
 4149700,Dreamcore: Rabbit Hole,2026-04-24,established,3,Psychological Horror,Exploration|Walking Simulator|Psychological Horror|First-Person|3D|Surreal|Adventure,0,2026-12-07
 4150570,NIGHT SHIFT NIGHTMARE,2025-11-26,established,1,Horror,Horror|Psychological Horror|Retro|First-Person|3D|Casual|Assassins,0,2026-12-07
+4150720,Drunken Goddess Reflux,2026-12-08,established,5,Psychological Horror,Gambling|Anime|Demons|Dark|Psychological Horror|Casual|Hentai,0,2026-12-08
 4154100,怪異番号~20✕✕(ニーマルバツバツ)~,2026-03-31,established,1,Horror,Horror|Choose Your Own Adventure|Text-Based|Dark|Adventure|Simulation|Singleplayer,0,2026-12-07
 4154810,Terminal Lucidity,2026-01-23,established,1,Horror,Horror|Puzzle|Adventure|Psychological Horror|Investigation|Logic|3D,0,2026-12-07
 4155010,"No, I'm not a Voenkom",2025-11-28,established,5,Horror,Indie|Action|RPG|Simulation|Horror|Choices Matter|Adventure,0,2026-12-07
 4156450,Peace Dice,2026-11-10,new_release,2,Horror,Action|Horror|Adventure|Procedural Generation|Co-op|Post-apocalyptic|Multiplayer,0,2026-12-07
 4157130,Dark Pals: The 1st Floor,2026-05-01,established,1,Horror,Horror|Singleplayer|Survival Horror|Cartoony|First-Person|Adventure|Action,0,2026-12-07
-4157620,Shades of Fear - North Loop,2026-11-17,new_release,4,Horror,Casual|3D|First-Person|Horror|Psychological Horror|Realistic|Atmospheric,1,2026-12-07
-4159350,a Dogs Dream,2026-11-06,established,2,Psychological Horror,Psychedelic|Psychological Horror|Choices Matter|Aliens|Sci-fi|Mystery|Visual Novel,1,2026-12-07
+4157620,Shades of Fear - North Loop,2026-11-17,new_release,4,Horror,Casual|3D|First-Person|Horror|Psychological Horror|Realistic|Atmospheric,0,2026-12-07
+4159350,a Dogs Dream,2026-11-06,established,2,Psychological Horror,Psychedelic|Psychological Horror|Choices Matter|Aliens|Sci-fi|Mystery|Visual Novel,0,2026-12-07
 4161930,A taste of home,2025-12-04,established,2,Horror,Adventure|Horror|Action|Simulation|Psychological Horror|Walking Simulator|FPS,0,2026-12-07
 4162300,Obsessed : Trace,2025-12-22,established,2,Horror,Adventure|Horror|Indie|First-Person|Psychological Horror|Retro|Thriller,0,2026-12-07
-4163520,Mermaids are Seafood,2026-12-07,new_release,1,Psychological Horror,Psychological Horror|Visual Novel|Horror|Story Rich|Choose Your Own Adventure|Choices Matter|Dating Sim,0,2026-12-07
+4163520,Mermaids are Seafood,2026-12-07,new_release,1,Psychological Horror,Psychological Horror|Visual Novel|Horror|Story Rich|Romance|Dating Sim|Choose Your Own Adventure,0,2026-12-07
 4163930,Needle Sleep,2026-02-12,established,3,Horror,Action|Adventure|Horror|Atmospheric|First-Person|Free to Play,0,2026-12-07
 4168280,The Butler,2026-04-17,established,3,Horror,First-Person|Adventure|Horror|Atmospheric|Puzzle|Psychological Horror|Supernatural,0,2026-12-07
 4169300,Operation: Outbreak,2025-12-20,established,2,Horror,Zombies|Horror|Survival Horror|Shooter|FPS|Post-apocalyptic|Singleplayer,0,2026-12-07
@@ -3473,13 +3482,13 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4173750,Angel Engine,2026-03-06,established,1,Survival Horror,Survival Horror|Resource Management|Time Management|Quick-Time Events|Psychological Horror|Puzzle|Horror,0,2026-12-07
 4174240,Dédale - A Cave Diving Experience,2026-10-26,new_release,4,Horror,Exploration|Walking Simulator|First-Person|Horror|Adventure|Underground|Indie,0,2026-12-07
 4174310,Retail Hell,2026-05-21,established,2,Horror,Shop Keeper|Horror|Cozy|Time Management|Management|Simulation|First-Person,0,2026-12-07
-4174620,Market Moe,2026-11-11,new_release,1,Psychological Horror,Psychological Horror|Horror|Simulation|Walking Simulator|First-Person|Story Rich|Demons,1,2026-12-07
+4174620,Market Moe,2026-11-11,new_release,1,Psychological Horror,Psychological Horror|Horror|Simulation|Walking Simulator|First-Person|Story Rich|Demons,0,2026-12-07
 4174900,The Silence After,2025-12-04,established,4,Horror,Strategy|Exploration|3D|Horror|First-Person|Free to Play|Singleplayer,0,2026-12-07
-4175050,No One to See – Pinebark Camp,2026-11-13,new_release,1,Psychological Horror,Psychological Horror|Horror|First-Person|Atmospheric|Walking Simulator|Story Rich|Thriller,1,2026-12-07
+4175050,No One to See – Pinebark Camp,2026-11-13,new_release,1,Psychological Horror,Psychological Horror|Horror|First-Person|Atmospheric|Walking Simulator|Story Rich|Thriller,0,2026-12-07
 4180550,Untold Cases - Stillwater Lake,2026-11-04,new_release,1,Psychological Horror,Psychological Horror|Episodic|Walking Simulator|Atmospheric|Casual|Investigation|Linear,0,2026-12-07
 4180620,Submerge,2026-08-17,established,2,Horror,Early Access|Horror|Multiplayer|Online Co-Op|Adventure|Psychological Horror|Action,0,2026-12-07
 4181410,The Alley,2026-07-23,established,1,Horror,Horror|Psychological Horror|Adventure|Exploration|Simulation|Dark|Thriller,0,2026-12-07
-4181790,Broken Horror Anthology,2026-11-12,new_release,5,Horror,Simulation|Atmospheric|3D|First-Person|Horror|Dark|Action,1,2026-12-07
+4181790,Broken Horror Anthology,2026-11-12,new_release,5,Horror,Simulation|Atmospheric|3D|First-Person|Horror|Dark|Action,0,2026-12-07
 4182430,DEATH PENALTY,2026-09-15,established,4,Horror,Adventure|RPG|Atmospheric|Horror|Metroidvania|Dungeon Crawler|Singleplayer,0,2026-12-07
 4185850,Inside The Shadows,2026-12-04,new_release,1,Psychological Horror,Psychological Horror|Adventure|Horror|Action|First-Person|Survival Horror|Dark,0,2026-12-07
 4186330,Ass Escape,2026-03-01,established,4,Horror,Adventure|Puzzle|Stealth|Horror|Thriller|Psychological Horror|Singleplayer,0,2026-12-07
@@ -3518,7 +3527,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4249120,Resident Evil 3 Nemesis (1999),2026-04-01,established,1,Survival Horror,Survival Horror|Action|Adventure|Horror|Zombies|Survival|Psychological Horror,0,2026-12-07
 4249130,Dino Crisis,2026-02-12,established,1,Survival Horror,Survival Horror|Dinosaurs|Action|Adventure|Survival|Horror|Psychological Horror,0,2026-12-07
 4249140,Dino Crisis 2,2026-02-12,established,1,Survival Horror,Survival Horror|Dinosaurs|Action|Adventure|Survival|Horror|Psychological Horror,0,2026-12-07
-4249520,異界ノ宿帳,2026-11-11,new_release,1,Horror,Horror|Visual Novel|Simulation|Cute|Multiple Endings|Indie|Psychological,1,2026-12-07
+4249520,異界ノ宿帳,2026-11-11,new_release,1,Horror,Horror|Visual Novel|Simulation|Cute|Multiple Endings|Indie|Psychological,0,2026-12-07
 4251070,Silent Wounds - The Doll,2026-10-15,established,1,Horror,Horror|Free to Play|Psychological Horror|Walking Simulator|Atmospheric|Episodic|Thriller,0,2026-12-07
 4251580,Everyday Devil,2026-01-08,established,2,Psychological Horror,Interactive Fiction|Psychological Horror|Visual Novel|Atmospheric|Text-Based|Demons|Horror,0,2026-12-07
 4252720,DERAIL,2026-11-05,new_release,2,Psychological Horror,Simulation|Psychological Horror|Walking Simulator|Puzzle|Hidden Object|Exploration|Immersive Sim,0,2026-12-07
@@ -3526,7 +3535,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4256130,Late Night Duty,2026-11-23,new_release,4,Horror,Exploration|Walking Simulator|First-Person|Horror|Psychological Horror|Linear|Atmospheric,0,2026-12-07
 4256690,Shards Of Solitude,2026-04-14,established,1,Survival Horror,Survival Horror|First-Person|Dark|Multiple Endings|Supernatural|Exploration|Action,0,2026-12-07
 4258330,CALLUS,2026-01-26,established,1,Psychological Horror,Psychological Horror|Horror|Atmospheric|3D|Cinematic|Realistic|Dark,0,2026-12-07
-4258680,Arctic Grave,2026-11-18,new_release,1,Horror,Horror|Singleplayer|Psychological Horror|Atmospheric|Adventure|First-Person|Walking Simulator,1,2026-12-07
+4258680,Arctic Grave,2026-11-18,new_release,1,Horror,Horror|Singleplayer|Psychological Horror|Atmospheric|Adventure|First-Person|Walking Simulator,0,2026-12-07
 4258770,Dread Fields,2026-05-28,established,1,Horror,Horror|Multiple Endings|Farming Sim|First-Person|Cute|Mystery|Psychological Horror,0,2026-12-07
 4259220,SUBSUMED,2026-01-30,established,1,Horror,Horror|Atmospheric|Linear|Exploration|Psychological Horror|Multiple Endings|Singleplayer,0,2026-12-07
 4260610,Null Recall,2026-11-02,new_release,1,Psychological Horror,Psychological Horror|Word Game|Supernatural|Detective|Female Protagonist|Adventure|Puzzle,0,2026-12-07
@@ -3542,13 +3551,13 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4283320,Five Nights At Monkeys: Flat Mode,2026-01-19,established,2,Horror,Strategy|Horror|Survival Horror|Singleplayer|Indie|Free to Play,0,2026-12-07
 4286120,Photomaly,2026-07-21,established,1,Horror,Horror|Simulation|Retro|Psychological Horror|Management|Conspiracy|Atmospheric,0,2026-12-07
 4287460,POOL LOOP,2026-09-22,established,1,Horror,Horror|Psychological Horror|First-Person|Walking Simulator|Atmospheric|Hidden Object|Exploration,0,2026-12-07
-4288390,Um Al-Saaf,2026-11-14,new_release,5,Horror,Puzzle Platformer|Puzzle|PvE|First-Person|Horror|Linear|Adventure,1,2026-12-07
+4288390,Um Al-Saaf,2026-11-14,new_release,5,Horror,Puzzle Platformer|Puzzle|PvE|First-Person|Horror|Linear|Adventure,0,2026-12-07
 4289590,Horrorvania,2026-10-14,new_release,1,Survival Horror,Survival Horror|FPS|Indie|Horror|Action|Shooter|Gore,0,2026-12-07
 4289830,Watch Eye,2026-11-11,new_release,1,Horror,Horror|Adventure|Mystery|Survival Horror|Third Person|Singleplayer|Female Protagonist,0,2026-12-07
 4295860,Yami Mura,2026-11-15,new_release,2,Horror,Early Access|Horror|Female Protagonist|Psychological Horror|Survival Horror|Third Person|Singleplayer,0,2026-12-07
 4298500,Last Breath 最后的气息,2026-08-27,established,5,Survival Horror,Female Protagonist|Sexual Content|2.5D|Adventure|Survival Horror|Shooter|Action,0,2026-12-07
 4299990,Unwilling Host,2026-03-19,established,1,Horror,Horror|Psychological Horror|Walking Simulator|Singleplayer|Adventure|Indie|Exploration,0,2026-12-07
-4301580,Greedy,2026-11-09,established,2,Horror,Online Co-Op|Horror|Multiplayer|Action|Co-op|Comedy|First-Person,1,2026-12-07
+4301580,Greedy,2026-11-09,established,2,Horror,Online Co-Op|Horror|Multiplayer|Action|Co-op|Comedy|First-Person,0,2026-12-07
 4301970,Anomaly Corp.,2026-11-19,new_release,1,Horror,Horror|Survival Horror|First-Person|Singleplayer|Psychological Horror|Adventure|Action,0,2026-12-07
 4303040,Pyromaniac,2026-01-30,established,2,Psychological Horror,Indie|Psychological Horror|Action|Adventure|Survival Horror|Horror|Action-Adventure,0,2026-12-07
 4306200,Last Shift: Gas Station,2026-04-07,established,1,Horror,Horror|Simulation|Survival Horror|Interactive Fiction|Shop Keeper|Atmospheric|Mystery,0,2026-12-07
@@ -3590,7 +3599,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4376660,The Black Whale,2026-03-13,established,1,Psychological Horror,Psychological Horror|Adventure|Walking Simulator|Exploration|Free to Play|Indie|Hidden Object,0,2026-12-07
 4383880,Huntin' Buddies,2026-07-24,established,2,Horror,Online Co-Op|Horror|Multiplayer|Funny|Survival Horror|Co-op|First-Person,0,2026-12-07
 4385070,MORIBREATH,2026-11-23,new_release,4,Horror,Exploration|Point & Click|2D|Horror|Adventure|Psychological Horror|Choices Matter,0,2026-12-07
-4385740,SCP: Antimemetics Division,2026-11-19,new_release,2,Survival Horror,Early Access|Survival Horror|Procedural Generation|Atmospheric|Mystery|Horror|Indie,0,2026-12-07
+4385740,SCP: Antimemetics Division,2026-11-19,new_release,1,Survival Horror,Survival Horror|Roguelike|Procedural Generation|Atmospheric|Mystery|Horror|Indie,0,2026-12-07
 4389170,Fugaz,2026-07-07,established,3,Psychological Horror,Puzzle|Adventure|Psychological Horror|Atmospheric|Nonlinear|Music|Exploration,0,2026-12-07
 4391590,BLOOD MALL: RETAPED,2026-04-22,established,2,Horror,Dinosaurs|Horror|Dark Humor|Hunting|FPS|Stealth|Shooter,0,2026-12-07
 4394570,Apothecary Grounds,2026-10-30,new_release,2,Horror,Free to Play|Horror|Thriller|Lovecraftian|Dark|Adventure|Arcade,0,2026-12-07
@@ -3615,14 +3624,13 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4434380,Blackout Route,2026-11-23,established,4,Survival Horror,Early Access|FPS|Online Co-Op|Survival Horror|Crafting|Zombies|Co-op,0,2026-12-07
 4437770,迷失综合征 Disorientation Syndrome,2026-10-16,new_release,4,Psychological Horror,Interactive Fiction|Word Game|Visual Novel|Psychological Horror|Horror|Multiple Endings|Pixel Graphics,0,2026-12-07
 4442840,Crime Podcast: Welcome to the Neighborhood,2026-11-02,new_release,1,Psychological Horror,Psychological Horror|Horror|Adventure|First-Person|Thriller|Walking Simulator|Singleplayer,0,2026-12-07
-4444370,Amidst The Evil,2026-10-08,new_release,4,Horror,Puzzle|First-Person|3D|Horror|Action|Realistic|Survival,0,2026-12-07
 4445910,Dry Meadow,2026-11-01,new_release,3,Horror,Early Access|Atmospheric|Horror|Boomer Shooter|Action|Immersive Sim|Lovecraftian,0,2026-12-07
-4448570,STILL BOUND,2026-11-30,new_release,1,Horror,Horror|Psychological Horror|Thriller|Linear|Walking Simulator|Cinematic|Dark,0,2026-12-07
+4448570,STILL BOUND,2026-11-30,new_release,5,Psychological Horror,Story Rich|Psychological|Atmospheric|Mystery|Psychological Horror|Thriller|First-Person,0,2026-12-07
 4449070,Game Game Developer,2026-04-04,established,3,Horror,Sexual Content|Funny|Horror|Game Development|Cute|Adventure|Life Sim,0,2026-12-07
 4450620,GRAIN ROT,2026-08-07,established,3,Survival Horror,Online Co-Op|First-Person|Survival Horror|Action Roguelike|Building|Base Building|Procedural Generation,0,2026-12-07
 4450660,Flick,2026-11-19,established,1,Psychological Horror,Psychological Horror|Atmospheric|Supernatural|Dark|Horror|First-Person|Demons,0,2026-12-07
 4450800,Idols of Ash,2026-04-09,established,1,Horror,Horror|Atmospheric|Parkour|Dark Fantasy|First-Person|Dark|3D Platformer,0,2026-12-07
-4451040,Corridor 13,2026-11-16,new_release,1,Psychological Horror,Psychological Horror|Horror|Walking Simulator|Atmospheric|Dark|Indie|Choices Matter,1,2026-12-07
+4451040,Corridor 13,2026-11-16,new_release,1,Psychological Horror,Psychological Horror|Horror|Walking Simulator|Atmospheric|Dark|Indie|Choices Matter,0,2026-12-07
 4453280,Compacted,2026-11-01,new_release,5,Horror,Gambling|Roguelite|Dark Fantasy|RPG|Horror|Roguelike|Survival Horror,0,2026-12-07
 4453680,Dawn Bell,2026-06-23,established,1,Horror,Horror|Side Scroller|Exploration|Female Protagonist|2D|Action|Dark Fantasy,0,2026-12-07
 4453700,The Beckoning,2026-11-07,new_release,1,Psychological Horror,Psychological Horror|Survival Horror|First-Person|Horror|Atmospheric|Thriller|Exploration,0,2026-12-07
@@ -3661,17 +3669,20 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4540940,Grinner's Diner,2026-10-30,new_release,4,Horror,Early Access|Co-op|Online Co-Op|Horror|Cooking|Job Simulator|Roguelite,0,2026-12-07
 4546740,INDOORS: Trespasser,2026-12-03,new_release,1,Psychological Horror,Psychological Horror|Choose Your Own Adventure|Detective|Immersive Sim|Puzzle|Hidden Object|First-Person,0,2026-12-07
 4548120,Tumblebee,2026-09-17,established,1,Horror,Horror|Atmospheric|Flight|Nature|Indie|Exploration|Silent Protagonist,0,2026-12-07
+4550810,Typing Frankenstein,2026-12-08,new_release,2,Horror,Typing|Horror|Casual|Science|Story Rich|Spelling|Thriller,0,2026-12-08
 4550980,Jokey and Jolly´s,2026-11-02,new_release,1,Horror,Horror|Singleplayer|Survival Horror|Hidden Object|Point & Click|Action-Adventure|2D,0,2026-12-07
 4551040,Animal Company,2026-05-21,established,2,Survival Horror,VR|Survival Horror|Adventure|Sandbox|Online Co-Op|Psychological Horror|Exploration,0,2026-12-07
 4553370,SOMBRAS: negative frames,2026-12-03,new_release,2,Psychological Horror,Adventure|Psychological Horror|Female Protagonist|Story Rich|Supernatural|Simulation|Exploration,0,2026-12-07
-4553800,Bloody Lens,2026-11-13,new_release,1,Survival Horror,Survival Horror|FPS|Horror|Combat|Exploration|First-Person|Cinematic,1,2026-12-07
+4553800,Bloody Lens,2026-11-13,new_release,1,Survival Horror,Survival Horror|FPS|Horror|Combat|Exploration|First-Person|Cinematic,0,2026-12-07
 4562850,I Fell for Her,2026-04-30,established,1,Horror,Horror|Psychological Horror|Thriller|Retro|Mystery|Multiple Endings|Psychological,0,2026-12-07
 4563540,糺糺縁糸（きゅうきゅうえんし）,2026-07-23,established,2,Horror,Adventure|Horror|Story Rich|Multiple Endings|Exploration|Mystery|Visual Novel,0,2026-12-07
 4564400,THE HALLWAY,2026-11-04,new_release,4,Psychological Horror,Text-Based|Singleplayer|Casual|Psychological Horror|Choices Matter|Atmospheric|Multiple Endings,0,2026-12-07
+4567020,AMEN: The Quiet Exodus,2026-12-01,established,4,Psychological Horror,Visual Novel|Otome|Romance|Psychological Horror|Gothic|Dark|Story Rich,0,2026-12-08
 4568220,Panchofobia,2026-10-15,established,2,Horror,Action|Horror|Dark Humor|FPS|Psychological Horror|Action-Adventure|Sci-fi,0,2026-12-07
 4568320,Flesh Grinding,2026-11-30,new_release,2,Horror,Incremental|Horror|3D|Casual|Idler|First-Person|Time Management,0,2026-12-07
 4570020,FOURSAVENT,2026-11-26,new_release,2,Horror,Early Access|Horror|Co-op|Multiplayer|Psychological Horror|Dark|Lore-Rich,0,2026-12-07
 4574330,Borrowed Faces,2026-10-30,new_release,5,Horror,Interactive Fiction|Casual|3D|First-Person|Horror|Choices Matter|Dialogue Heavy,0,2026-12-07
+4574740,The Last Grave Job,2026-12-08,new_release,2,Horror,Indie|Horror|Online Co-Op|Multiplayer|Stealth|Survival Horror|Co-op,0,2026-12-08
 4576490,Casualties: Unknown,2026-11-09,established,2,Psychological Horror,Survival|Psychological Horror|Difficult|2D|Pixel Graphics|Gore|Perma Death,1,2026-12-07
 4578740,Remain Seated,2026-10-26,new_release,1,Horror,Horror|Simulation|Action|Walking Simulator|RPG|Singleplayer|Exploration,0,2026-12-07
 4580600,Animaly Bar: NO HUMANITY!,2026-09-13,established,2,Horror,Simulation|Horror|Shop Keeper|Psychological Horror|Investigation|Choices Matter|Survival Horror,0,2026-12-07
@@ -3681,12 +3692,12 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4588170,Stay With Me,2026-04-21,established,5,Horror,Simulation|3D|First-Person|Stylized|Horror|Psychological Horror|Atmospheric,0,2026-12-07
 4588930,The Old Flesh of Nuraga,2026-08-27,established,1,Psychological Horror,Psychological Horror|Dialogue Heavy|Lovecraftian|Dark Humor|Atmospheric|Horror|Multiple Endings,0,2026-12-07
 4589040,HouseWarming,2026-07-09,established,1,Horror,Horror|Psychological Horror|Simulation|Walking Simulator|Adventure|Exploration|Atmospheric,0,2026-12-07
-4592050,Watch and Whisper,2026-11-16,new_release,1,Psychological Horror,Psychological Horror|Horror|Magic|Psychological|Atmospheric|Simulation|Puzzle,1,2026-12-07
+4592050,Watch and Whisper,2026-11-16,new_release,1,Psychological Horror,Psychological Horror|Horror|Magic|Psychological|Atmospheric|Simulation|Puzzle,0,2026-12-07
 4592080,Schoolgirl vs Fishman,2026-11-27,new_release,5,Horror,Adventure|Action-Adventure|Exploration|3D|Horror|Survival Horror|Female Protagonist,0,2026-12-07
 4595460,Make the World Great Again,2026-11-02,new_release,1,Horror,Horror|Indie|Psychological Horror|Investigation|Story Rich|Satire|Survival Horror,0,2026-12-07
 4595880,Hearing Voices,2026-06-08,established,1,Psychological Horror,Psychological Horror|Adventure|Puzzle|Investigation|Atmospheric|Hand-drawn|2D,0,2026-12-07
 4599130,Haunted Brazil: File 01,2026-11-05,new_release,1,Psychological Horror,Psychological Horror|Horror|Supernatural|Jump Scare|Singleplayer|First-Person|3D,0,2026-12-07
-4599470,Lost Media Agency,2026-11-06,new_release,1,Horror,Horror|1990's|Interactive Fiction|FMV|Point & Click|Simulation|Atmospheric,1,2026-12-07
+4599470,Lost Media Agency,2026-11-06,new_release,1,Horror,Horror|1990's|Interactive Fiction|FMV|Point & Click|Simulation|Atmospheric,0,2026-12-07
 4601470,Going my way?,2026-12-01,established,5,Horror,Simulation|Trains|Outbreak Sim|Dark|Horror|Cats|Mystery,0,2026-12-07
 4603670,[Bober Bros] Last Pill Bar,2026-08-31,established,1,Psychological Horror,Psychological Horror|Choices Matter|Job Simulator|Story Rich|First-Person|Multiple Endings|Narrative,0,2026-12-07
 4608750,60病 The 60-Second Syndrome,2026-10-26,new_release,1,Horror,Horror|Mystery|Psychological Horror|Singleplayer|Cinematic|Story Rich|Dark,0,2026-12-07
@@ -3718,10 +3729,10 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4659660,Graveyard Cabin,2026-11-02,established,2,Psychological Horror,FMV|Psychological Horror|Horror|Point & Click|Hidden Object|First-Person|Investigation,0,2026-12-07
 4660920,DREGS,2026-10-15,new_release,1,Horror,Horror|Action|Adventure|Online Co-Op|Co-op|Multiplayer|Comedy,0,2026-12-07
 4665960,Buitopia DVD,2026-10-09,established,3,Horror,Interactive Fiction|Surreal|Horror|Nostalgia|Short|Casual|Experimental,0,2026-12-07
-4670120,Still With Me,2026-12-01,new_release,1,Horror,Horror|Psychological Horror|Atmospheric|Mystery|Supernatural|First-Person|Walking Simulator,0,2026-12-07
+4670120,Still With Me,2026-12-01,established,1,Horror,Horror|Psychological Horror|Atmospheric|Mystery|Supernatural|First-Person|Walking Simulator,0,2026-12-07
 4670920,Slenderman’s Shadow Returns,2026-09-27,established,1,Horror,Horror|Multiplayer|Co-op|VR|PvE|Psychological Horror|Survival Horror,0,2026-12-07
 4672200,捉迷藏 - Hide and Seek,2026-08-27,established,4,Horror,RPG|Female Protagonist|Mystery|Horror|Adventure|Emotional|Exploration,0,2026-12-07
-4672480,ChickenPlaguePolice,2026-11-12,new_release,5,Horror,Casual|Abstract|Simulation|RPG|Horror|Survival|Funny,0,2026-12-07
+4672480,ChickenPlaguePolice,2026-11-12,new_release,5,Horror,Casual|Abstract|Simulation|RPG|Horror|Survival|Funny,1,2026-12-07
 4673450,Hitchhiking to Hell,2026-11-06,new_release,1,Horror,Horror|Psychological Horror|Choices Matter|Indie|Singleplayer|Story Rich|Multiple Endings,0,2026-12-07
 4675840,Deep Frost,2026-10-27,new_release,2,Psychological Horror,Social Deduction|Psychological Horror|Mystery|Investigation|Detective|Story Rich|Choices Matter,0,2026-12-07
 4677280,GUTTED: Infested Crypts,2026-08-17,established,1,Horror,Horror|Gore|FPS|Dark|Survival Horror|First-Person|Zombies,0,2026-12-07
@@ -3755,14 +3766,13 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4737240,Stevedore,2026-11-24,new_release,1,Horror,Horror|Psychological Horror|Atmospheric|Dark|Simulation|Adventure|Short,0,2026-12-07
 4738410,Silent Abbey,2026-10-27,new_release,2,Horror,Early Access|Horror|Medieval|Psychological Horror|Dark|Action|Survival Horror,0,2026-12-07
 4739480,Homeless Kiosk Simulator,2026-10-25,new_release,5,Horror,Outbreak Sim|Simulation|Choices Matter|First-Person|Horror|Multiple Endings|Psychological Horror,0,2026-12-07
-4744830,Kickin' Elevator,2026-10-08,new_release,2,Horror,Exploration|Horror|Walking Simulator|Immersive Sim|Choose Your Own Adventure|Funny|Psychedelic,0,2026-12-07
 4746890,Last Round at the End of the World,2026-10-12,new_release,1,Horror,Horror|Singleplayer|Psychological Horror|Story Rich|Atmospheric|Puzzle|Multiple Endings,0,2026-12-07
 4749330,The case parking,2026-11-02,new_release,2,Horror,Indie|Horror|Walking Simulator|Simulation|Singleplayer|First-Person|Linear,0,2026-12-07
 4751190,DEGENERATE STAR,2026-11-06,new_release,1,Horror,Horror|Choices Matter|Psychological Horror|Sci-fi|Visual Novel|Singleplayer|Gore,0,2026-12-07
 4751790,TRY,2026-10-21,new_release,3,Horror,First-Person|Adventure|Horror|Psychological Horror|Casual|Psychological|Singleplayer,0,2026-12-07
 4753590,TEAM PANIC,2026-06-19,established,3,Horror,Action|Adventure|Horror|Online Co-Op|Multiplayer|Action-Adventure|Comedy,0,2026-12-07
 4754090,诡宅祭坛,2026-07-28,established,4,Horror,RPG|Cinematic|Visual Novel|Horror|Mystery|Singleplayer|Story Rich,0,2026-12-07
-4755250,ROMUL,2026-11-07,new_release,2,Horror,Online Co-Op|Horror|Co-op|First-Person|Physics|Exploration|Multiplayer,0,2026-12-07
+4755250,ROMUL,2026-11-07,new_release,2,Horror,Online Co-Op|Horror|Co-op|First-Person|Physics|Exploration|Multiplayer,1,2026-12-07
 4755440,Maximilien — A Psychological Horror Interactive Novel,2026-10-26,new_release,2,Psychological Horror,Interactive Fiction|Psychological Horror|Lovecraftian|Story Rich|Choices Matter|Mystery|Choose Your Own Adventure,0,2026-12-07
 4756450,Evercursed: Act I,2026-10-22,new_release,1,Horror,Horror|Psychological Horror|Story Rich|Anime|Pixel Graphics|RPG|Indie,0,2026-12-07
 4757300,The Wheelchair Man,2026-06-07,established,4,Horror,Adventure|Action|Walking Simulator|Horror|Exploration|3D|First-Person,0,2026-12-07
@@ -3785,8 +3795,8 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4784510,Leviathan: Rhino,2026-11-06,established,1,Psychological Horror,Psychological Horror|Dark|Walking Simulator|Lovecraftian|Horror|1990's|Idler,0,2026-12-07
 4784820,Eldritch Tricks,2026-12-03,new_release,2,Lovecraftian,Card Game|Lovecraftian|Singleplayer|Multiplayer|Online Co-Op|Strategy|Board Game,0,2026-12-07
 4790520,ELEVATOR: AVICI,2026-07-09,established,1,Psychological Horror,Psychological Horror|Horror|First-Person|Retro|Atmospheric|Walking Simulator|Puzzle,0,2026-12-07
-4794110,Anomalous Veil,2026-11-10,new_release,3,Psychological Horror,Adventure|Simulation|Psychological Horror|Walking Simulator|Puzzle|Hidden Object|Exploration,0,2026-12-07
-4795460,The Citadel Project,2026-11-11,new_release,2,Horror,Stealth|Horror|Adventure|Exploration|First-Person|Dark Fantasy|Atmospheric,0,2026-12-07
+4794110,Anomalous Veil,2026-11-10,new_release,3,Psychological Horror,Adventure|Simulation|Psychological Horror|Walking Simulator|Puzzle|Hidden Object|Exploration,1,2026-12-07
+4795460,The Citadel Project,2026-11-11,new_release,2,Horror,Stealth|Horror|Adventure|Exploration|First-Person|Dark Fantasy|Atmospheric,1,2026-12-07
 4795660,Prison Chain: The Unredeemed Thought,2026-10-30,new_release,2,Psychological Horror,Visual Novel|Psychological Horror|Mystery|Atmospheric|Story Rich|Choices Matter|Multiple Endings,0,2026-12-07
 4795960,Urban Explorer: Baldwin,2026-10-30,new_release,1,Survival Horror,Survival Horror|Psychological Horror|Horror|Atmospheric|First-Person|Retro|Exploration,0,2026-12-07
 4796160,Print I Love U,2026-08-21,established,2,Psychological Horror,Visual Novel|Psychological Horror|Horror|Romance|Psychological|Dating Sim|Choices Matter,0,2026-12-07
@@ -3796,7 +3806,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4799980,Krampus,2026-12-04,new_release,5,Horror,Adventure|Puzzle|3D|Dark|Horror|Multiple Endings|Singleplayer,0,2026-12-07
 4802100,Perfumed Palaces: Purgatory Simulator,2026-11-02,new_release,1,Psychological Horror,Psychological Horror|Gambling|Puzzle|Action|Adventure|Immersive Sim|Walking Simulator,0,2026-12-07
 4805420,Subjected,2026-10-16,new_release,4,Horror,Dark|3D|Strategy|Horror|Spelling|Puzzle|Simulation,0,2026-12-07
-4809140,迷家 mygohome,2026-11-12,new_release,5,Horror,Hand-drawn|Anime|Cartoony|Cartoon|Horror|Psychological Horror|Singleplayer,0,2026-12-07
+4809140,迷家 mygohome,2026-11-12,new_release,5,Horror,Hand-drawn|Anime|Cartoony|Cartoon|Horror|Psychological Horror|Singleplayer,1,2026-12-07
 4809820,Primal One,2026-10-27,new_release,1,Horror,Horror|Adventure|Survival Horror|Action|First-Person|Dinosaurs|Singleplayer,0,2026-12-07
 4810070,CONCRETE BURIAL,2026-09-17,established,3,Horror,Short|First-Person|Horror|Atmospheric|Platformer|Female Protagonist|Adventure,0,2026-12-07
 4810410,Babycam,2026-10-29,new_release,3,Horror,Adventure|Action|Horror|Shooter|FPS|3D|First-Person,0,2026-12-07
@@ -3804,7 +3814,6 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4812890,Ghost Room: Enter The Darkness,2026-10-15,new_release,4,Horror,Adventure|Puzzle|First-Person|Horror|Linear|Singleplayer|Indie,0,2026-12-07
 4813190,Camp Whittlewood,2026-09-28,established,3,Horror,RPG|Adventure|Horror|2D|Choices Matter|Pixel Graphics|Multiple Endings,0,2026-12-07
 4815930,The Door Factory,2026-09-18,established,1,Horror,Horror|Psychological Horror|Walking Simulator|Choices Matter|Immersive Sim|Simulation|Realistic,0,2026-12-07
-4818670,VHS Tapes,2026-10-08,new_release,1,Horror,Horror|Adventure|Supernatural|Online Co-Op|Co-op Campaign|Co-op|Action,0,2026-12-07
 4818920,ABYSS,2026-10-30,new_release,4,Horror,Action|3D|First-Person|Horror|Submarine|Online Co-Op|Indie,0,2026-12-07
 4819370,Spanking Exorcist,2026-07-30,established,2,Horror,Comedy|Horror|Cute|Simulation|Walking Simulator|Immersive Sim|First-Person,0,2026-12-07
 4820140,TAKE CARE OF THE DOG,2026-07-09,established,1,Psychological Horror,Psychological Horror|Satire|Exploration|Horror|Interactive Fiction|Singleplayer|Dark,0,2026-12-07
@@ -3817,7 +3826,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4835250,[Stories to Tell] The Stoneville Incident,2026-07-14,established,2,Horror,Free to Play|Horror|Psychological Horror|Adventure|Indie|Atmospheric|Exploration,0,2026-12-07
 4836150,Under Review,2026-10-15,new_release,1,Psychological Horror,Psychological Horror|Multiple Endings|Puzzle|Hidden Object|Horror|Adventure|Action,0,2026-12-07
 4839050,Altitude Zero,2026-11-30,new_release,1,Horror,Horror|Atmospheric|Flight|Indie|Minimalist|Retro|Difficult,0,2026-12-07
-4840650,THAT BOMB GAME,2026-11-11,new_release,3,Horror,Multiplayer|Dark|Horror|Typing|Online Co-Op|Casual|Funny,0,2026-12-07
+4840650,THAT BOMB GAME,2026-11-11,new_release,3,Horror,Multiplayer|Dark|Horror|Typing|Online Co-Op|Casual|Funny,1,2026-12-07
 4840700,The Boo Club,2026-10-28,new_release,4,Horror,Early Access|Online Co-Op|Co-op|Horror|Comedy|Party Game|Funny,0,2026-12-07
 4845070,Ravenhill: Initiation,2026-11-22,new_release,2,Psychological Horror,Adventure|Psychological Horror|Horror|Emotional|Exploration|Story Rich|Puzzle,0,2026-12-07
 4852650,Cues From The Past,2026-11-23,new_release,3,Horror,Early Access|Investigation|Horror|Crime|Detective|Puzzle|1990's,0,2026-12-07
@@ -3843,6 +3852,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4907070,STARE,2026-10-26,new_release,2,Horror,Walking Simulator|Horror|Realistic|Exploration|Atmospheric|First-Person|Adventure,0,2026-12-07
 4908160,Sweet Memories,2026-10-26,new_release,4,Psychological Horror,Indie|Story Rich|Visual Novel|Psychological Horror|Psychedelic|Hand-drawn|Colorful,0,2026-12-07
 4909330,Last Bake,2026-11-20,established,1,Horror,Horror|Cooking|Psychological Horror|Simulation|Singleplayer|Linear|Supernatural,0,2026-12-07
+4911150,The Christmas Shift,2026-12-07,new_release,5,Horror,Simulation|Adventure|Action|Immersive Sim|Horror|Survival Horror|3D,0,2026-12-08
 4913720,The Sixth Sin,2026-11-25,new_release,1,Horror,Horror|Psychological Horror|Survival Horror|Singleplayer|First-Person|Demons|Jump Scare,0,2026-12-07
 4915180,EXORCISMUS: Vade Retro Satana,2026-11-27,new_release,2,Horror,Demons|Horror|Psychological Horror|Singleplayer|Dark|Survival Horror|Action,0,2026-12-07
 4917440,MOGGED: Looksmaxx or Die,2026-10-01,established,3,Horror,Early Access|Co-op|Horror|Comedy|Multiplayer|Survival Horror|Character Customization,0,2026-12-07
@@ -3854,12 +3864,12 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4936690,Hideout Heist,2026-10-27,new_release,1,Horror,Horror|Multiplayer|Co-op|Physics|Action|3D|First-Person,0,2026-12-07
 4937900,NODE ZERO,2026-11-13,new_release,1,Psychological Horror,Psychological Horror|Investigation|Artificial Intelligence|Puzzle|Simulation|Text-Based|Atmospheric,0,2026-12-07
 4938200,Snowed Under | 雪葬,2026-08-13,established,2,Psychological Horror,Snow|Psychological Horror|Horror|Incremental|Immersive Sim|Thriller|Crime,0,2026-12-07
-4940980,The Ramen Bar,2026-11-10,new_release,3,Horror,Simulation|Cooking|Horror|Psychological Horror|Cozy|Casual|Atmospheric,0,2026-12-07
+4940980,The Ramen Bar,2026-11-10,new_release,3,Horror,Simulation|Cooking|Horror|Psychological Horror|Cozy|Casual|Atmospheric,1,2026-12-07
 4941280,House Of Echoes,2026-11-02,new_release,2,Psychological Horror,Adventure|Psychological Horror|Puzzle|Horror|Logic|Story Rich|First-Person,0,2026-12-07
 4944970,UNIT 44,2026-10-30,new_release,1,Psychological Horror,Psychological Horror|Horror|Simulation|First-Person|Adventure|Dark|Mystery,0,2026-12-07
 4945790,Echoes in Darkness,2026-09-23,established,1,Horror,Horror|Psychological Horror|Survival Horror|Supernatural|Mystery|Exploration|Psychological,0,2026-12-07
 4947630,7 Shifts in Subway,2026-11-26,new_release,1,Psychological Horror,Psychological Horror|Survival Horror|Horror|First-Person|Puzzle|Atmospheric|Singleplayer,0,2026-12-07
-4949100,Day 31,2026-10-30,new_release,1,Horror,Horror|Survival Horror|Psychological Horror|Atmospheric|Action|Shooter|FPS,0,2026-12-07
+4949100,Day 31,2026-10-30,new_release,1,Horror,Horror|Survival Horror|Psychological Horror|Atmospheric|Action|Shooter|FPS,1,2026-12-07
 4949290,Dead Prints,2026-10-27,new_release,2,Horror,Simulation|Horror|Psychological Horror|Old School|Singleplayer|Jump Scare|Dark,0,2026-12-07
 4949930,Fragments,2026-10-26,new_release,1,Psychological Horror,Psychological Horror|Stealth|Exploration|Hidden Object|Puzzle|Adventure|Family Friendly,0,2026-12-07
 4950410,Pit Purge,2026-10-27,new_release,2,Horror,Online Co-Op|Horror|Co-op|Multiplayer|Action|Funny|First-Person,0,2026-12-07
@@ -3883,7 +3893,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4987400,Cult Crasher,2026-12-04,new_release,1,Survival Horror,Survival Horror|Boomer Shooter|FPS|Shooter|Action-Adventure|Female Protagonist|3D,0,2026-12-07
 4987640,TRAPPIST-1,2026-10-26,new_release,1,Horror,Horror|Dark|Psychological Horror|Atmospheric|Space|Retro|Indie,0,2026-12-07
 4989240,Backswamps,2026-10-30,new_release,1,Psychological Horror,Psychological Horror|Atmospheric|Horror|Exploration|Mystery|First-Person|Immersive Sim,0,2026-12-07
-4992660,Scawy Game,2026-11-12,established,3,Horror,Parody |Comedy|Horror|Story Rich|Dark Comedy|First-Person|Memes,0,2026-12-07
+4992660,Scawy Game,2026-11-12,established,3,Horror,Parody |Comedy|Horror|Story Rich|Dark Comedy|First-Person|Memes,1,2026-12-07
 4993580,Mister Scary - Where Are You?,2026-10-28,new_release,2,Horror,2D Platformer|Horror|2D|Retro|Action|Adventure|Platformer,0,2026-12-07
 5000170,BORE,2026-11-24,established,1,Survival Horror,Survival Horror|Horror|Action|Online Co-Op|Adventure|PvE|Survival,0,2026-12-07
 5001040,The Curse,2026-10-16,new_release,3,Psychological Horror,Singleplayer|Visual Novel|Psychological Horror|Horror|Dark|Mystery|Dialogue Heavy,0,2026-12-07
@@ -3891,7 +3901,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5005570,Dynamic Breach,2026-11-02,new_release,5,Horror,Top-Down Shooter|Tactical|Singleplayer|Military|Horror|Action|Shooter,0,2026-12-07
 5006850,MECCHA HORROR,2026-11-14,new_release,1,Horror,Horror|Multiplayer|Roguelite|Party Game|Dark|Indie|PvE,0,2026-12-07
 5007330,YAZAN: Lost Child,2026-11-23,new_release,4,Horror,Exploration|Puzzle|Walking Simulator|Horror|Psychological Horror|Immersive Sim|Hidden Object,0,2026-12-07
-5008350,This Floor Is Mine,2026-11-06,new_release,3,Psychological Horror,Casual|Simulation|Psychological Horror|Horror|Dark|Atmospheric|Multiple Endings,1,2026-12-07
+5008350,This Floor Is Mine,2026-11-06,new_release,3,Psychological Horror,Casual|Simulation|Psychological Horror|Horror|Dark|Atmospheric|Multiple Endings,0,2026-12-07
 5013410,TIDE OR HIDE,2026-11-26,new_release,4,Survival Horror,Survival|Online Co-Op|Crafting|Survival Horror|Indie|PvE|Co-op,0,2026-12-07
 5016110,COMPARTMENT 666 : ANOMALY EXPRESS,2026-11-02,new_release,1,Horror,Horror|Psychological Horror|First-Person|Hidden Object|Mystery|Puzzle|Adventure,0,2026-12-07
 5019880,Hollow Warden,2026-11-03,new_release,4,Psychological Horror,Detective|Crime|Noir|Psychological Horror|Third Person|Casual|Horror,0,2026-12-07
@@ -3899,6 +3909,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5023250,The Mannequin Forest,2026-10-26,new_release,1,Horror,Horror|Psychological Horror|Action|Jump Scare|Indie|3D|First-Person,0,2026-12-07
 5025980,Cases of the Past: Episode 0 - The Mysterious Neighbor,2026-11-13,new_release,1,Horror,Horror|Psychological Horror|Episodic|Atmospheric|Third Person|Survival Horror|Mystery,0,2026-12-07
 5029430,Empty House,2026-11-03,new_release,2,Survival Horror,Online Co-Op|Survival Horror|Zombies|Exploration|PvE|Horror|Psychological Horror,0,2026-12-07
+5029900,Knock Twice,2026-12-08,new_release,1,Psychological Horror,Psychological Horror|Horror|First-Person|Survival Horror|Atmospheric|Mystery|Story Rich,0,2026-12-08
 5031360,Halloween Pumpkin Simulator,2026-10-27,new_release,3,Horror,Memes|Idler|Horror|Character Customization|3D|Relaxing|Collectathon,0,2026-12-07
 5033060,Menthal,2026-11-09,new_release,1,Horror,Horror|Psychological Horror|Exploration|Simulation|Medical Sim|Walking Simulator|Adventure,1,2026-12-07
 5033260,Dying Patience,2026-11-10,new_release,1,Psychological Horror,Psychological Horror|Horror|Psychological|Atmospheric|Dark|Adventure|Action,1,2026-12-07
@@ -3910,12 +3921,12 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5038370,Nothing to Report,2026-10-12,new_release,1,Horror,Horror|Exploration|Collectathon|Puzzle|Action|PvE|Action-Adventure,0,2026-12-07
 5039070,Jester's Dungeon,2026-11-27,new_release,1,Horror,Horror|Fantasy|Surreal|Roguelike|Dungeon Crawler|First-Person|Atmospheric,0,2026-12-07
 5040510,In Silent Walls : Inside The House,2026-10-26,new_release,1,Psychological Horror,Psychological Horror|Walking Simulator|Survival Horror|Adventure|Horror|Exploration|Psychological,0,2026-12-07
-5041260,Ritual : House Sitting,2026-11-06,new_release,1,Horror,Horror|Thriller|Indie|Psychological Horror|Retro|Mystery|Adventure,1,2026-12-07
+5041260,Ritual : House Sitting,2026-11-06,new_release,1,Horror,Horror|Thriller|Indie|Psychological Horror|Retro|Mystery|Adventure,0,2026-12-07
 5043210,Pipe or Die,2026-12-03,new_release,1,Horror,Horror|Survival Horror|Online Co-Op|First-Person|Funny|Co-op|Action,0,2026-12-07
 5043350,PUGAD,2026-10-14,new_release,2,Survival Horror,Fishing|Survival Horror|Horror|Underwater|Singleplayer|Survival|Exploration,0,2026-12-07
 5044390,BLOODMONEY: Requiem,2026-09-15,established,2,Psychological Horror,Visual Novel|Psychological Horror|Simulation|Incremental|Capitalism|2D|Horror,0,2026-12-07
 5044500,Palehollow Hospital | 灰谷医院,2026-11-13,established,4,Horror,Exploration|Walking Simulator|First-Person|Horror|Psychological Horror|Linear|Thriller,1,2026-12-07
-5045380,The Lacuna Tapes: Analog Signal Archive,2026-11-11,new_release,4,Psychological Horror,Puzzle|Logic|2D|Psychological Horror|Anime|Horror|Supernatural,0,2026-12-07
+5045380,The Lacuna Tapes: Analog Signal Archive,2026-11-11,new_release,4,Psychological Horror,Puzzle|Logic|2D|Psychological Horror|Anime|Horror|Supernatural,1,2026-12-07
 5045430,宿の掟 / Rules of the Inn,2026-11-14,new_release,1,Horror,Horror|Mystery|Psychological Horror|Puzzle|Investigation|Supernatural|First-Person,0,2026-12-07
 5046190,KALA,2026-11-16,new_release,1,Psychological Horror,Psychological Horror|Fishing|Atmospheric|Horror|Adventure|Retro|Mystery,0,2026-12-07
 5046340,Hotel 13,2026-11-02,new_release,2,Psychological Horror,Early Access|Psychological Horror|Exploration|Puzzle|Walking Simulator|Horror|Immersive Sim,0,2026-12-07
@@ -3927,7 +3938,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5052990,Don't Get Six,2026-10-13,new_release,4,Horror,Strategy|Puzzle|Gambling|Horror|Roguelike|Simulation|First-Person,0,2026-12-07
 5055960,We Are Sisters,2026-09-18,established,1,Psychological Horror,Psychological Horror|Adventure|Puzzle|First-Person|Horror|Linear|Story Rich,0,2026-12-07
 5056390,Dead of the Brain,2026-10-30,established,1,Horror,Horror|Point & Click|Visual Novel|Pixel Graphics|Zombies|Adventure|Retro,0,2026-12-07
-5057050,Rulebound,2026-11-10,new_release,2,Psychological Horror,Incremental|Psychological Horror|Idler|Horror|Surreal|Retro|First-Person,0,2026-12-07
+5057050,Rulebound,2026-11-10,new_release,2,Psychological Horror,Incremental|Psychological Horror|Idler|Horror|Surreal|Retro|First-Person,1,2026-12-07
 5059340,Hush Piñata,2026-11-02,new_release,5,Horror,Party Game|Action|Casual|Multiplayer|Horror|Comedy|Stealth,0,2026-12-07
 5060420,Spooky Dwellers 5 Collector's Edition,2026-10-22,new_release,3,Horror,Casual|Match 3|Horror|Puzzle|2D|Supernatural|Linear,0,2026-12-07
 5061100,Smiley Steel,2026-10-27,new_release,2,Horror,Puzzle|Horror|Singleplayer|Indie|Adventure|Action,0,2026-12-07
@@ -3943,7 +3954,6 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5088660,Dungeon Miner,2026-11-05,new_release,2,Horror,Online Co-Op|Horror|First-Person|Co-op|Physics|Funny|Mining,0,2026-12-07
 5089240,Kritsana,2026-10-27,new_release,1,Psychological Horror,Psychological Horror|Survival Horror|Realistic|Casual|Atmospheric|Horror|Survival,0,2026-12-07
 5089280,Anomaly Center,2026-10-27,new_release,1,Psychological Horror,Psychological Horror|Horror|Psychological|Mystery|Puzzle|1980s|Atmospheric,0,2026-12-07
-5089290,The Dark Sarcophagus,2026-10-08,new_release,2,Horror,Adventure|Horror|Exploration|Underground|Stealth|Atmospheric|Indie,0,2026-12-07
 5091280,HOLLOWED Co.,2026-10-09,new_release,1,Horror,Horror|Online Co-Op|Social Deduction|Survival Horror|Funny|First-Person|Multiplayer,0,2026-12-07
 5091700,Special Delivery,2026-10-31,new_release,1,Horror,Horror|Singleplayer|Atmospheric|Retro|3D|First-Person|Management,0,2026-12-07
 5094940,Cardsharp,2026-11-04,new_release,4,Horror,First-Person|Multiplayer|Retro|Horror|Dark|Roguelike|Card Game,0,2026-12-07
@@ -3972,11 +3982,12 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5132990,Puppet Mall - Chapter 1: Lost Friend,2026-10-21,new_release,5,Horror,Exploration|Action|Puzzle|First-Person|Horror|Psychological Horror|Adventure,0,2026-12-07
 5134280,The Guest from the Fields,2026-10-22,new_release,1,Horror,Horror|Psychological Horror|Walking Simulator|First-Person|Atmospheric|3D|Adventure,0,2026-12-07
 5135070,Nightshift; Nowhere,2026-10-30,new_release,1,Survival Horror,Survival Horror|FPS|Horror|Indie|Psychological Horror|Action|First-Person,0,2026-12-07
+5136370,Femboy & Futa Maidmare,2026-12-08,new_release,2,Psychological Horror,Visual Novel|Psychological Horror|Horror|Mystery|Anime|Interactive Fiction|LGBTQ+,0,2026-12-08
 5137200,Bloomstead,2026-10-22,new_release,3,Psychological Horror,Farming Sim|2D|Psychological Horror|Horror|Choices Matter|Multiple Endings|Exploration,0,2026-12-07
 5142680,Expiration,2026-11-10,new_release,1,Psychological Horror,Psychological Horror|Horror|Turn-Based Strategy|Medical Sim|First-Person|Strategy|Tabletop,0,2026-12-07
 5147980,DELIVERX,2026-11-23,new_release,3,Horror,Co-op|Online Co-Op|Horror|Survival Horror|Procedural Generation|First-Person|Multiplayer,0,2026-12-07
 5148510,Tea Party For 4,2026-10-28,new_release,4,Psychological Horror,Adventure|Walking Simulator|Puzzle|Psychological Horror|Cozy|Exploration|Choose Your Own Adventure,0,2026-12-07
-5157060,Hotdog Killer,2026-11-09,new_release,1,Horror,Horror|Cooking|Atmospheric|Shop Keeper|Simulation|Life Sim|3D,1,2026-12-07
+5157060,Hotdog Killer,2026-11-09,new_release,1,Horror,Horror|Cooking|Atmospheric|Shop Keeper|Simulation|Life Sim|3D,0,2026-12-07
 5159800,Mutual Occult Insurance,2026-11-25,new_release,1,Horror,Horror|Action|Online Co-Op|Indie|Multiplayer|Psychological Horror|Co-op,0,2026-12-07
 5160550,Astral Phase,2026-11-14,new_release,1,Psychological Horror,Psychological Horror|Horror|First-Person|Atmospheric|Story Rich|Supernatural|Mystery,0,2026-12-07
 5160660,Bunker and Friends,2026-10-09,new_release,4,Horror,Co-op|Online Co-Op|Multiplayer|Horror|Comedy|First-Person|Funny,0,2026-12-07
@@ -4009,6 +4020,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5193650,Hadal Line,2026-11-18,new_release,1,Psychological Horror,Psychological Horror|Adventure|Horror|Story Rich|Mystery|Atmospheric|Underwater,0,2026-12-07
 5196120,Stalkers Strand,2026-11-27,new_release,2,Horror,Action|Horror|Survival Horror|Combat|PvE|Singleplayer|Exploration,0,2026-12-07
 5199280,DOOM MATES,2026-10-26,new_release,3,Horror,Multiplayer|Action|Horror|Puzzle|PvP|Physics|Online Co-Op,0,2026-12-07
+5205430,AI Says,2026-12-08,new_release,1,Psychological Horror,Psychological Horror|Difficult|Action|Singleplayer|Artificial Intelligence|Physics|Adventure,0,2026-12-08
 5206610,Revenant Dawn,2026-10-20,new_release,2,Survival Horror,RPG|Survival Horror|Horror|Exploration|PvE|Party-Based RPG|Zombies,0,2026-12-07
 5207000,Exit_ComputerLab,2026-10-15,new_release,1,Horror,Horror|Puzzle|Hidden Object|Exploration|Simulation|Psychological Horror|Immersive Sim,0,2026-12-07
 5207010,Gateholt,2026-10-23,new_release,1,Horror,Horror|Online Co-Op|Co-op|Demons|Survival Horror|Psychological Horror|First-Person,0,2026-12-07
@@ -4022,6 +4034,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5224540,AREA 51: The Awakening,2026-12-01,new_release,1,Horror,Horror|Aliens|Atmospheric|Dark|Adventure|Realistic|Psychological Horror,0,2026-12-07
 5224730,BeyondTheBorder,2026-10-29,new_release,1,Horror,Horror|Adventure|Action|3D|Singleplayer|First-Person|Exploration,0,2026-12-07
 5225090,BLINDSIGHT,2026-11-05,new_release,2,Horror,Online Co-Op|Horror|First-Person|Co-op|Survival Horror|Funny|Exploration,0,2026-12-07
+5226140,The Unhidden,2026-12-08,new_release,1,Horror,Horror|Action|Psychological Horror|Survival Horror|Exploration|Adventure|Action-Adventure,0,2026-12-08
 5227100,Mimicry Kingdom,2026-10-29,new_release,3,Horror,Online Co-Op|Action|Horror|Walking Simulator|Open World|Party-Based RPG|Action RPG,0,2026-12-07
 5228330,The Anomalarian,2026-10-09,new_release,1,Horror,Horror|Psychological Horror|Singleplayer|Mystery|Puzzle|Hidden Object|Collectathon,0,2026-12-07
 5229130,Late Night with Ken Hayes,2026-11-05,new_release,1,Horror,Horror|Psychological Horror|Atmospheric|First-Person|Story Rich|Adventure|1990's,0,2026-12-07
@@ -4041,7 +4054,6 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5259850,Holy Shroom!,2026-10-23,new_release,3,Horror,Co-op|Online Co-Op|Horror|Simulation|Survival Horror|Multiplayer|Exploration,0,2026-12-07
 5261660,畏怖真偽 -完全版-（イフシンギ）,2026-11-04,new_release,4,Horror,Adventure|Escape Room|2D|Horror|Multiple Endings|Singleplayer|Indie,0,2026-12-07
 5264690,Style Over Substance,2026-10-19,new_release,3,Psychological Horror,Escape Room|Visual Novel|Psychological Horror|Horror|Adventure|Choices Matter|Multiple Endings,0,2026-12-07
-5265750,Haemu Station: The Last Announcement,2026-10-08,new_release,1,Horror,Horror|Psychological Horror|Puzzle|Adventure|First-Person|Story Rich|Atmospheric,0,2026-12-07
 5267490,Lantern Hollow,2026-10-29,established,4,Horror,Nudity|Sexual Content|Story Rich|Horror|Psychological Horror|Thriller|Visual Novel,0,2026-12-07
 5269280,The 31st Student,2026-10-22,new_release,1,Psychological Horror,Psychological Horror|Horror|Exploration|Mystery|Atmospheric|First-Person|Story Rich,0,2026-12-07
 5272920,Four Ways — Chapter 1,2026-10-13,new_release,5,Horror,Adventure|Interactive Fiction|Turn-Based Tactics|Text-Based|Horror|Turn-Based Combat|Singleplayer,0,2026-12-07
@@ -4063,6 +4075,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5290910,Sump,2026-11-03,new_release,2,Horror,Walking Simulator|Horror|Short|Puzzle|Experimental|Atmospheric|Stylized,0,2026-12-07
 5295730,Abyzou Rituals: The Manson Case,2026-10-13,new_release,1,Psychological Horror,Psychological Horror|Horror|Survival Horror|Supernatural|Jump Scare|Demons|Dark,0,2026-12-07
 5295940,/deploy.self,2026-10-23,new_release,1,Horror,Horror|Psychological Horror|Space|Adventure|First-Person|Retro|Sci-fi,0,2026-12-07
+5298270,The Crash,2026-12-07,new_release,2,Horror,3D|Horror|Adventure|Parkour|Strategy|Aliens|First-Person,0,2026-12-08
 5299880,Leikkaus,2026-10-26,new_release,2,Horror,Adventure|Horror|Action-Adventure|First-Person|Dark|Retro|Indie,0,2026-12-07
 5300960,KEEP IT ON HER,2026-10-23,new_release,2,Horror,Online Co-Op|Horror|Job Simulator|Dark Comedy|Multiplayer|Simulation|Funny,0,2026-12-07
 5302550,DEADWICK,2026-11-13,new_release,3,Horror,On-Rails Shooter|Action|Horror|Zombies|Arcade|Online Co-Op|Shooter,0,2026-12-07
@@ -4136,7 +4149,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5406550,Goshiwon | 고시원,2026-11-26,new_release,3,Psychological Horror,Indie|First-Person|Psychological Horror|Simulation|Walking Simulator|Choices Matter|Multiple Endings,0,2026-12-07
 5408770,5 Nights at Data Center,2026-11-13,new_release,1,Psychological Horror,Psychological Horror|Horror|Walking Simulator|First-Person|Atmospheric|Story Rich|Adventure,0,2026-12-07
 5409780,4th Supplementary,2026-11-26,new_release,4,Horror,Exploration|Hidden Object|Walking Simulator|Horror|Casual|Puzzle|Immersive Sim,0,2026-12-07
-5417190,Oops! All Mimics,2026-11-26,new_release,4,Survival Horror,Dungeon Crawler|Extraction Shooter|Funny|Survival Horror|Action Roguelike|First-Person|Mystery Dungeon,0,2026-12-07
+5417190,Oops! All Mimics,2026-11-26,new_release,4,Survival Horror,Dungeon Crawler|Extraction Shooter|Funny|Survival Horror|Action Roguelike|First-Person|Mystery Dungeon,1,2026-12-07
 5417380,Runaway Rocket,2026-11-02,new_release,3,Horror,Casual|Strategy|Horror|Singleplayer|3D|Flight|Jump Scare,0,2026-12-07
 5420850,SO-3: Caso 044,2026-10-30,new_release,1,Psychological Horror,Psychological Horror|Story Rich|Atmospheric|First-Person|Mystery|Adventure|Interactive Fiction,0,2026-12-07
 5421960,The Friendly Monster,2026-11-14,new_release,3,Horror,Adventure|First-Person|Horror|Singleplayer|Story Rich|Free to Play|Indie,0,2026-12-07
@@ -4177,35 +4190,37 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5493430,Terminal Fall,2026-11-12,new_release,1,Horror,Horror|Psychological Horror|Atmospheric|Exploration|Flight|Driving|Walking Simulator,0,2026-12-07
 5494950,Entre Sueños,2026-11-26,new_release,1,Horror,Horror|Exploration|Puzzle|Dark|Mystery|1980s|2D,0,2026-12-07
 5496850,The Curse of Deadwood Heights,2026-11-16,new_release,5,Horror,Adventure|Point & Click|Exploration|2D|Horror|Story Rich|Singleplayer,0,2026-12-07
-5497060,Last Card,2026-12-03,new_release,4,Horror,Card Game|Roguelike Deckbuilder|Roguelike|Horror|Deckbuilding|Pixel Graphics|Atmospheric,0,2026-12-07
+5497060,Last Card,2026-12-03,new_release,4,Horror,Card Game|Roguelike Deckbuilder|Roguelike|Horror|Deckbuilding|Pixel Graphics|Atmospheric,1,2026-12-07
 5498700,GingerVitis,2026-11-12,new_release,2,Survival Horror,Action|Survival Horror|Horror|Stealth|Adventure|Survival|2.5D,0,2026-12-07
 5499650,カサネメ様,2026-11-18,new_release,2,Horror,Action|Horror|Survival Horror|Psychological Horror|Singleplayer|3D Platformer|FPS,0,2026-12-07
 5502460,Doomfield:The Maze,2026-11-13,new_release,3,Horror,First-Person|Singleplayer|Horror|Pixel Graphics|Strategy|Mystery|Action,0,2026-12-07
 5502710,Nachtfrost,2026-11-30,new_release,2,Horror,Zombies|Horror|FPS|Co-op|Action|Online Co-Op|Survival,0,2026-12-07
 5503640,Apartment 3502 | 3502号室,2026-11-16,new_release,1,Psychological Horror,Psychological Horror|Horror|First-Person|Atmospheric|Mystery|Indie|Exploration,0,2026-12-07
+5503800,Stay Live: Ghost Viewers,2026-12-07,new_release,4,Horror,Exploration|Puzzle|Walking Simulator|Horror|Psychological Horror|Investigation|Simulation,0,2026-12-08
 5510400,39D,2026-12-03,new_release,2,Horror,Visual Novel|Horror|Adventure|Story Rich|Atmospheric|Dark|Psychological Horror,0,2026-12-07
 5512520,Fear Night Tales - Camp Story,2026-11-12,new_release,1,Psychological Horror,Psychological Horror|Mystery|Thriller|Horror|Story Rich|First-Person|Detective,0,2026-12-07
 5513980,Haishin,2026-11-24,established,4,Horror,Walking Simulator|3D|First-Person|Horror|Multiple Endings|Linear|Mystery,0,2026-12-07
-5518680,Narrow,2026-11-30,new_release,2,Horror,First-Person|Horror|LGBTQ+|Linear|Narrative|Psychological Horror|Pixel Graphics,0,2026-12-07
+5518680,Narrow,2026-11-30,new_release,2,Horror,First-Person|Horror|LGBTQ+|Linear|Narrative|Psychological Horror|Pixel Graphics,1,2026-12-07
 5523130,PURLOIN,2026-11-16,new_release,2,Horror,Cozy|Horror|Online Co-Op|Cute|Building|Voxel|Adventure,0,2026-12-07
 5524120,The Further,2026-11-17,new_release,1,Horror,Horror|Online Co-Op|Psychological Horror|Survival Horror|Supernatural|Co-op|Investigation,0,2026-12-07
 5528170,The Rabbit's Apple,2026-12-03,new_release,2,Horror,Casual|Horror|Dark|Falling Blocks|Puzzle|Singleplayer|2D,0,2026-12-07
 5529590,Entropic Signal,2026-11-21,new_release,5,Horror,Action Roguelike|Bullet Hell|Roguelite|Bullet Heaven|Horror|Roguelike|Dark,0,2026-12-07
 5533860,PUT IT BACK,2026-11-17,new_release,1,Horror,Horror|Online Co-Op|Psychological Horror|Co-op|Job Simulator|Survival Horror|Simulation,0,2026-12-07
-5535640,The Last Delivery,2026-12-04,new_release,2,Horror,Adventure|Horror|Atmospheric|Cooking|Job Simulator|Psychological Horror|Walking Simulator,0,2026-12-07
+5535640,The Last Delivery,2026-12-04,new_release,2,Horror,Adventure|Horror|Atmospheric|Cooking|Job Simulator|Psychological Horror|Walking Simulator,1,2026-12-07
 5537960,Anomaly Bird,2026-11-30,new_release,2,Psychological Horror,Casual|Psychological Horror|Horror|Puzzle|Arcade|Action|Indie,0,2026-12-07
 5543250,Who's NULL?,2026-11-23,new_release,4,Horror,Strategy|3D|First-Person|Horror|Mystery|PvP|Indie,0,2026-12-07
 5543420,Clara Wraiths 3,2026-11-19,new_release,3,Horror,Adventure|Casual|Horror|Walking Simulator|Survival Horror|Female Protagonist|Exploration,0,2026-12-07
 5544560,Midnight Yakiniku | 深夜焼肉,2026-11-26,new_release,1,Psychological Horror,Psychological Horror|Horror|First-Person|Atmospheric|Walking Simulator|Exploration|Adventure,0,2026-12-07
-5545050,CLT Supermarket,2026-11-28,new_release,1,Horror,Horror|Casual|Psychological Horror|Story Rich|Atmospheric|Action|Shooter,0,2026-12-07
+5545050,CLT Supermarket,2026-11-28,new_release,1,Horror,Horror|Casual|Psychological Horror|Story Rich|Atmospheric|Action|Shooter,1,2026-12-07
 5547050,Yoban,2026-11-30,new_release,1,Horror,Horror|Psychological Horror|Interactive Fiction|Story Rich|Adventure|Atmospheric|Multiple Endings,0,2026-12-07
 5557210,Mandatory Overtime | 強制残業,2026-12-03,new_release,1,Psychological Horror,Psychological Horror|Simulation|Horror|Adventure|First-Person|Psychological|Walking Simulator,0,2026-12-07
+5559510,RATS,2026-12-08,new_release,1,Horror,Horror|Multiplayer|Online Co-Op|PvP|Survival Horror|Stealth|Action,0,2026-12-08
 5559520,Fished Out,2026-11-27,new_release,2,Horror,Fishing|Horror|Adventure|Gambling|Roguelike|Multiplayer|Online Co-Op,0,2026-12-07
 5561640,Last Lantern,2026-12-03,new_release,1,Horror,Horror|Online Co-Op|Simulation|Time Management|Adventure|Job Simulator|Shop Keeper,0,2026-12-07
-5568040,Deep Clean,2026-11-27,new_release,2,Horror,Online Co-Op|Horror|Co-op|Cleaning|Funny|Action|Job Simulator,0,2026-12-07
-5568830,Awake or Sleep: Anomaly,2026-11-27,new_release,5,Horror,Immersive Sim|Walking Simulator|3D|First-Person|Horror|Adventure|Psychological Horror,0,2026-12-07
+5568040,Deep Clean,2026-11-27,new_release,2,Horror,Online Co-Op|Horror|Co-op|Cleaning|Funny|Action|Job Simulator,1,2026-12-07
+5568830,Awake or Sleep: Anomaly,2026-11-27,new_release,5,Horror,Immersive Sim|Walking Simulator|3D|First-Person|Horror|Adventure|Psychological Horror,1,2026-12-07
 5577930,Spooky House Maker,2026-11-29,new_release,3,Horror,Simulation|3D|Horror|PvP|Multiplayer|Singleplayer|Indie,0,2026-12-07
-5578420,FINAL CUT,2026-11-26,new_release,1,Psychological Horror,Psychological Horror|Horror|Interactive Fiction|Adventure|Choose Your Own Adventure|Text-Based|Atmospheric,0,2026-12-07
+5578420,FINAL CUT,2026-12-07,new_release,1,Psychological Horror,Psychological Horror|Horror|Interactive Fiction|Adventure|Choose Your Own Adventure|Text-Based|Atmospheric,0,2026-12-07
 5585460,Night Whisper Lane: Anniversary Edition,2026-12-04,new_release,2,Survival Horror,Point & Click|Survival Horror|Adventure|Turn-Based Combat|Puzzle|Horror|Boss Rush,0,2026-12-07
 5585780,Five Nights with the Boys,2026-12-04,new_release,5,Horror,Strategy|Point & Click|2D|First-Person|Horror|Psychological Horror|Multiple Endings,0,2026-12-07
 5586540,Harper's Hallways,2026-11-26,new_release,1,Horror,Horror|Minimalist|Psychological Horror|First-Person|Jump Scare|Indie,0,2026-12-07
