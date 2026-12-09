@@ -101,7 +101,11 @@ export function GamePage() {
         <h2 className="display text-2xl font-semibold">{t.game.playersChart}</h2>
         <p className="mt-1 text-xs text-muted">{t.game.playersChartHint}</p>
         <div className="mt-3">
-          <TimeChart points={players} valueLabel={t.cols.players} />
+          <TimeChart
+            points={players}
+            valueLabel={t.cols.players}
+            marker={g.own_from ? { x: g.own_from, label: t.game.ownFrom } : undefined}
+          />
         </div>
       </section>
 

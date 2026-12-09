@@ -15,6 +15,7 @@ USER_AGENT = "horror-radar/0.1 (+https://github.com/Monte-10/horror-radar)"
 # second; the store has no published limit, so we stay well under anything a person would do.
 MIN_INTERVAL = {
     "steamspy.com": 1.1,
+    "steamcharts.com": 2.0,
     "store.steampowered.com": 1.5,
     "api.steampowered.com": 0.05,
 }

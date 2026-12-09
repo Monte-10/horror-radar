@@ -7,12 +7,13 @@ horror catalog and commits the numbers to this repository (the
 [git-scraping](https://simonwillison.net/2020/Oct/9/git-scraping/) pattern). The history is
 plain Parquet and CSV, queryable with DuckDB, and costs nothing to run.
 
-This is phase 1 of 4:
+Four phases; the first two are done:
 
-1. **Catalog and collection** (this): which games count as horror, players every 6 h, review
+1. **Catalog and collection**: which games count as horror, players every 6 h, review
    counts daily, alerts when a run breaks.
-2. Detect games rising against their own baseline, with a minimum-players floor, backtested on
-   known indie horror breakouts.
+2. **Take-off signal**: each game against its own recent normal, with a minimum-players
+   floor, backtested on the last 30 days ([docs/signal.md](docs/signal.md)). The website
+   lets you move the thresholds.
 3. Cross-check YouTube coverage, to rank games that are rising and barely covered.
 4. A local agent with tools over this data, evals, and a weekly report.
 
@@ -48,6 +49,12 @@ not the file name, as the time of a count.
 **Reviews.** Once a day, the review count and percentage shown in the store search results,
 plus SteamSpy's all-language positive and negative counts for the games SteamSpy knows.
 
+**Take-off signal.** For each game, the highest player count seen in each 24-hour window;
+the mean of the last few days against the median of the 14 before, with a floor of players
+so that 2 → 8 is not a take-off. `horror-radar rising` lists the games that pass,
+`horror-radar backtest` replays the signal over the stored history. The formula, the
+defaults and what the backtest showed are in [docs/signal.md](docs/signal.md).
+
 **Alerts.** A run fails, and opens (or comments on) a GitHub issue labelled
 `collector-alert`, when more than 10% of the requests fail, when fewer than 70% of the usual
 number of games answer (compared with the median of the previous 8 runs), or when a catalog
@@ -58,8 +65,8 @@ catalog job checks the same thing (`horror-radar freshness`) from its own schedu
 
 ## Website
 
-**https://monte-10.github.io/horror-radar/** shows the radar (what is moving, most played,
-new releases to watch), the searchable catalog and a page per game with its player and review
+**https://monte-10.github.io/horror-radar/** shows the radar (games taking off, with the
+thresholds on buttons you can move; most played; new releases to watch), the searchable catalog and a page per game with its player and review
 curves, in Spanish and English. It is a static site in [`web/`](web) (React, Vite, Tailwind,
 Recharts): `horror-radar export-site` turns the Parquet files into small JSON files, and the
 `site` workflow builds and publishes it to GitHub Pages whenever a collector commits new data.
@@ -81,8 +88,12 @@ cd web && npm install && npm run dev
 | `data/reviews/dt=YYYY-MM-DD.parquet` | `appid, reviews_total, reviews_pct_positive, steamspy_positive, steamspy_negative` | daily |
 | `data/players/dt=YYYY-MM-DD/HHMM.parquet` | `ts, appid, players` (`players` is null when Steam has no count) | every 6 h |
 | `data/runs.csv` | one line per run: expected, answered, no data, failed, seconds | every run |
+| `data/backfill/steamcharts.parquet` | `ts, appid, players, kind`: SteamCharts history before our first snapshot | once |
 
-Query it with the built-in DuckDB views (`catalog`, `players`, `reviews`, `runs`):
+The review files also carry `discount` (the store's % off that day) from 2026-12-10 on.
+
+Query it with the built-in DuckDB views (`catalog`, `players`, `reviews`, `runs`, and
+`history`, which is `players` preceded by the SteamCharts backfill):
 
 ```bash
 uv run horror-radar query "
@@ -111,6 +122,9 @@ uv run horror-radar catalog --max-pages 2   # try the store crawl; writes nothin
 uv run horror-radar catalog                 # full rebuild, ~10 minutes (about 250 store pages)
 uv run horror-radar players --limit 50      # first 50 catalog games; writes nothing
 uv run horror-radar players                 # every catalog game, a few minutes
+uv run horror-radar rising                  # games taking off now, with the numbers
+uv run horror-radar rising --window 1 --min-players 200 --new
+uv run horror-radar backtest                # replay the signal over the last 30 days
 ```
 
 ## Sources and attribution
@@ -122,6 +136,10 @@ uv run horror-radar players                 # every catalog game, a few minutes
   trademarks of their owners.
 - **SteamSpy** ([steamspy.com](https://steamspy.com/), by Sergey Galyonkin): the lists for
   the four horror tags, owners estimates and all-language review counts. Data from SteamSpy.
+- **SteamCharts** ([steamcharts.com](https://steamcharts.com/)): player history for the 30
+  days before our first snapshot, downloaded once (`horror-radar backfill`, one request every
+  2 seconds, answers cached so nothing is fetched twice) so the take-off signal had a
+  baseline from day one. SteamCharts publishes no API terms; the collectors never call it.
 
 ## Limits and caveats
 

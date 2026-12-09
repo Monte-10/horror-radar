@@ -8,7 +8,8 @@ import duckdb
 
 
 def connect(root: Path) -> duckdb.DuckDBPyConnection:
-    """DuckDB with views over the committed files: catalog, players, reviews, runs."""
+    """DuckDB with views over the committed files: catalog, players, reviews, runs, and
+    history (our snapshots plus the one-off SteamCharts backfill, tagged by source)."""
     con = duckdb.connect()
     con.execute("SET TimeZone = 'UTC'")
     data = (root / "data").as_posix()
@@ -23,6 +24,22 @@ def connect(root: Path) -> duckdb.DuckDBPyConnection:
         con.execute(
             "CREATE VIEW reviews AS SELECT *, "
             "CAST(regexp_extract(filename, 'dt=([0-9-]+)', 1) AS DATE) AS dt "
-            f"FROM read_parquet('{data}/reviews/*.parquet', filename = true)"
+            # union_by_name: files before 2026-12-10 have no discount column (null there).
+            f"FROM read_parquet('{data}/reviews/*.parquet', filename = true, union_by_name = true)"
+        )
+    backfill = root / "data" / "backfill" / "steamcharts.parquet"
+    if list((root / "data" / "players").glob("dt=*/*.parquet")):
+        extra = (
+            # Only before our first snapshot, and only the 6-hourly samples (see
+            # sources/steamcharts.py), so the two sources never overlap.
+            "UNION ALL SELECT ts, appid, players, 'steamcharts' "
+            f"FROM read_parquet('{backfill.as_posix()}') "
+            "WHERE kind = '6h' AND ts < (SELECT min(ts) FROM players)"
+            if backfill.exists()
+            else ""
+        )
+        con.execute(
+            "CREATE VIEW history AS "
+            f"SELECT ts, appid, players, 'snapshot' AS source FROM players {extra}"
         )
     return con

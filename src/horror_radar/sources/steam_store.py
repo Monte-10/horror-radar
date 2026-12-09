@@ -49,6 +49,7 @@ class StoreRow:
     reviews_pct_positive: int | None
     content_descriptors: tuple[int, ...] = ()  # Steam mature-content descriptor ids
     image: str = ""  # capsule art path under IMAGE_BASE (new games only have hashed paths)
+    discount: int = 0  # % off the regular price today (0: full price or free)
 
 
 def search_params(start: int, count: int = PAGE_SIZE) -> dict:
@@ -105,6 +106,7 @@ class _RowParser(HTMLParser):
                 "title": "",
                 "released": "",
                 "tooltip": "",
+                "discount": "",
             }
             self.rows.append(self._row)
             return
@@ -116,6 +118,8 @@ class _RowParser(HTMLParser):
             self._capture = "released"
         elif tag == "img" and not self._row["img"]:
             self._row["img"] = a.get("src") or ""
+        elif tag == "div" and "search_discount_block" in cls:
+            self._row["discount"] = a.get("data-discount") or ""
         elif tag == "span" and "search_review_summary" in cls:
             self._row["tooltip"] = a.get("data-tooltip-html") or ""
 
@@ -158,6 +162,7 @@ def parse_results_html(results_html: str) -> list[StoreRow]:
                 reviews_pct_positive=pct,
                 content_descriptors=_int_list(r["descids"]),
                 image=image_path(r["img"]),
+                discount=int(r["discount"]) if r["discount"].isdigit() else 0,
             )
         )
     return out

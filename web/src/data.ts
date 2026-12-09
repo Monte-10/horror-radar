@@ -17,11 +17,13 @@ export type Game = {
   rv: number | null; // store review count (English store view)
   rvp: number | null; // % positive
   rv7: number | null; // reviews added in the last 7 days
+  disc?: number | null; // % off in the last store crawl (recorded from 2026-12-10)
 };
 
 export type Detail = Game & {
   tags: string[];
   players: [number, number | null][]; // [epoch seconds, players]
+  own_from?: number; // epoch of our first snapshot: earlier points come from SteamCharts
   reviews: [string, number | null, number | null][]; // [date, total, % positive]
 };
 
@@ -36,7 +38,9 @@ export type Summary = {
   players_before: number | null;
   reviews_day: string | null;
   mover_floor: { now: number; before: number };
-  lists: { moving: number[]; most_played: number[]; new_releases: number[] };
+  signal_defaults: import("./signal").Params;
+  series_days: number;
+  lists: { rising: number[]; moving: number[]; most_played: number[]; new_releases: number[] };
 };
 
 const DATA = `${import.meta.env.BASE_URL}data`;
@@ -49,6 +53,10 @@ async function getJson<T>(path: string): Promise<T> {
 
 export const useSummary = () => useQuery({ queryKey: ["summary"], queryFn: () => getJson<Summary>("summary.json") });
 export const useGames = () => useQuery({ queryKey: ["games"], queryFn: () => getJson<Game[]>("games.json") });
+/** appid -> highest players in each 24-hour window, oldest first (null: no data). */
+export type Series = Record<string, (number | null)[]>;
+export const useSeries = () => useQuery({ queryKey: ["series"], queryFn: () => getJson<Series>("series.json") });
+
 export const useDetail = (id: number) =>
   useQuery({ queryKey: ["game", id], queryFn: () => getJson<Detail>(`games/${id}.json`), enabled: id > 0 });
 

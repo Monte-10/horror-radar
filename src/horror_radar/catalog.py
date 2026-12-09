@@ -66,6 +66,7 @@ class Decision:
     reviews_pct_positive: int | None
     in_steamspy: bool
     image: str = ""
+    discount: int = 0
 
 
 def horror_rank(
@@ -102,6 +103,7 @@ def decide(
             reviews_pct_positive=row.reviews_pct_positive,
             in_steamspy=in_steamspy,
             image=row.image,
+            discount=row.discount,
         )
 
     if row.appid in deny:

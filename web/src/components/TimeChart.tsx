@@ -1,5 +1,15 @@
 import { useState } from "react";
-import { Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis, type TooltipProps } from "recharts";
+import {
+  Area,
+  AreaChart,
+  CartesianGrid,
+  ReferenceLine,
+  ResponsiveContainer,
+  Tooltip,
+  XAxis,
+  YAxis,
+  type TooltipProps,
+} from "recharts";
 import { fmtCompact, fmtDateTime, fmtDay, fmtInt } from "../data";
 import { useLang } from "../i18n";
 
@@ -37,12 +47,15 @@ export function TimeChart({
   dayOnly = false,
   cumulative = false,
   height = 260,
+  marker,
 }: {
   points: Point[];
   valueLabel: string;
   dayOnly?: boolean;
   cumulative?: boolean;
   height?: number;
+  /** A dashed vertical rule with a label, e.g. where one data source hands over to another. */
+  marker?: { x: number; label: string };
 }) {
   const { t, lang } = useLang();
   const [table, setTable] = useState(false);
@@ -86,6 +99,14 @@ export function TimeChart({
           <ResponsiveContainer width="100%" height="100%">
             <AreaChart data={points} margin={{ top: 16, right: cumulative ? 72 : 64, bottom: 0, left: 0 }}>
               <CartesianGrid vertical={false} stroke="var(--grid)" strokeWidth={1} />
+              {marker && marker.x > points[0].x && (
+                <ReferenceLine
+                  x={marker.x}
+                  stroke="var(--axis)"
+                  strokeDasharray="3 3"
+                  label={{ value: marker.label, position: "insideTopLeft", fill: "var(--muted)", fontSize: 11 }}
+                />
+              )}
               <XAxis
                 dataKey="x"
                 type="number"

@@ -92,7 +92,7 @@ def cmd_catalog(args) -> int:
     storage.write_parquet(
         paths.reviews_file(started),
         "appid INTEGER, reviews_total INTEGER, reviews_pct_positive SMALLINT, "
-        "steamspy_positive INTEGER, steamspy_negative INTEGER",
+        "steamspy_positive INTEGER, steamspy_negative INTEGER, discount SMALLINT",
         [
             (
                 d.appid,
@@ -100,6 +100,7 @@ def cmd_catalog(args) -> int:
                 d.reviews_pct_positive,
                 spy[d.appid].positive if d.appid in spy else None,
                 spy[d.appid].negative if d.appid in spy else None,
+                d.discount,
             )
             for d in result.included
         ],
@@ -186,6 +187,43 @@ def cmd_freshness(args) -> int:
     return 0
 
 
+def cmd_backfill(args) -> int:
+    """One-off: fetch SteamCharts history for every catalog game (cached), then write it."""
+    from horror_radar.sources import steamcharts
+
+    paths = storage.Paths(Path(args.root))
+    cache = Path(args.root) / ".cache" / "steamcharts"
+    cache.mkdir(parents=True, exist_ok=True)
+    appids = [int(r["appid"]) for r in storage.read_catalog(paths.catalog)]
+    if args.limit:
+        appids = appids[: args.limit]
+    todo = [a for a in appids if not (cache / f"{a}.json").exists()]
+    log(f"steamcharts: {len(appids)} games, {len(appids) - len(todo)} cached, {len(todo)} to fetch")
+    with Client() as client:
+        for i, appid in enumerate(todo, 1):
+            try:
+                data = client.get_json(steamcharts.CHART_URL.format(appid=appid), accept=(200, 404))
+            except Exception as e:  # keep going; a rerun retries what is missing
+                log(f"  {appid}: {e}")
+                continue
+            (cache / f"{appid}.json").write_text(json.dumps(data if isinstance(data, list) else []))
+            if i % 200 == 0:
+                log(f"  steamcharts: {i}/{len(todo)}")
+
+    now = _now().replace(tzinfo=None)
+    rows = []
+    for appid in appids:
+        f = cache / f"{appid}.json"
+        if f.exists():
+            for p in steamcharts.parse_chart(json.loads(f.read_text()), now):
+                rows.append((p.ts, appid, p.players, p.kind))
+    out = paths.data / "backfill" / "steamcharts.parquet"
+    storage.write_parquet(out, "ts TIMESTAMP, appid INTEGER, players INTEGER, kind VARCHAR", rows)
+    with_data = len({r[1] for r in rows})
+    log(f"steamcharts: {len(rows):,} points for {with_data} of {len(appids)} games -> {out}")
+    return 0
+
+
 def cmd_export_site(args) -> int:
     from horror_radar.site_export import export_site
 
@@ -194,6 +232,95 @@ def cmd_export_site(args) -> int:
         f"site data: {summary['games']} games, {summary['snapshots']} snapshots, "
         f"{len(summary['lists']['moving'])} moving -> {args.out}"
     )
+    return 0
+
+
+def cmd_rising(args) -> int:
+    """Games taking off against their own recent normal, with the numbers behind each."""
+    from horror_radar.signal import Params, evaluate
+    from horror_radar.site_export import daily_series
+
+    con = connect(Path(args.root))
+    latest = con.sql("SELECT max(ts) FROM players").fetchall()[0][0]
+    p = Params(
+        window=args.window,
+        baseline_days=args.baseline_days,
+        min_players=args.min_players,
+        min_ratio=args.min_ratio,
+    )
+    names = dict(con.sql("SELECT appid, name FROM catalog").fetchall())
+    kinds = dict(con.sql("SELECT appid, reason FROM catalog").fetchall())
+    rows = []
+    for appid, days in daily_series(con, latest).items():
+        if appid not in names or (args.new and kinds[appid] != "new_release"):
+            continue
+        r = evaluate(days, p)
+        if r and r.passes(p):
+            rows.append((r.ratio, r.recent, appid, r))
+    rows.sort(reverse=True)
+    print(
+        f"{len(rows)} games: mean of the last {p.window} d >= {p.min_players} players and "
+        f">= x{p.min_ratio} the median of the {p.baseline_days} d before "
+        f"(latest {latest:%Y-%m-%d %H:%M} UTC)"
+    )
+    for i, (_, _, appid, r) in enumerate(rows[: args.top], 1):
+        note = "  (little history)" if r.young else ""
+        print(
+            f"{i:>3}. x{r.ratio:<5.2f} {r.baseline:>8,.0f} -> {r.recent:>8,.0f}  "
+            f"{names[appid]} [{appid}]{note}"
+        )
+    return 0
+
+
+def cmd_backtest(args) -> int:
+    """Replay the signal over the stored history: how many games pass each day, and whether
+    the take-offs it flagged held a week later."""
+    from datetime import timedelta
+
+    from horror_radar.signal import Params, replay
+    from horror_radar.site_export import SERIES_DAYS, daily_series
+
+    con = connect(Path(args.root))
+    latest = con.sql("SELECT max(ts) FROM players").fetchall()[0][0]
+    names = dict(con.sql("SELECT appid, name FROM catalog").fetchall())
+    p = Params(
+        window=args.window,
+        baseline_days=args.baseline_days,
+        min_players=args.min_players,
+        min_ratio=args.min_ratio,
+    )
+    series = {a: d for a, d in daily_series(con, latest, SERIES_DAYS).items() if a in names}
+    counts, flags = replay(series, p, follow=args.follow)
+
+    def day(i: int) -> str:
+        return f"{latest - timedelta(days=SERIES_DAYS - 1 - i):%m-%d}"
+
+    first = p.window + p.baseline_days - 1
+    print(
+        f"window {p.window} d, baseline {p.baseline_days} d, >= {p.min_players} players, "
+        f">= x{p.min_ratio}; held = mean of the next {args.follow} d >= x{args.held} the baseline"
+    )
+    print(
+        "games passing per day: " + ", ".join(f"{day(first + i)} {n}" for i, n in enumerate(counts))
+    )
+    seen = [f for f in flags if f.after is not None]
+    held = [f for f in seen if f.after >= args.held * f.result.baseline]
+    share = f"{len(held) / len(seen):.0%}" if seen else "n/a"
+    print(
+        f"{len(flags)} take-offs flagged; {len(seen)} with {args.follow} days after: "
+        f"{len(held)} held ({share})"
+    )
+    for f in sorted(flags, key=lambda f: (f.day, -f.result.ratio)):
+        if f.after is None:
+            verdict = "too recent"
+        else:
+            verdict = (
+                f"{'held' if f in held else 'faded'} (x{f.after / max(f.result.baseline, 1):.1f})"
+            )
+        print(
+            f"  {day(f.day)}  x{f.result.ratio:<5.2f} {f.result.baseline:>7,.0f} -> "
+            f"{f.result.recent:>7,.0f}  {verdict:<17} {names[f.appid]} [{f.appid}]"
+        )
     return 0
 
 
@@ -230,9 +357,36 @@ def main(argv: list[str] | None = None) -> int:
     fr.add_argument("--max-hours", type=float, default=health.MAX_GAP_HOURS)
     fr.set_defaults(func=cmd_freshness)
 
+    bf = sub.add_parser("backfill", help="one-off: player history from SteamCharts")
+    bf.add_argument("--limit", type=int, help="only the first N catalog games")
+    bf.set_defaults(func=cmd_backfill)
+
     ex = sub.add_parser("export-site", help="write the JSON files the website reads")
     ex.add_argument("--out", default="web/public/data")
     ex.set_defaults(func=cmd_export_site)
+
+    from horror_radar.signal import Params
+
+    d = Params()
+    ri = sub.add_parser("rising", help="games taking off against their own recent normal")
+    ri.add_argument(
+        "--window", type=int, default=d.window, help="days compared (default %(default)s)"
+    )
+    ri.add_argument("--baseline-days", type=int, default=d.baseline_days)
+    ri.add_argument("--min-players", type=int, default=d.min_players)
+    ri.add_argument("--min-ratio", type=float, default=d.min_ratio)
+    ri.add_argument("--new", action="store_true", help="only new releases")
+    ri.add_argument("--top", type=int, default=20)
+    ri.set_defaults(func=cmd_rising)
+
+    bt = sub.add_parser("backtest", help="replay the rising signal over the stored history")
+    bt.add_argument("--window", type=int, default=d.window)
+    bt.add_argument("--baseline-days", type=int, default=d.baseline_days)
+    bt.add_argument("--min-players", type=int, default=d.min_players)
+    bt.add_argument("--min-ratio", type=float, default=d.min_ratio)
+    bt.add_argument("--follow", type=int, default=7, help="days after a flag to check")
+    bt.add_argument("--held", type=float, default=1.25, help="held if still >= this x baseline")
+    bt.set_defaults(func=cmd_backtest)
 
     q = sub.add_parser("query", help="run SQL over catalog, players, reviews and runs")
     q.add_argument("sql")

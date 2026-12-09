@@ -68,6 +68,31 @@ function Es() {
           </li>
         </ul>
       </Block>
+      <Block title="La señal de despegue">
+        <p>
+          Cada juego se compara consigo mismo, no con los demás: 300 jugadores es un pico para un juego indie y un mal día
+          para Dead by Daylight. Para cada día (24 horas contadas hacia atrás desde la última foto) se guarda el máximo de
+          jugadores visto, lo que esquiva el ciclo diario de mañana y noche.
+        </p>
+        <ul className="list-disc space-y-1 pl-5">
+          <li>
+            <b>Ahora</b>: la media de los últimos días de la ventana (1, 3 o 7).
+          </li>
+          <li>
+            <b>Lo normal</b>: la mediana de los 14 días anteriores. La mediana ignora un día raro suelto, como un fin de
+            semana de rebajas.
+          </li>
+          <li>
+            <b>Crecimiento</b>: (ahora + 10) / (lo normal + 10). El +10 evita que pasar de 2 a 8 jugadores parezca un
+            despegue de ×4.
+          </li>
+        </ul>
+        <p>
+          Un juego entra si supera el mínimo de jugadores y el crecimiento mínimo. Los dos se pueden mover en el radar, y
+          el enlace guarda el filtro. Los fines de semana suben a muchos juegos hasta un ×1,3 o ×1,5, por eso el filtro
+          por defecto pide ×1,5 sobre una ventana de 3 días.
+        </p>
+      </Block>
       <Block title="Límites">
         <ul className="list-disc space-y-1 pl-5">
           <li>
@@ -78,8 +103,8 @@ function Es() {
             crecimiento, no como cifra absoluta.
           </li>
           <li>
-            “En movimiento” es crecimiento bruto frente a hace un día. La señal de despegue de verdad, comparando cada juego
-            con su propia historia, llega en la fase 2.
+            La historia anterior al 7 de diciembre de 2026 viene de SteamCharts, descargada una sola vez y muestreada como
+            nuestras fotos. Lo anterior a 30 días solo existe allí como media mensual y no se usa.
           </li>
         </ul>
       </Block>
@@ -131,6 +156,29 @@ function En() {
           </li>
         </ul>
       </Block>
+      <Block title="The take-off signal">
+        <p>
+          Each game is compared with itself, not with the others: 300 players is a peak for an indie game and a bad day
+          for Dead by Daylight. For each day (24 hours counted back from the latest snapshot) we keep the highest player
+          count seen, which sidesteps the morning-and-night cycle.
+        </p>
+        <ul className="list-disc space-y-1 pl-5">
+          <li>
+            <b>Now</b>: the mean over the window's last days (1, 3 or 7).
+          </li>
+          <li>
+            <b>Normal</b>: the median of the 14 days before. The median ignores a single odd day, such as a sale weekend.
+          </li>
+          <li>
+            <b>Growth</b>: (now + 10) / (normal + 10). The +10 keeps 2 → 8 players from looking like a ×4 take-off.
+          </li>
+        </ul>
+        <p>
+          A game makes the list when it clears both the minimum players and the minimum growth. Both can be moved on the
+          radar, and the link keeps the filter. Weekends lift many games by up to ×1.3–×1.5, which is why the default
+          asks for ×1.5 over a 3-day window.
+        </p>
+      </Block>
       <Block title="Limits">
         <ul className="list-disc space-y-1 pl-5">
           <li>One snapshot every ~6 hours misses peaks in between, and GitHub's scheduler is sometimes late.</li>
@@ -139,8 +187,8 @@ function En() {
             absolute number.
           </li>
           <li>
-            “Moving” is raw growth against a day earlier. The real take-off signal, comparing each game with its own
-            history, comes in phase 2.
+            History before 7 December 2026 comes from SteamCharts, downloaded once and sampled like our own snapshots.
+            Anything older than 30 days only exists there as a monthly average and is not used.
           </li>
         </ul>
       </Block>

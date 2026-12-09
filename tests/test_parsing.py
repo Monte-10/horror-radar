@@ -20,6 +20,7 @@ def test_parses_real_store_rows():
     assert (dbd.reviews_total, dbd.reviews_pct_positive) == (267142, 79)
     assert dbd.content_descriptors == (2, 5)
     assert dbd.image.startswith("381210/") and dbd.image.endswith(".jpg")
+    assert [r.discount for r in rows] == [60, 72]
 
 
 def test_image_path_strips_host_and_query():

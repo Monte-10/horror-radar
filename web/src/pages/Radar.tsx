@@ -1,7 +1,9 @@
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
+import { RisingPanel } from "../components/Rising";
 import { Delta, GameRow, LoadError, Loading, Section, StatTile } from "../components/ui";
-import { fmtCompact, fmtDay, fmtInt, useGames, useSummary, type Game } from "../data";
+import { fmtCompact, fmtDay, fmtInt, useGames, useSeries, useSummary, type Game } from "../data";
+import { DEFAULTS } from "../signal";
 import { useLang, type Dict } from "../i18n";
 
 export function ago(epoch: number, t: Dict) {
@@ -15,8 +17,10 @@ export function RadarPage() {
   const { t, lang } = useLang();
   const summary = useSummary();
   const games = useGames();
-  if (summary.isPending || games.isPending) return <Loading />;
-  if (summary.error || games.error) return <LoadError error={summary.error ?? games.error} />;
+  const series = useSeries();
+  if (summary.isPending || games.isPending || series.isPending) return <Loading />;
+  if (summary.error || games.error || series.error)
+    return <LoadError error={summary.error ?? games.error ?? series.error} />;
 
   const s = summary.data;
   const byId = new Map(games.data.map((g) => [g.id, g]));
@@ -52,14 +56,9 @@ export function RadarPage() {
         />
       </div>
 
-      <div className="grid gap-4 lg:grid-cols-3">
-        <Section title={t.radar.moving} hint={t.radar.movingHint(s.mover_floor.now, s.mover_floor.before)}>
-          {s.lists.moving.length ? (
-            <List games={pick(s.lists.moving)} metric="delta" />
-          ) : (
-            <p className="py-6 text-center text-sm text-muted">{t.radar.movingEmpty}</p>
-          )}
-        </Section>
+      <RisingPanel games={games.data} series={series.data} defaults={s.signal_defaults ?? DEFAULTS} />
+
+      <div className="grid gap-4 lg:grid-cols-2">
         <Section title={t.radar.mostPlayed} hint={t.radar.mostPlayedHint}>
           <List games={pick(s.lists.most_played)} metric="players" />
         </Section>
