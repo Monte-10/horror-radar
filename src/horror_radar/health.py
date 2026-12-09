@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from datetime import datetime
 from statistics import median
 
 # A run that collects fewer than this share of the usual number of games is suspicious.
@@ -38,4 +39,29 @@ def catalog_shrank(new_size: int, previous_size: int) -> str | None:
             f"new catalog has {new_size} games, previous had {previous_size}; "
             "refusing to overwrite it"
         )
+    return None
+
+
+# Snapshots are due every 6 hours; GitHub's scheduler is best-effort and can delay or drop
+# runs, so the workflow fires hourly and skips when the last snapshot is this recent.
+MIN_GAP_HOURS = 5.0
+# No snapshot for this long means the schedule is broken, even if no run failed.
+MAX_GAP_HOURS = 12.0
+
+
+def hours_since_last(runs: list[dict], kind: str, now: datetime) -> float | None:
+    """Hours since the last run of `kind` that collected anything; None if there is none."""
+    times = [
+        datetime.fromisoformat(r["started_utc"])
+        for r in runs
+        if r.get("kind") == kind and int(r.get("ok") or 0) > 0
+    ]
+    if not times:
+        return None
+    return (now - max(times)).total_seconds() / 3600
+
+
+def staleness(hours: float | None, max_hours: float = MAX_GAP_HOURS) -> str | None:
+    if hours is not None and hours > max_hours:
+        return f"the last players snapshot is {hours:.1f} h old (limit {max_hours:.0f} h)"
     return None

@@ -1,9 +1,11 @@
 name: collect-players
 
-# Current players for every catalog game, four times a day.
+# Current players for every catalog game, about every 6 hours. GitHub's scheduler is
+# best-effort (runs arrive late or not at all), so this fires every hour and the collector
+# skips unless the last snapshot is at least 5 hours old.
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -27,7 +29,7 @@ jobs:
         id: collect
         continue-on-error: true
         shell: bash
-        run: uv run horror-radar players 2>&1 | tee run.log
+        run: uv run horror-radar players --min-gap-hours 5 2>&1 | tee run.log
       # Keep whatever was collected, even from a run that looks wrong.
       - name: Commit data
         run: scripts/commit-data.sh "players $(date -u +%Y-%m-%dT%H:%MZ)"

@@ -117,6 +117,10 @@ def cmd_players(args) -> int:
         appids = appids[: args.limit]
     started = _now()
     t0 = time.monotonic()
+    gap = health.hours_since_last(storage.read_runs(paths), "players", started)
+    if args.min_gap_hours and gap is not None and gap < args.min_gap_hours:
+        log(f"players: last snapshot is {gap:.1f} h old, under {args.min_gap_hours} h; skipping")
+        return 0
     log(f"players: {len(appids)} games, {args.workers} workers")
 
     with Client() as client, ThreadPoolExecutor(max_workers=args.workers) as pool:
@@ -125,6 +129,13 @@ def cmd_players(args) -> int:
     ok = [c for c in counts if c.players is not None]
     failed = [c for c in counts if c.error and c.error.startswith(("fetch", "malformed"))]
     no_data = len(counts) - len(ok) - len(failed)
+
+    if args.limit:
+        log(
+            f"players (trial, nothing written): {len(ok)} with a count, {no_data} without data, "
+            f"{len(failed)} failed"
+        )
+        return 0
 
     ts = started.replace(tzinfo=None)
     storage.write_parquet(
@@ -152,12 +163,28 @@ def cmd_players(args) -> int:
     for c in failed[:10]:
         log(f"  failed {c.appid}: {c.error}")
 
-    if args.limit:
-        return 0
     problems = health.check_counts(len(ok), len(appids), len(failed), previous_ok)
+    # A long gap before this run means scheduled runs went missing: worth knowing even
+    # though this run itself is fine.
+    if late := health.staleness(gap):
+        problems.append(f"{late} before this run")
     for p in problems:
         log(f"ALERT: {p}")
     return 1 if problems else 0
+
+
+def cmd_freshness(args) -> int:
+    """Fail when the players snapshots have stopped, whatever the reason."""
+    paths = storage.Paths(Path(args.root))
+    gap = health.hours_since_last(storage.read_runs(paths), "players", _now())
+    if gap is None:
+        log("ALERT: no players snapshot recorded yet")
+        return 1
+    if problem := health.staleness(gap, args.max_hours):
+        log(f"ALERT: {problem}")
+        return 1
+    log(f"freshness: last players snapshot {gap:.1f} h ago")
+    return 0
 
 
 def connect(root: Path) -> duckdb.DuckDBPyConnection:
@@ -200,8 +227,19 @@ def main(argv: list[str] | None = None) -> int:
 
     pl = sub.add_parser("players", help="snapshot current players for every catalog game")
     pl.add_argument("--workers", type=int, default=8)
-    pl.add_argument("--limit", type=int, help="only the first N games (for trying it out)")
+    pl.add_argument(
+        "--limit", type=int, help="only the first N games and write nothing (for trying it out)"
+    )
+    pl.add_argument(
+        "--min-gap-hours",
+        type=float,
+        help="skip when the last snapshot is more recent than this (for an hourly schedule)",
+    )
     pl.set_defaults(func=cmd_players)
+
+    fr = sub.add_parser("freshness", help="fail when the last players snapshot is too old")
+    fr.add_argument("--max-hours", type=float, default=health.MAX_GAP_HOURS)
+    fr.set_defaults(func=cmd_freshness)
 
     q = sub.add_parser("query", help="run SQL over catalog, players, reviews and runs")
     q.add_argument("sql")

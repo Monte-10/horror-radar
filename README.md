@@ -19,7 +19,7 @@ This is phase 1 of 4:
 ## How it works
 
 ```
- daily 03:41 UTC   refresh-catalog                   every 6 h   collect-players
+ daily 03:41 UTC   refresh-catalog                  ~every 6 h   collect-players
  ┌─────────────────────────────────────────┐         ┌──────────────────────────────────┐
  │ Steam store search, tag Horror, games   │         │ data/catalog.csv                 │
  │ SteamSpy horror tags (cross-check)      │         │   → GetNumberOfCurrentPlayers    │
@@ -37,8 +37,12 @@ Every decision is recorded with the rule that made it. The rules, their order an
 reasoning are in [docs/catalog-rules.md](docs/catalog-rules.md); the manual overrides are
 [config/allowlist.csv](config/allowlist.csv) and [config/denylist.csv](config/denylist.csv).
 
-**Players.** Every 6 hours, one call per catalog game to the Steam Web API. Each run writes
-one new Parquet file and never rewrites an old one, so git stores each snapshot once.
+**Players.** About every 6 hours, one call per catalog game to the Steam Web API. Each run
+writes one new Parquet file and never rewrites an old one, so git stores each snapshot once.
+GitHub's scheduler is best-effort: in the first two days it delivered 3 of the 8 expected
+6-hourly runs, hours late. So the workflow fires every hour and the collector skips unless
+the last snapshot is at least 5 hours old. Snapshot times are therefore irregular; use `ts`,
+not the file name, as the time of a count.
 
 **Reviews.** Once a day, the review count and percentage shown in the store search results,
 plus SteamSpy's all-language positive and negative counts for the games SteamSpy knows.
@@ -47,7 +51,9 @@ plus SteamSpy's all-language positive and negative counts for the games SteamSpy
 `collector-alert`, when more than 10% of the requests fail, when fewer than 70% of the usual
 number of games answer (compared with the median of the previous 8 runs), or when a catalog
 rebuild would shrink the catalog by more than 30%. In that last case the old catalog is kept.
-Whatever was collected is committed before the run fails.
+Whatever was collected is committed before the run fails. Runs that never happen cannot fail,
+so a players run that follows a gap of more than 12 hours also raises an alert, and the daily
+catalog job checks the same thing (`horror-radar freshness`) from its own schedule.
 
 ## Data
 
@@ -88,7 +94,7 @@ uv sync
 uv run pytest -q
 uv run horror-radar catalog --max-pages 2   # try the store crawl; writes nothing
 uv run horror-radar catalog                 # full rebuild, ~10 minutes (about 250 store pages)
-uv run horror-radar players --limit 50      # first 50 catalog games
+uv run horror-radar players --limit 50      # first 50 catalog games; writes nothing
 uv run horror-radar players                 # every catalog game, a few minutes
 ```
 

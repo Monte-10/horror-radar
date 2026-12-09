@@ -27,3 +27,27 @@ def test_catalog_guard():
     assert health.catalog_shrank(1000, 1100) is None
     assert health.catalog_shrank(100, 1100) is not None
     assert health.catalog_shrank(100, 0) is None  # first build
+
+
+def _run(ts, kind="players", ok=100):
+    return {"started_utc": ts, "kind": kind, "ok": str(ok)}
+
+
+def test_hours_since_last_players_run():
+    from datetime import datetime
+
+    runs = [
+        _run("2026-12-08T10:55:00+00:00"),
+        _run("2026-12-08T23:31:00+00:00"),
+        _run("2026-12-09T03:00:00+00:00", kind="catalog"),
+        _run("2026-12-09T04:00:00+00:00", ok=0),  # collected nothing: does not count
+    ]
+    now = datetime.fromisoformat("2026-12-09T05:31:00+00:00")
+    assert health.hours_since_last(runs, "players", now) == 6.0
+    assert health.hours_since_last([], "players", now) is None
+
+
+def test_staleness():
+    assert health.staleness(None) is None
+    assert health.staleness(6.5) is None
+    assert "13.0 h" in health.staleness(13.0)

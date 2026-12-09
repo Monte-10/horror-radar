@@ -33,6 +33,10 @@ jobs:
       - name: Fail when the rebuild failed
         if: steps.catalog.outcome == 'failure'
         run: exit 1
+      # A separate schedule watching the players one: catches snapshots that silently stopped.
+      - name: Check players snapshots are recent
+        shell: bash
+        run: uv run horror-radar freshness 2>&1 | tee -a run.log
       - name: Open an alert issue
         if: failure()
         env:
