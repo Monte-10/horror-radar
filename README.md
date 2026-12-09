@@ -39,8 +39,8 @@ reasoning are in [docs/catalog-rules.md](docs/catalog-rules.md); the manual over
 
 **Players.** About every 6 hours, one call per catalog game to the Steam Web API. Each run
 writes one new Parquet file and never rewrites an old one, so git stores each snapshot once.
-GitHub's scheduler is best-effort: in the first two days it delivered 3 of the 8 expected
-6-hourly runs, hours late. So the workflow fires every hour and the collector skips unless
+GitHub's scheduler is best-effort: in the first two days it triggered 3 of the 8 expected
+6-hourly runs, hours late, and one of those never started. So the workflow fires every hour and the collector skips unless
 the last snapshot is at least 5 hours old. Snapshot times are therefore irregular; use `ts`,
 not the file name, as the time of a count.
 
