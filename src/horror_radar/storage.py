@@ -34,6 +34,7 @@ CATALOG_FIELDS = [
     "top_tags",
     "in_steamspy",
     "first_seen",
+    "image",
 ]
 EXCLUDED_FIELDS = ["appid", "name", "reason", "horror_rank", "reviews_total", "in_steamspy"]
 RUN_FIELDS = ["started_utc", "kind", "expected", "ok", "no_data", "failed", "seconds"]
@@ -113,6 +114,7 @@ def write_catalog(
                     "top_tags": _tags_str(d, tag_names),
                     "in_steamspy": int(d.in_steamspy),
                     "first_seen": previous.get(str(d.appid), today),
+                    "image": d.image,
                 }
             )
 

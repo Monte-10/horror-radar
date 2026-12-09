@@ -1,0 +1,229 @@
+import { createContext, useContext, useState, type ReactNode } from "react";
+
+export type Lang = "es" | "en";
+
+const es = {
+  appName: "Horror Radar",
+  tagline: "El terror de Steam, vigilado cada 6 horas",
+  nav: { radar: "Radar", catalog: "Catálogo", method: "Cómo funciona" },
+  theme: { toLight: "Cambiar a modo claro", toDark: "Cambiar a modo oscuro" },
+  lang: { switchTo: "English", label: "Switch to English" },
+  footer:
+    "Datos: Steam (Valve) y SteamSpy. Proyecto personal sin relación con Valve. Los nombres de los juegos son marcas de sus dueños.",
+  sourceCode: "Código y datos en GitHub",
+  loading: "Cargando…",
+  loadError: "No se han podido cargar los datos.",
+  radar: {
+    title: "Qué se juega en el terror de Steam",
+    lead: (games: string) =>
+      `${games} juegos de terror, con sus jugadores contados cada 6 horas. Esto es lo que se mueve.`,
+    updated: (ago: string) => `Última foto ${ago}`,
+    stats: {
+      games: "Juegos vigilados",
+      playing: "Jugando ahora",
+      snapshots: "Fotos tomadas",
+      since: (date: string) => `desde el ${date}`,
+      vsDay: "frente a hace un día",
+    },
+    moving: "En movimiento",
+    movingHint: (now: number, before: number) =>
+      `Crecimiento frente a hace ~24 h, con al menos ${now} jugadores ahora y ${before} antes. Es crecimiento bruto: la señal de despegue llega en la fase 2.`,
+    movingEmpty: "Hace falta al menos un día de datos para comparar.",
+    mostPlayed: "Los más jugados ahora",
+    mostPlayedHint: "Jugadores en la última foto.",
+    newReleases: "Estrenos a vigilar",
+    newReleasesHint: "Salidos en los últimos 60 días, por jugadores ahora.",
+    seeAll: "Ver el catálogo completo",
+  },
+  catalog: {
+    title: "Catálogo",
+    lead: (n: string) =>
+      `${n} juegos en los que el terror es lo principal. Cada uno está aquí por una regla, explicada en “Cómo funciona”.`,
+    search: "Buscar un juego…",
+    all: "Todos",
+    established: "Consolidados",
+    newRelease: "Estrenos",
+    results: (n: string) => `${n} juegos`,
+    none: "Ningún juego coincide.",
+    page: (a: number, b: number) => `Página ${a} de ${b}`,
+    floorNote: (now: number, before: number) =>
+      `Ordenando por cambio en 24 h: solo juegos con al menos ${now} jugadores ahora y ${before} hace un día.`,
+    prev: "Anterior",
+    next: "Siguiente",
+  },
+  cols: {
+    game: "Juego",
+    players: "Jugadores",
+    d24: "24 h",
+    peak7: "Pico 7 d",
+    reviews: "Reseñas",
+    positive: "Positivas",
+    release: "Salida",
+  },
+  reason: {
+    established: "Consolidado",
+    new_release: "Estreno",
+    allowlist: "Añadido a mano",
+  },
+  game: {
+    back: "Volver",
+    onSteam: "Ver en Steam",
+    released: "Salió el",
+    inCatalogSince: "En el catálogo desde el",
+    horrorTag: "Etiqueta de terror",
+    playersNow: "Jugadores ahora",
+    peak7: "Pico en 7 días",
+    reviews: "Reseñas",
+    reviewsWeek: (n: string) => `${n} esta semana`,
+    positive: (p: number) => `${p}% positivas`,
+    playersChart: "Jugadores a lo largo del tiempo",
+    playersChartHint:
+      "Una foto cada ~6 horas: los picos entre fotos no se ven. Hora en tu zona horaria.",
+    reviewsChart: "Reseñas acumuladas",
+    reviewsChartHint: "Recuento de la tienda en inglés, una vez al día.",
+    fewPoints: "Aún no hay suficientes datos para una curva.",
+    asTable: "Ver como tabla",
+    asChart: "Ver como gráfico",
+    when: "Cuándo",
+    notFound: "Este juego no está en el catálogo.",
+  },
+  method: {
+    title: "Cómo funciona",
+  },
+  time: {
+    justNow: "hace un momento",
+    hours: (n: number) => (n === 1 ? "hace 1 hora" : `hace ${n} horas`),
+    days: (n: number) => (n === 1 ? "hace 1 día" : `hace ${n} días`),
+  },
+};
+
+export type Dict = typeof es;
+
+const en: Dict = {
+  appName: "Horror Radar",
+  tagline: "Steam horror, watched every 6 hours",
+  nav: { radar: "Radar", catalog: "Catalog", method: "How it works" },
+  theme: { toLight: "Switch to light mode", toDark: "Switch to dark mode" },
+  lang: { switchTo: "Español", label: "Cambiar a español" },
+  footer:
+    "Data: Steam (Valve) and SteamSpy. A personal project, not affiliated with Valve. Game names are trademarks of their owners.",
+  sourceCode: "Code and data on GitHub",
+  loading: "Loading…",
+  loadError: "The data could not be loaded.",
+  radar: {
+    title: "What Steam horror is playing",
+    lead: (games: string) =>
+      `${games} horror games, their players counted every 6 hours. This is what is moving.`,
+    updated: (ago: string) => `Last snapshot ${ago}`,
+    stats: {
+      games: "Games tracked",
+      playing: "Playing now",
+      snapshots: "Snapshots taken",
+      since: (date: string) => `since ${date}`,
+      vsDay: "vs. a day earlier",
+    },
+    moving: "Moving",
+    movingHint: (now: number, before: number) =>
+      `Growth against ~24 h earlier, with at least ${now} players now and ${before} before. Raw growth: the take-off signal comes in phase 2.`,
+    movingEmpty: "At least a day of data is needed to compare.",
+    mostPlayed: "Most played now",
+    mostPlayedHint: "Players in the latest snapshot.",
+    newReleases: "New releases to watch",
+    newReleasesHint: "Released in the last 60 days, by players now.",
+    seeAll: "See the full catalog",
+  },
+  catalog: {
+    title: "Catalog",
+    lead: (n: string) =>
+      `${n} games where horror is the point. Each one is here because of a rule, explained in “How it works”.`,
+    search: "Search a game…",
+    all: "All",
+    established: "Established",
+    newRelease: "New releases",
+    results: (n: string) => `${n} games`,
+    none: "No game matches.",
+    page: (a: number, b: number) => `Page ${a} of ${b}`,
+    floorNote: (now: number, before: number) =>
+      `Sorting by 24 h change: only games with at least ${now} players now and ${before} a day earlier.`,
+    prev: "Previous",
+    next: "Next",
+  },
+  cols: {
+    game: "Game",
+    players: "Players",
+    d24: "24 h",
+    peak7: "7-day peak",
+    reviews: "Reviews",
+    positive: "Positive",
+    release: "Released",
+  },
+  reason: {
+    established: "Established",
+    new_release: "New release",
+    allowlist: "Added by hand",
+  },
+  game: {
+    back: "Back",
+    onSteam: "View on Steam",
+    released: "Released",
+    inCatalogSince: "In the catalog since",
+    horrorTag: "Horror tag",
+    playersNow: "Players now",
+    peak7: "7-day peak",
+    reviews: "Reviews",
+    reviewsWeek: (n: string) => `${n} this week`,
+    positive: (p: number) => `${p}% positive`,
+    playersChart: "Players over time",
+    playersChartHint:
+      "One snapshot every ~6 hours: peaks between snapshots are missed. Times in your time zone.",
+    reviewsChart: "Total reviews",
+    reviewsChartHint: "The English store count, once a day.",
+    fewPoints: "Not enough data for a curve yet.",
+    asTable: "Show as table",
+    asChart: "Show as chart",
+    when: "When",
+    notFound: "This game is not in the catalog.",
+  },
+  method: {
+    title: "How it works",
+  },
+  time: {
+    justNow: "just now",
+    hours: (n: number) => (n === 1 ? "1 hour ago" : `${n} hours ago`),
+    days: (n: number) => (n === 1 ? "1 day ago" : `${n} days ago`),
+  },
+};
+
+const DICTS: Record<Lang, Dict> = { es, en };
+const KEY = "hr-lang";
+
+function initialLang(): Lang {
+  try {
+    const v = localStorage.getItem(KEY);
+    if (v === "es" || v === "en") return v;
+  } catch {
+    // no storage: fall through to the browser language
+  }
+  return navigator.language?.toLowerCase().startsWith("es") ? "es" : "en";
+}
+
+type Ctx = { lang: Lang; t: Dict; setLang: (l: Lang) => void };
+const LangContext = createContext<Ctx>({ lang: "es", t: es, setLang: () => {} });
+
+export function LangProvider({ children }: { children: ReactNode }) {
+  const [lang, setLangState] = useState<Lang>(initialLang);
+  const setLang = (l: Lang) => {
+    setLangState(l);
+    document.documentElement.lang = l;
+    try {
+      localStorage.setItem(KEY, l);
+    } catch {
+      // private mode
+    }
+  };
+  document.documentElement.lang = lang;
+  return <LangContext.Provider value={{ lang, t: DICTS[lang], setLang }}>{children}</LangContext.Provider>;
+}
+
+export const useLang = () => useContext(LangContext);
+export const useT = () => useContext(LangContext).t;

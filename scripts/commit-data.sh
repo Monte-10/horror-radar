@@ -10,6 +10,8 @@ if git diff --cached --quiet; then
   exit 0
 fi
 git commit -q -m "$msg"
+# Lets the workflow redeploy the site only when there is new data.
+if [ -n "${GITHUB_OUTPUT:-}" ]; then echo "committed=true" >> "$GITHUB_OUTPUT"; fi
 for attempt in 1 2 3; do
   if git push -q; then exit 0; fi
   echo "push rejected (attempt $attempt); rebasing on the remote"

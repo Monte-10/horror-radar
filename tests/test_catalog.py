@@ -24,8 +24,9 @@ def row(
     released=date(2020, 1, 1),
     reviews=500,
     item_type="App",
+    descriptors=(),
 ):
-    return StoreRow(appid, name, item_type, tuple(tags), "", released, reviews, 90)
+    return StoreRow(appid, name, item_type, tuple(tags), "", released, reviews, 90, descriptors)
 
 
 def test_rules_file_loads(rules):
@@ -139,3 +140,19 @@ def test_build_catalog_cross_checks_steamspy(rules):
     assert res.reasons["not_a_single_game"] == 1
     assert [s.appid for s in res.steamspy_not_in_store] == [30]
     assert res.allowlist_missing == [99]
+
+
+HENTAI, SEXUAL_CONTENT = 9130, 12095
+
+
+def test_adult_games_are_out(rules):
+    d = decide(row(tags=(HORROR, ACTION, HENTAI)), rules, {}, {}, TODAY)
+    assert (d.included, d.reason) == (False, "adult_content")
+    d = decide(row(descriptors=(3, 5)), rules, {}, {}, TODAY)
+    assert d.reason == "adult_content"
+
+
+def test_sexual_content_tag_alone_does_not_exclude(rules):
+    # DEVOUR, a co-op horror hit, has "Sexual Content" among its top 7 community tags.
+    devour = row(tags=(HORROR, COOP, SURVIVAL, SEXUAL_CONTENT), descriptors=(2, 5))
+    assert decide(devour, rules, {}, {}, TODAY).included

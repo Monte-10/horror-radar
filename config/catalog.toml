@@ -21,6 +21,16 @@ min_reviews = 50
 # ... unless the game came out in the last N days, so new releases are tracked from day one.
 new_release_days = 60
 
+# Sexual content is out: the site is public, and these games also attract idle bots that
+# inflate player counts. "Sexual Content" and "Nudity" tags are NOT used: players vote them
+# onto real horror games (DEVOUR has "Sexual Content" in its top 7).
+adult_tag_ids = [
+    9130,  # Hentai
+]
+adult_descriptor_ids = [
+    3,  # Steam content descriptor "Adult Only Sexual Content"
+]
+
 # Product names that are not a playable game even when Steam files them as one.
 name_deny_patterns = [
     '\bdemo\b',

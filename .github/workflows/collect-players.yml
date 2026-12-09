@@ -11,6 +11,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write # to start the site workflow after new data
 
 # Both data workflows push to main: never let them run at the same time.
 concurrency:
@@ -32,7 +33,13 @@ jobs:
         run: uv run horror-radar players --min-gap-hours 5 2>&1 | tee run.log
       # Keep whatever was collected, even from a run that looks wrong.
       - name: Commit data
+        id: commit
         run: scripts/commit-data.sh "players $(date -u +%Y-%m-%dT%H:%MZ)"
+      - name: Redeploy the site
+        if: steps.commit.outputs.committed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run site.yml --ref main
       - name: Fail when the collection failed
         if: steps.collect.outcome == 'failure'
         run: exit 1

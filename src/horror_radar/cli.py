@@ -10,10 +10,9 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, datetime
 from pathlib import Path
 
-import duckdb
-
 from horror_radar import health, storage
 from horror_radar.catalog import Rules, build_catalog, load_id_list
+from horror_radar.db import connect
 from horror_radar.http import Client
 from horror_radar.sources import steam_api, steam_store, steamspy
 
@@ -187,25 +186,15 @@ def cmd_freshness(args) -> int:
     return 0
 
 
-def connect(root: Path) -> duckdb.DuckDBPyConnection:
-    """DuckDB with views over the committed files: catalog, players, reviews, runs."""
-    con = duckdb.connect()
-    con.execute("SET TimeZone = 'UTC'")
-    data = (root / "data").as_posix()
-    con.execute(f"CREATE VIEW catalog AS SELECT * FROM read_csv('{data}/catalog.csv')")
-    con.execute(f"CREATE VIEW runs AS SELECT * FROM read_csv('{data}/runs.csv')")
-    if list((root / "data" / "players").glob("dt=*/*.parquet")):
-        con.execute(
-            "CREATE VIEW players AS SELECT * "
-            f"FROM read_parquet('{data}/players/*/*.parquet', hive_partitioning = true)"
-        )
-    if list((root / "data" / "reviews").glob("*.parquet")):
-        con.execute(
-            "CREATE VIEW reviews AS SELECT *, "
-            "CAST(regexp_extract(filename, 'dt=([0-9-]+)', 1) AS DATE) AS dt "
-            f"FROM read_parquet('{data}/reviews/*.parquet', filename = true)"
-        )
-    return con
+def cmd_export_site(args) -> int:
+    from horror_radar.site_export import export_site
+
+    summary = export_site(Path(args.root), Path(args.out))
+    log(
+        f"site data: {summary['games']} games, {summary['snapshots']} snapshots, "
+        f"{len(summary['lists']['moving'])} moving -> {args.out}"
+    )
+    return 0
 
 
 def cmd_query(args) -> int:
@@ -240,6 +229,10 @@ def main(argv: list[str] | None = None) -> int:
     fr = sub.add_parser("freshness", help="fail when the last players snapshot is too old")
     fr.add_argument("--max-hours", type=float, default=health.MAX_GAP_HOURS)
     fr.set_defaults(func=cmd_freshness)
+
+    ex = sub.add_parser("export-site", help="write the JSON files the website reads")
+    ex.add_argument("--out", default="web/public/data")
+    ex.set_defaults(func=cmd_export_site)
 
     q = sub.add_parser("query", help="run SQL over catalog, players, reviews and runs")
     q.add_argument("sql")

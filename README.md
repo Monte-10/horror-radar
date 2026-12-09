@@ -32,7 +32,8 @@ This is phase 1 of 4:
 
 **Catalog.** About 24,600 Steam games carry the Horror tag. The catalog keeps the released
 games whose top-voted store tags put horror in the first 5, that have at least 50 store reviews
-or came out in the last 60 days, minus demos, soundtracks, bundles and a manual deny list.
+or came out in the last 60 days, minus demos, soundtracks, bundles, adult-only games and a
+manual deny list.
 Every decision is recorded with the rule that made it. The rules, their order and the
 reasoning are in [docs/catalog-rules.md](docs/catalog-rules.md); the manual overrides are
 [config/allowlist.csv](config/allowlist.csv) and [config/denylist.csv](config/denylist.csv).
@@ -54,6 +55,20 @@ rebuild would shrink the catalog by more than 30%. In that last case the old cat
 Whatever was collected is committed before the run fails. Runs that never happen cannot fail,
 so a players run that follows a gap of more than 12 hours also raises an alert, and the daily
 catalog job checks the same thing (`horror-radar freshness`) from its own schedule.
+
+## Website
+
+**https://monte-10.github.io/horror-radar/** shows the radar (what is moving, most played,
+new releases to watch), the searchable catalog and a page per game with its player and review
+curves, in Spanish and English. It is a static site in [`web/`](web) (React, Vite, Tailwind,
+Recharts): `horror-radar export-site` turns the Parquet files into small JSON files, and the
+`site` workflow builds and publishes it to GitHub Pages whenever a collector commits new data.
+The JSON is generated at build time and never committed.
+
+```bash
+uv run horror-radar export-site      # writes web/public/data
+cd web && npm install && npm run dev
+```
 
 ## Data
 

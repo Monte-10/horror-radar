@@ -27,11 +27,12 @@ The first rule that matches decides. Each catalog row records which one in `reas
 | 2 | appid is in `config/allowlist.csv` | in: `allowlist` | manual override, even if the store search does not return it |
 | 3 | the row is a bundle or package, not one app | out: `not_a_single_game` | no single player count |
 | 4 | the name matches a pattern in `name_deny_patterns` (demo, playtest, soundtrack, OST, DLC, season pass, dedicated server, ...) | out: `non_game_name` | some non-games are still filed as games |
-| 5 | no horror tag (Horror, Psychological Horror, Survival Horror, Lovecraftian) within the top `max_horror_rank` (5) store tags | out: `horror_marginal` | horror is not what the game is about |
-| 6 | no release date yet, or a future one | out: `unreleased` | nobody can be playing it |
-| 7 | store review count >= `min_reviews` (50) | in: `established` | big enough for a player count to mean something |
-| 8 | released within `new_release_days` (60) | in: `new_release` | breakouts start small: track new games from day one |
-| 9 | anything else | out: `below_size_floor` | old and small |
+| 5 | the top tags include Hentai (9130), or Steam marks it "Adult Only Sexual Content" (descriptor 3) | out: `adult_content` | the site is public, and these games draw idle bots that inflate player counts (one showed 90,700 "players" the day after release) |
+| 6 | no horror tag (Horror, Psychological Horror, Survival Horror, Lovecraftian) within the top `max_horror_rank` (5) store tags | out: `horror_marginal` | horror is not what the game is about |
+| 7 | no release date yet, or a future one | out: `unreleased` | nobody can be playing it |
+| 8 | store review count >= `min_reviews` (50) | in: `established` | big enough for a player count to mean something |
+| 9 | released within `new_release_days` (60) | in: `new_release` | breakouts start small: track new games from day one |
+| 10 | anything else | out: `below_size_floor` | old and small |
 
 The rules are pure functions of the source data, so the catalog is rebuilt from scratch every
 day. A game moves in when it crosses the review floor and out when its new-release window ends
@@ -48,6 +49,10 @@ without reaching it. `first_seen` keeps the date a game first entered the catalo
   visitor, not the all-language total (see the README). 50 there means a few hundred sales.
 - **60-day window.** Indie horror breakouts (a streamer picks it up, it spreads) tend to happen
   in the first weeks. Phase 2 checks this window against known breakouts.
+
+- **Adult content by tag and descriptor, not by "Sexual Content".** Players vote "Sexual
+  Content" and "Nudity" onto real horror games (*DEVOUR* has "Sexual Content" in its top 7),
+  so those tags are not used. Only Hentai and Steam's own adult-only descriptor are.
 
 ## The manual lists
 

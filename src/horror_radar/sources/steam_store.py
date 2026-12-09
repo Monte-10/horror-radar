@@ -21,6 +21,20 @@ GAMES_ONLY = 998  # store category "Games": leaves out DLC, soundtracks, demos, 
 PAGE_SIZE = 100
 
 _REVIEWS_RE = re.compile(r"(\d+)% of the ([\d,]+) user reviews")
+IMAGE_BASE = "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/"
+
+
+def image_path(src: str) -> str:
+    """Keep the part after IMAGE_BASE, without the cache-busting query string."""
+    src = src.split("?", 1)[0]
+    return src[len(IMAGE_BASE) :] if src.startswith(IMAGE_BASE) else ""
+
+
+def _int_list(raw: str) -> tuple[int, ...]:
+    try:
+        return tuple(int(t) for t in json.loads(raw))
+    except (ValueError, TypeError):
+        return ()
 
 
 @dataclass(frozen=True)
@@ -33,6 +47,8 @@ class StoreRow:
     release_date: date | None
     reviews_total: int | None
     reviews_pct_positive: int | None
+    content_descriptors: tuple[int, ...] = ()  # Steam mature-content descriptor ids
+    image: str = ""  # capsule art path under IMAGE_BASE (new games only have hashed paths)
 
 
 def search_params(start: int, count: int = PAGE_SIZE) -> dict:
@@ -84,6 +100,8 @@ class _RowParser(HTMLParser):
                 "appid": a.get("data-ds-appid"),
                 "itemkey": a.get("data-ds-itemkey") or "",
                 "tagids": a.get("data-ds-tagids") or "[]",
+                "descids": a.get("data-ds-descids") or "[]",
+                "img": "",
                 "title": "",
                 "released": "",
                 "tooltip": "",
@@ -96,6 +114,8 @@ class _RowParser(HTMLParser):
             self._capture = "title"
         elif tag == "div" and "search_released" in cls:
             self._capture = "released"
+        elif tag == "img" and not self._row["img"]:
+            self._row["img"] = a.get("src") or ""
         elif tag == "span" and "search_review_summary" in cls:
             self._row["tooltip"] = a.get("data-tooltip-html") or ""
 
@@ -123,10 +143,7 @@ def parse_results_html(results_html: str) -> list[StoreRow]:
             appid = 0
         else:
             appid = int(r["appid"])
-        try:
-            tag_ids = tuple(int(t) for t in json.loads(r["tagids"]))
-        except (ValueError, TypeError):
-            tag_ids = ()
+        tag_ids = _int_list(r["tagids"])
         released = " ".join(r["released"].split())
         total, pct = parse_reviews(r["tooltip"])
         out.append(
@@ -139,6 +156,8 @@ def parse_results_html(results_html: str) -> list[StoreRow]:
                 release_date=parse_release_date(released),
                 reviews_total=total,
                 reviews_pct_positive=pct,
+                content_descriptors=_int_list(r["descids"]),
+                image=image_path(r["img"]),
             )
         )
     return out

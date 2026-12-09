@@ -26,6 +26,8 @@ class Rules:
     new_release_days: int
     name_deny_patterns: tuple[re.Pattern, ...] = field(default_factory=tuple)
     steamspy_tags: tuple[str, ...] = ("Horror",)
+    adult_tag_ids: tuple[int, ...] = ()
+    adult_descriptor_ids: tuple[int, ...] = ()
 
     @classmethod
     def load(cls, path: Path) -> Rules:
@@ -37,6 +39,8 @@ class Rules:
             new_release_days=int(raw["new_release_days"]),
             name_deny_patterns=tuple(re.compile(p, re.I) for p in raw["name_deny_patterns"]),
             steamspy_tags=tuple(raw.get("steamspy_tags", ["Horror"])),
+            adult_tag_ids=tuple(raw.get("adult_tag_ids", [])),
+            adult_descriptor_ids=tuple(raw.get("adult_descriptor_ids", [])),
         )
 
 
@@ -61,6 +65,7 @@ class Decision:
     reviews_total: int | None
     reviews_pct_positive: int | None
     in_steamspy: bool
+    image: str = ""
 
 
 def horror_rank(
@@ -96,6 +101,7 @@ def decide(
             reviews_total=row.reviews_total,
             reviews_pct_positive=row.reviews_pct_positive,
             in_steamspy=in_steamspy,
+            image=row.image,
         )
 
     if row.appid in deny:
@@ -106,6 +112,10 @@ def decide(
         return verdict(False, "not_a_single_game")
     if any(p.search(row.name) for p in rules.name_deny_patterns):
         return verdict(False, "non_game_name")
+    if any(t in rules.adult_tag_ids for t in row.tag_ids) or any(
+        d in rules.adult_descriptor_ids for d in row.content_descriptors
+    ):
+        return verdict(False, "adult_content")
     if rank is None or rank > rules.max_horror_rank:
         return verdict(False, "horror_marginal")
     if row.release_date is None or row.release_date > today:

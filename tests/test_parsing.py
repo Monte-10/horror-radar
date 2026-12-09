@@ -18,6 +18,14 @@ def test_parses_real_store_rows():
     assert len(dbd.tag_ids) == 7
     assert dbd.release_date == date(2016, 6, 14)
     assert (dbd.reviews_total, dbd.reviews_pct_positive) == (267142, 79)
+    assert dbd.content_descriptors == (2, 5)
+    assert dbd.image.startswith("381210/") and dbd.image.endswith(".jpg")
+
+
+def test_image_path_strips_host_and_query():
+    src = steam_store.IMAGE_BASE + "42/abc/capsule_231x87.jpg?t=123"
+    assert steam_store.image_path(src) == "42/abc/capsule_231x87.jpg"
+    assert steam_store.image_path("https://elsewhere/x.jpg") == ""
 
 
 SYNTHETIC = """

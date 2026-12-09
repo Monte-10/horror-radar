@@ -10,3 +10,9 @@ dist/
 *.duckdb
 *.duckdb.wal
 .env
+
+# Website
+web/node_modules/
+web/dist/
+web/public/data/
+*.tsbuildinfo

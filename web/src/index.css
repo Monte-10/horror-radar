@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* Bone on near-black, one blood-red accent. Light mode is its own set of steps, not a flip. */
+:root {
+  color-scheme: light;
+  --page: #f3efea;
+  --surface: #fbf9f6;
+  --surface-2: #ece6df;
+  --ink: #171313;
+  --ink-2: #4f4743;
+  --muted: #80766f;
+  --grid: #e4ddd5;
+  --axis: #c9bfb5;
+  --border: rgba(23, 19, 19, 0.1);
+  --accent: #b3261e;
+  --accent-ink: #9c1f18;
+  --accent-soft: #f6e1dd;
+  --wash: rgba(179, 38, 30, 0.1);
+  --up: #1d7a45;
+  --down: #80766f;
+  --glow: transparent;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0b0a0a;
+  --surface: #141212;
+  --surface-2: #1d1a19;
+  --ink: #ece6df;
+  --ink-2: #bdb3aa;
+  --muted: #8a817a;
+  --grid: #272220;
+  --axis: #3a3330;
+  --border: rgba(236, 230, 223, 0.09);
+  --accent: #e0453a;
+  --accent-ink: #f07a70;
+  --accent-soft: #2a1412;
+  --wash: rgba(224, 69, 58, 0.1);
+  --up: #4cc27f;
+  --down: #8a817a;
+  --glow: rgba(224, 69, 58, 0.08);
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-grid: var(--grid);
+  --color-line: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-up: var(--up);
+  --color-down: var(--down);
+  --font-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+}
+
+body {
+  background:
+    radial-gradient(1200px 500px at 50% -200px, var(--glow), transparent 70%),
+    var(--page);
+  background-attachment: fixed;
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.display {
+  font-family: var(--font-display);
+  letter-spacing: 0.01em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
