@@ -5,8 +5,13 @@ Input is one value per 24-hour window (the highest player count seen in it), old
 newest one is always a full day.
 
     recent   = mean of the last `window` days
-    baseline = median of the `baseline_days` days before those
+    baseline = for each of those days, the median of the same weekday in the previous
+               `baseline_days // 7` weeks; then the mean of those
     ratio    = (recent + smoothing) / (baseline + smoothing)
+
+Same weekday, because weekends lift most games by x1.3-x1.5: against a plain median of the
+previous 14 days, every Friday-to-Monday window looked like a take-off (backtest: 36 games
+passing on a Monday against 11-17 midweek). See docs/signal.md.
 
 The smoothing keeps 2 -> 8 players from looking like a 4x take-off. A game passes when
 `recent >= min_players` and `ratio >= min_ratio`; games pass in order of ratio.
@@ -20,14 +25,14 @@ from __future__ import annotations
 from dataclasses import dataclass
 from statistics import median
 
-# Fewer baseline days than this: the comparison is shaky, and the result says so ("young").
+# Fewer reference days than this: the comparison is shaky, and the result says so ("young").
 MIN_BASELINE_DAYS = 3
 
 
 @dataclass(frozen=True)
 class Params:
     window: int = 3
-    baseline_days: int = 14
+    baseline_days: int = 14  # used in whole weeks
     min_players: int = 50
     min_ratio: float = 1.5
     smoothing: float = 10.0
@@ -38,7 +43,7 @@ class Result:
     recent: float
     baseline: float
     ratio: float
-    young: bool  # fewer than MIN_BASELINE_DAYS days of baseline
+    young: bool  # fewer than MIN_BASELINE_DAYS reference days
 
     def passes(self, p: Params) -> bool:
         return self.recent >= p.min_players and self.ratio >= p.min_ratio
@@ -46,17 +51,27 @@ class Result:
 
 def evaluate(days: list[int | None], p: Params) -> Result | None:
     """The comparison for one game, or None when there is nothing to compare."""
-    if p.window < 1 or len(days) <= p.window:
+    n = len(days)
+    if p.window < 1 or n <= p.window:
         return None
     recent_vals = [v for v in days[-p.window :] if v is not None]
-    start = max(0, len(days) - p.window - p.baseline_days)
-    base_vals = [v for v in days[start : len(days) - p.window] if v is not None]
-    if not recent_vals or not base_vals:
+    per_day: list[float] = []
+    references = 0
+    for j in range(n - p.window, n):
+        refs = [
+            v
+            for k in range(1, p.baseline_days // 7 + 1)
+            if j - 7 * k >= 0 and (v := days[j - 7 * k]) is not None
+        ]
+        if refs:
+            per_day.append(float(median(refs)))
+            references += len(refs)
+    if not recent_vals or not per_day:
         return None
     recent = sum(recent_vals) / len(recent_vals)
-    baseline = float(median(base_vals))
+    baseline = sum(per_day) / len(per_day)
     ratio = (recent + p.smoothing) / (baseline + p.smoothing)
-    return Result(recent, baseline, ratio, len(base_vals) < MIN_BASELINE_DAYS)
+    return Result(recent, baseline, ratio, references < MIN_BASELINE_DAYS)
 
 
 def rank(series: dict[int, list[int | None]], p: Params, limit: int = 20) -> list[int]:

@@ -36,21 +36,21 @@ def test_rank_orders_by_ratio_and_drops_failures():
 
 
 def test_replay_counts_days_and_flags_each_start_once():
-    p = Params(window=1, baseline_days=3, min_players=50, min_ratio=1.5)
+    p = Params(window=1, baseline_days=7, min_players=50, min_ratio=1.5)
     series = {
-        # flat, then a jump that holds for 3 days, then back to normal
-        1: [100, 100, 100, 100, 300, 300, 300, 100, 100, 100, 100, 100],
-        2: [100] * 12,
+        # a week of 100, a 3-day jump to 300, then back to 100
+        1: [100] * 7 + [300, 300, 300] + [100] * 5,
+        2: [100] * 15,
     }
     counts, flags = replay(series, p, follow=3)
-    # first evaluable day is index 3 (needs 3 baseline days and a 1-day window)
-    assert len(counts) == 12 - 4 + 1
-    assert sum(counts) == 2  # passes on days 4 and 5; by day 6 the baseline caught up
-    assert [(f.appid, f.day) for f in flags] == [(1, 4)]
+    # the first evaluable day is index 7: it needs one week behind it
+    assert len(counts) == 15 - 8 + 1
+    assert sum(counts) == 3  # the three days at 300
+    assert [(f.appid, f.day) for f in flags] == [(1, 7)]  # one take-off, flagged once
     assert flags[0].after == pytest.approx((300 + 300 + 100) / 3)
 
 
 def test_replay_leaves_after_empty_near_the_end():
-    p = Params(window=1, baseline_days=3)
-    _, flags = replay({1: [100, 100, 100, 100, 100, 400]}, p, follow=3)
+    p = Params(window=1, baseline_days=7)
+    _, flags = replay({1: [100] * 7 + [400]}, p, follow=3)
     assert len(flags) == 1 and flags[0].after is None

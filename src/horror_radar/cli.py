@@ -260,7 +260,7 @@ def cmd_rising(args) -> int:
     rows.sort(reverse=True)
     print(
         f"{len(rows)} games: mean of the last {p.window} d >= {p.min_players} players and "
-        f">= x{p.min_ratio} the median of the {p.baseline_days} d before "
+        f">= x{p.min_ratio} the same weekdays in the {p.baseline_days // 7} weeks before "
         f"(latest {latest:%Y-%m-%d %H:%M} UTC)"
     )
     for i, (_, _, appid, r) in enumerate(rows[: args.top], 1):
@@ -297,7 +297,8 @@ def cmd_backtest(args) -> int:
 
     first = p.window + p.baseline_days - 1
     print(
-        f"window {p.window} d, baseline {p.baseline_days} d, >= {p.min_players} players, "
+        f"window {p.window} d vs same weekdays over {p.baseline_days // 7} wk, "
+        f">= {p.min_players} players, "
         f">= x{p.min_ratio}; held = mean of the next {args.follow} d >= x{args.held} the baseline"
     )
     print(

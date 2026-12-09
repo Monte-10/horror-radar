@@ -1,61 +1,67 @@
 [
   {
     "name": "steady game: ratio 1, does not pass",
-    "days": [100, 100, 100, 100, 100, 100, 100, 100, 100, 100],
+    "days": [100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100],
     "params": {},
     "expect": {"recent": 100, "baseline": 100, "ratio": 1, "young": false, "passes": false}
   },
   {
-    "name": "take-off: 3-day mean 400 against a median of 100",
-    "days": [100, 90, 110, 100, 100, 95, 105, 300, 400, 500],
+    "name": "take-off: 3-day mean 400 against 100 on the same weekdays",
+    "days": [100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 300, 400, 500],
     "params": {},
     "expect": {"recent": 400, "baseline": 100, "ratio": 3.7272727272727275, "young": false, "passes": true}
   },
   {
-    "name": "one outlier day in the baseline does not move the median",
-    "days": [100, 100, 5000, 100, 100, 100, 100, 300, 300, 300],
+    "name": "a weekend is not a take-off: compared with the same weekdays",
+    "days": [100, 100, 100, 100, 100, 200, 200, 100, 100, 100, 100, 100, 200, 200, 100, 100, 100, 100, 100, 200, 200],
     "params": {},
+    "expect": {"recent": 166.66666666666666, "baseline": 166.66666666666666, "ratio": 1, "young": false, "passes": false}
+  },
+  {
+    "name": "with three weeks, one odd week does not move the weekday's median",
+    "days": [100, 100, 100, 100, 100, 100, 100, 5000, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 300, 300, 300],
+    "params": {"baseline_days": 21},
     "expect": {"recent": 300, "baseline": 100, "ratio": 2.8181818181818183, "young": false, "passes": true}
   },
   {
     "name": "tiny numbers: 2 -> 8 is smoothed away and below the players floor",
-    "days": [2, 2, 2, 2, 2, 8, 8, 8],
+    "days": [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 8, 8, 8],
     "params": {},
     "expect": {"recent": 8, "baseline": 2, "ratio": 1.5, "young": false, "passes": false}
   },
   {
     "name": "missing days are skipped, not counted as zero",
-    "days": [null, 100, null, 100, 100, null, 200, null],
+    "days": [100, 100, 100, 100, 100, 100, 100, 100, null, 100, 100, 100, 100, 100, null, 200],
     "params": {"window": 2},
     "expect": {"recent": 200, "baseline": 100, "ratio": 1.9090909090909092, "young": false, "passes": true}
   },
   {
-    "name": "new release with two days of history is young",
-    "days": [null, null, null, null, 50, 60, 200, 250, 300],
+    "name": "new release with two reference days is young",
+    "days": [null, null, null, null, null, null, null, 50, 60, null, null, null, null, null, 200, 250, 300],
     "params": {},
     "expect": {"recent": 250, "baseline": 55, "ratio": 4, "young": true, "passes": true}
   },
   {
-    "name": "1-day window and a stricter floor",
-    "days": [400, 400, 400, 400, 400, 900],
+    "name": "1-day window and a stricter floor (two reference days: young)",
+    "days": [400, 400, 400, 400, 400, 400, 400, 400, 400, 400, 400, 400, 400, 400, 900],
     "params": {"window": 1, "min_players": 1000},
-    "expect": {"recent": 900, "baseline": 400, "ratio": 2.2195121951219514, "young": false, "passes": false}
+    "expect": {"recent": 900, "baseline": 400, "ratio": 2.2195121951219514, "young": true, "passes": false}
   },
   {
-    "name": "baseline only looks back baseline_days",
-    "days": [1000, 1000, 1000, 1000, 100, 100, 100, 100, 300],
-    "params": {"window": 1, "baseline_days": 4},
-    "expect": {"recent": 300, "baseline": 100, "ratio": 2.8181818181818183, "young": false, "passes": true}
+    "name": "baseline_days counts whole weeks: 7 looks one week back only",
+    "days": [1000, 1000, 1000, 1000, 1000, 1000, 1000, 100, 100, 100, 100, 100, 100, 100, 300],
+    "params": {"window": 1, "baseline_days": 7},
+    "expect": {"recent": 300, "baseline": 100, "ratio": 2.8181818181818183, "young": true, "passes": true}
   },
   {
-    "name": "no baseline at all: nothing to compare",
-    "days": [null, null, null, 120, 150, 200],
+    "name": "no reference at all: nothing to compare",
+    "days": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, 120, 150, 200],
     "params": {},
     "expect": null
   },
   {
     "name": "no recent data: nothing to compare",
-    "days": [100, 100, 100, 100, null, null, null],
+    "days": [100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, null, null, null],
     "params": {},
     "expect": null
   }

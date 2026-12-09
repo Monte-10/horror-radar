@@ -32,7 +32,7 @@ const es = {
     rising: {
       title: "Despegando",
       hint: (w: number, b: number) =>
-        `Jugadores medios de los últimos ${w === 1 ? "día" : `${w} días`} frente a la mediana de los ${b} días anteriores. Cada juego se compara consigo mismo.`,
+        `Jugadores medios de los últimos ${w === 1 ? "día" : `${w} días`} frente a los mismos días de la semana en las ${b / 7} semanas anteriores. Cada juego se compara consigo mismo.`,
       window: "Ventana",
       days: (n: number) => (n === 1 ? "1 día" : `${n} días`),
       minPlayers: "Mínimo de jugadores",
@@ -42,7 +42,7 @@ const es = {
       count: (n: string) => `${n} juegos pasan el filtro`,
       none: "Ningún juego pasa el filtro. Prueba a bajar el mínimo de jugadores o el crecimiento.",
       young: "poca historia",
-      youngHint: "Menos de 3 días de referencia: la comparación es menos fiable.",
+      youngHint: "Menos de 3 días con los que comparar: la comparación es menos fiable.",
       sale: (pct: number) => `rebaja −${pct} %`,
       saleHint: "Está rebajado en la tienda: la subida puede deberse al descuento y no a que se esté hablando del juego.",
       from: (a: string, b: string) => `${a} → ${b} jugadores`,
@@ -149,7 +149,7 @@ const en: Dict = {
     rising: {
       title: "Taking off",
       hint: (w: number, b: number) =>
-        `Average players over the last ${w === 1 ? "day" : `${w} days`} against the median of the ${b} days before. Each game is compared with itself.`,
+        `Average players over the last ${w === 1 ? "day" : `${w} days`} against the same weekdays in the ${b / 7} weeks before. Each game is compared with itself.`,
       window: "Window",
       days: (n: number) => (n === 1 ? "1 day" : `${n} days`),
       minPlayers: "Minimum players",

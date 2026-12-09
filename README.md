@@ -50,8 +50,8 @@ not the file name, as the time of a count.
 plus SteamSpy's all-language positive and negative counts for the games SteamSpy knows.
 
 **Take-off signal.** For each game, the highest player count seen in each 24-hour window;
-the mean of the last few days against the median of the 14 before, with a floor of players
-so that 2 → 8 is not a take-off. `horror-radar rising` lists the games that pass,
+the mean of the last few days against the same weekdays in the two weeks before (weekends
+lift almost every game), with a floor of players so that 2 → 8 is not a take-off. `horror-radar rising` lists the games that pass,
 `horror-radar backtest` replays the signal over the stored history. The formula, the
 defaults and what the backtest showed are in [docs/signal.md](docs/signal.md).
 
@@ -136,8 +136,8 @@ uv run horror-radar backtest                # replay the signal over the last 30
   trademarks of their owners.
 - **SteamSpy** ([steamspy.com](https://steamspy.com/), by Sergey Galyonkin): the lists for
   the four horror tags, owners estimates and all-language review counts. Data from SteamSpy.
-- **SteamCharts** ([steamcharts.com](https://steamcharts.com/)): player history for the 30
-  days before our first snapshot, downloaded once (`horror-radar backfill`, one request every
+- **SteamCharts** ([steamcharts.com](https://steamcharts.com/)): player history for the
+  days before our first snapshot (about 30), downloaded once (`horror-radar backfill`, one request every
   2 seconds, answers cached so nothing is fetched twice) so the take-off signal had a
   baseline from day one. SteamCharts publishes no API terms; the collectors never call it.
 

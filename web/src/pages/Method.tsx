@@ -79,8 +79,8 @@ function Es() {
             <b>Ahora</b>: la media de los últimos días de la ventana (1, 3 o 7).
           </li>
           <li>
-            <b>Lo normal</b>: la mediana de los 14 días anteriores. La mediana ignora un día raro suelto, como un fin de
-            semana de rebajas.
+            <b>Lo normal</b>: para cada día de la ventana, el mismo día de la semana en las dos semanas anteriores, y la
+            media de todos ellos. Un lunes se compara con lunes y un sábado con sábados.
           </li>
           <li>
             <b>Crecimiento</b>: (ahora + 10) / (lo normal + 10). El +10 evita que pasar de 2 a 8 jugadores parezca un
@@ -89,8 +89,9 @@ function Es() {
         </ul>
         <p>
           Un juego entra si supera el mínimo de jugadores y el crecimiento mínimo. Los dos se pueden mover en el radar, y
-          el enlace guarda el filtro. Los fines de semana suben a muchos juegos hasta un ×1,3 o ×1,5, por eso el filtro
-          por defecto pide ×1,5 sobre una ventana de 3 días.
+          el enlace guarda el filtro. Comparar con el mismo día de la semana importa: los fines de semana suben a casi
+          todos los juegos hasta un ×1,3 o ×1,5, y comparando con todos los días cada lunes salían el doble de
+          “despegues”, Lethal Company incluido.
         </p>
       </Block>
       <Block title="Límites">
@@ -101,6 +102,10 @@ function Es() {
           <li>
             Las reseñas son las que la tienda enseña en inglés, no el total en todos los idiomas: sirven para ver
             crecimiento, no como cifra absoluta.
+          </li>
+          <li>
+            Las rebajas de Steam suben a muchos juegos a la vez. Desde el 10 de diciembre de 2026 el radar marca los juegos
+            rebajados; antes no se sabe.
           </li>
           <li>
             La historia anterior al 7 de diciembre de 2026 viene de SteamCharts, descargada una sola vez y muestreada como
@@ -167,7 +172,8 @@ function En() {
             <b>Now</b>: the mean over the window's last days (1, 3 or 7).
           </li>
           <li>
-            <b>Normal</b>: the median of the 14 days before. The median ignores a single odd day, such as a sale weekend.
+            <b>Normal</b>: for each day of the window, the same weekday in the two weeks before, and the mean of those. A
+            Monday is compared with Mondays and a Saturday with Saturdays.
           </li>
           <li>
             <b>Growth</b>: (now + 10) / (normal + 10). The +10 keeps 2 → 8 players from looking like a ×4 take-off.
@@ -175,8 +181,8 @@ function En() {
         </ul>
         <p>
           A game makes the list when it clears both the minimum players and the minimum growth. Both can be moved on the
-          radar, and the link keeps the filter. Weekends lift many games by up to ×1.3–×1.5, which is why the default
-          asks for ×1.5 over a 3-day window.
+          radar, and the link keeps the filter. Comparing with the same weekday matters: weekends lift almost every game by
+          up to ×1.3–×1.5, and against all days every Monday showed twice as many “take-offs”, Lethal Company included.
         </p>
       </Block>
       <Block title="Limits">
@@ -185,6 +191,10 @@ function En() {
           <li>
             Review counts are the ones the store shows in English, not the all-language total: good for growth, not as an
             absolute number.
+          </li>
+          <li>
+            Steam sales lift many games at once. From 10 December 2026 the radar marks discounted games; before that it
+            cannot tell.
           </li>
           <li>
             History before 7 December 2026 comes from SteamCharts, downloaded once and sampled like our own snapshots.
