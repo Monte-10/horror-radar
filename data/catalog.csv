@@ -292,7 +292,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 407780,Lethe - Episode One,2016-08-01,established,4,Horror,Adventure|Indie|Action|Horror|First-Person|Atmospheric|Survival,0,2026-12-07,407780/capsule_231x87.jpg
 408900,Unfortunate Spacemen,2020-06-12,established,1,Survival Horror,Survival Horror|Investigation|Multiplayer|Free to Play|Co-op|Comedy|Social Deduction,0,2026-12-07,408900/capsule_231x87.jpg
 409320,Syndrome,2016-10-06,established,1,Survival Horror,Survival Horror|Horror|Stealth|Psychological Horror|First-Person|Atmospheric|Sci-fi,0,2026-12-07,409320/capsule_231x87.jpg
-409710,BioShock™ Remastered,2016-09-15,established,4,Horror,FPS|Story Rich|Atmospheric|Horror|Singleplayer|First-Person|Action,1,2026-12-07,409710/capsule_231x87.jpg
+409710,BioShock: Legacy Edition,2016-09-15,established,4,Horror,FPS|Story Rich|Atmospheric|Horror|Singleplayer|First-Person|Action,1,2026-12-07,409710/95c29bd03fbfdfa9069eca43643ed3fe74f47b1c/capsule_231x87_alt_assets_0.jpg
 410430,Morphine,2015-10-28,established,3,Horror,Indie|Adventure|Horror|Psychological Horror|Cinematic|Comedy|Funny,0,2026-12-07,410430/capsule_231x87.jpg
 410890,Higurashi When They Cry Hou - Ch.2 Watanagashi,2015-11-13,established,2,Horror,Visual Novel|Horror|Anime|Psychological Horror|Mystery|Story Rich|Dark,0,2026-12-07,410890/capsule_231x87.jpg
 412770,Boogeyman,2015-11-02,established,1,Horror,Horror|Indie|Psychological Horror|Strategy|Action|Survival|Atmospheric,0,2026-12-07,412770/capsule_231x87.jpg
@@ -522,9 +522,9 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 598480,World of One,2017-06-08,established,4,Horror,Indie|Psychedelic|Dark|Horror|2D Platformer|Adventure|Atmospheric,0,2026-12-07,598480/capsule_231x87.jpg
 599080,The Blackout Club,2019-07-29,established,1,Horror,Horror|Co-op|Indie|Multiplayer|Action|Simulation|Psychological Horror,0,2026-12-07,599080/capsule_231x87.jpg
 600090,The Coma: Recut,2017-09-22,established,3,Horror,Adventure|Indie|Horror|Anime|Action|Violent|2D,0,2026-12-07,600090/capsule_231x87.jpg
-601430,The Evil Within 2,2017-10-12,established,1,Horror,Horror|Survival Horror|Psychological Horror|Story Rich|Open World|Action|Gore,1,2026-12-07,601430/capsule_231x87.jpg
+601430,The Evil Within 2,2017-10-12,established,1,Horror,Horror|Survival Horror|Psychological Horror|Story Rich|Open World|Action|Gore,0,2026-12-07,601430/capsule_231x87.jpg
 602910,One Wish,2018-06-06,established,3,Horror,Adventure|Indie|Horror|Psychological Horror|Walking Simulator|Puzzle|Exploration,0,2026-12-07,602910/2ff7937de762bfde2b707fd450b9138c0b9799a7/capsule_231x87.jpg
-602960,Barotrauma,2023-03-13,established,5,Survival Horror,Co-op|Multiplayer|Survival|Submarine|Survival Horror|2D|Horror,1,2026-12-07,602960/ab260d19b22c06a036d3c8ae7a82c1850e0b610e/capsule_231x87_alt_assets_23.jpg
+602960,Barotrauma,2023-03-13,established,5,Survival Horror,Co-op|Multiplayer|Survival|Submarine|Survival Horror|2D|Horror,0,2026-12-07,602960/ab260d19b22c06a036d3c8ae7a82c1850e0b610e/capsule_231x87_alt_assets_23.jpg
 603020,Skautfold: Usurper,2018-02-20,established,5,Lovecraftian,Action|Indie|RPG|Metroidvania|Lovecraftian|2D|Pixel Graphics,0,2026-12-07,603020/capsule_231x87.jpg
 603230,The Wendigo,2017-03-02,established,3,Horror,Indie|Action|Horror|Multiplayer,0,2026-12-07,603230/capsule_231x87.jpg
 603810,A Girls Fabric Face,2017-03-10,established,3,Horror,Adventure|Indie|Horror|Psychological Horror|First-Person|Thriller|Violent,0,2026-12-07,603810/capsule_231x87.jpg
@@ -543,7 +543,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 619740,The Inevitability,2017-04-17,established,4,Horror,Adventure|Indie|Gore|Horror,0,2026-12-07,619740/capsule_231x87.jpg
 620700,EVIL POSSESSION,2017-05-16,established,5,Horror,Indie|Adventure|Action|Multiplayer|Horror|Singleplayer|Supernatural,0,2026-12-07,620700/capsule_231x87.jpg
 622630,Bendy: Secrets of the Machine,2024-04-14,established,3,Horror,Adventure|Indie|Horror|Casual|Puzzle|Cartoony|First-Person,0,2026-12-07,622630/capsule_231x87.jpg
-622650,Bendy and the Ink Machine,2017-04-27,established,1,Horror,Horror|First-Person|Singleplayer|Puzzle|Cartoony|Cartoon|Survival Horror,1,2026-12-07,622650/439263ed64ad1b390b62a86f05be9157807b3ce7/capsule_231x87.jpg
+622650,Bendy and the Ink Machine,2017-04-27,established,1,Horror,Horror|First-Person|Singleplayer|Puzzle|Cartoony|Cartoon|Survival Horror,0,2026-12-07,622650/439263ed64ad1b390b62a86f05be9157807b3ce7/capsule_231x87.jpg
 624920,Trapped With the Dolls VR,2017-04-23,established,5,Horror,Free to Play|Indie|Adventure|VR|Horror,0,2026-12-07,624920/capsule_231x87.jpg
 625980,Yomawari: Midnight Shadows,2017-10-24,established,1,Horror,Horror|Adventure|Strategy|Cute|Gore|Violent|Anime,0,2026-12-07,625980/4fa8affcaaf6da6254ab8d27eed4cabd27c70281/capsule_231x87.jpg
 628350,Lazaretto,2017-05-19,established,4,Horror,Indie|Action|Adventure|Horror|Psychological Horror|Survival Horror|Atmospheric,0,2026-12-07,628350/capsule_231x87.jpg
@@ -564,10 +564,10 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 643820,ShadowSide,2018-08-17,established,4,Horror,Adventure|Indie|Simulation|Horror|Walking Simulator|Atmospheric|First-Person,0,2026-12-07,643820/capsule_231x87.jpg
 644480,Outbreak: The New Nightmare,2018-01-05,established,1,Survival Horror,Survival Horror|Online Co-Op|Multiplayer|Horror|Zombies|Action|Adventure,0,2026-12-07,644480/capsule_231x87.jpg
 647570,Transference™,2018-09-18,established,3,Horror,Adventure|VR|Horror|Psychological Horror|Indie|Psychological|Puzzle,0,2026-12-07,647570/capsule_231x87.jpg
-648100,Raging Loop,2017-08-23,established,4,Psychological Horror,Visual Novel|Mystery|Adventure|Psychological Horror|Indie|Story Rich|Psychological,0,2026-12-07,648100/capsule_231x87.jpg
+648100,Raging Loop,2017-08-23,established,4,Psychological Horror,Visual Novel|Mystery|Adventure|Psychological Horror|Indie|Story Rich|Psychological,1,2026-12-07,648100/capsule_231x87.jpg
 649890,Caliban Below,2018-06-19,established,2,Horror,Free to Play|Horror|VR|Adventure|Indie|Casual|Multiplayer,0,2026-12-07,649890/capsule_231x87.jpg
 650330,Sanator: Scarlet Scarf,2019-06-06,established,4,Horror,Visual Novel|Dark Fantasy|Story Rich|Horror|Atmospheric|Anime|Hand-drawn,0,2026-12-07,650330/capsule_231x87.jpg
-650700,Yume Nikki,2018-01-09,established,2,Psychological Horror,Indie|Psychological Horror|Free to Play|Surreal|Pixel Graphics|Exploration|Walking Simulator,1,2026-12-07,650700/capsule_231x87.jpg
+650700,Yume Nikki,2018-01-09,established,2,Psychological Horror,Indie|Psychological Horror|Free to Play|Surreal|Pixel Graphics|Exploration|Walking Simulator,0,2026-12-07,650700/capsule_231x87.jpg
 652190,Emily Wants to Play Too,2017-12-13,established,1,Horror,Horror|Indie|Strategy|Action|Adventure|Survival Horror|Simulation,0,2026-12-07,652190/capsule_231x87.jpg
 652410,Brigand: Oaxaca,2017-07-11,established,3,Horror,CRPG|Immersive Sim|Horror|FPS|Tactical RPG|Open World Survival Craft|Exploration,0,2026-12-07,652410/dca2dbfdd8cf2f7ef190e9b59125d2a13e511832/capsule_231x87.jpg
 652600,Descent - Silence of Mind,2017-08-01,established,4,Horror,Indie|Adventure|Puzzle|Horror|Atmospheric|Dark,0,2026-12-07,652600/capsule_231x87.jpg
@@ -603,14 +603,14 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 692100,Infliction,2018-10-17,established,1,Horror,Horror|Psychological Horror|Gore|Adventure|Indie|Violent|Atmospheric,0,2026-12-07,692100/capsule_231x87.jpg
 692830,Fear Of Nightmares: Madness Descent,2017-09-11,established,5,Horror,Strategy|Action|Adventure|Indie|Horror,0,2026-12-07,692830/capsule_231x87.jpg
 693800,Loco Parentis / 孤女咒怨,2019-09-19,established,3,Horror,Indie|Adventure|Horror|Co-op|Action|Massively Multiplayer|RPG,0,2026-12-07,693800/capsule_231x87.jpg
-694680,Santa Claws,2019-12-13,established,4,Horror,Exploration|Walking Simulator|First-Person|Horror|Multiple Endings|Action|Demons,0,2026-12-07,694680/capsule_231x87.jpg
+694680,Santa Claws,2019-12-13,established,4,Horror,Exploration|Walking Simulator|First-Person|Horror|Multiple Endings|Action|Demons,0,2026-12-07,694680/78f3d06182060baaedaca98f2d9a7920a9ee2d5c/capsule_231x87.jpg
 696220,Folklore Hunter,2026-01-30,established,1,Horror,Horror|Multiplayer|Survival Horror|Online Co-Op|Psychological Horror|Violent|Early Access,0,2026-12-07,696220/e86f6a4588a2e938846d67f86e97b7ac98238204/capsule_231x87.jpg
 696990,Fear For Freedom,2017-08-31,established,5,Horror,Free to Play|Indie|Casual|Adventure|Horror,0,2026-12-07,696990/capsule_231x87.jpg
-698670,Scorn,2022-10-14,established,2,Horror,Gore|Horror|Atmospheric|Sexual Content|Puzzle|First-Person|Dark,1,2026-12-07,698670/capsule_231x87.jpg
-698780,Doki Doki Literature Club!,2017-10-06,established,1,Psychological Horror,Psychological Horror|Visual Novel|Anime|Free to Play|Dating Sim|Horror|Cute,1,2026-12-07,698780/capsule_231x87.jpg
+698670,Scorn,2022-10-14,established,2,Horror,Gore|Horror|Atmospheric|Sexual Content|Puzzle|First-Person|Dark,0,2026-12-07,698670/capsule_231x87.jpg
+698780,Doki Doki Literature Club!,2017-10-06,established,1,Psychological Horror,Psychological Horror|Visual Novel|Anime|Free to Play|Dating Sim|Horror|Cute,0,2026-12-07,698780/capsule_231x87.jpg
 699700,DYING: Reborn,2018-01-10,established,4,Psychological Horror,Adventure|Indie|Puzzle|Psychological Horror|Horror,0,2026-12-07,699700/capsule_231x87.jpg
 700170,Deserving Life,2017-10-13,established,2,Horror,Free to Play|Horror|VR|Multiplayer,0,2026-12-07,700170/capsule_231x87.jpg
-700330,SCP: Secret Laboratory,2017-12-29,established,3,Horror,Free to Play|Multiplayer|Horror|Co-op|First-Person|Survival Horror|Shooter,1,2026-12-07,700330/0a0e49bfcd537f115f609fb8041a74e77d4c0c56/capsule_231x87.jpg
+700330,SCP: Secret Laboratory,2017-12-29,established,3,Horror,Free to Play|Multiplayer|Horror|Co-op|First-Person|Survival Horror|Shooter,0,2026-12-07,700330/0a0e49bfcd537f115f609fb8041a74e77d4c0c56/capsule_231x87.jpg
 702050,The Song of Saya,2019-08-12,established,2,Psychological Horror,Visual Novel|Psychological Horror|Sexual Content|Gore|Lovecraftian|Horror|Nudity,0,2026-12-07,702050/capsule_231x87.jpg
 703600,ASTRAL,2018-11-26,established,1,Psychological Horror,Psychological Horror|Platformer|2D|Horror|Side Scroller|Great Soundtrack|Short,0,2026-12-07,703600/capsule_231x87.jpg
 703680,Cursed Deal,2026-03-30,established,1,Survival Horror,Survival Horror|Online Co-Op|Multiplayer|Thriller|Vampires|Werewolves|Zombies,0,2026-12-07,703680/861cd8bd7a6bacf8bfbdb0874a70d1c3131c8199/capsule_231x87.jpg
@@ -623,7 +623,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 710950,Pinewood Island,2017-10-10,established,4,Horror,Otome|Female Protagonist|Choices Matter|Horror|Romance|Visual Novel|Dating Sim,0,2026-12-07,710950/capsule_231x87.jpg
 712080,7 Bones and 7 Stones - The Ritual,2020-10-20,established,2,Horror,Early Access|Horror|PvP|Action RPG|Action-Adventure|Top-Down Shooter|Twin Stick Shooter,0,2026-12-07,712080/capsule_231x87.jpg
 712730,SIMULACRA,2017-10-26,established,1,Horror,Horror|Detective|Point & Click|Visual Novel|Immersive Sim|Psychological Horror|FMV,0,2026-12-07,712730/capsule_231x87.jpg
-714120,Little Misfortune,2019-09-18,established,1,Psychological Horror,Psychological Horror|Point & Click|Indie|Story Rich|Choices Matter|Adventure|Horror,1,2026-12-07,714120/capsule_231x87.jpg
+714120,Little Misfortune,2019-09-18,established,1,Psychological Horror,Psychological Horror|Point & Click|Indie|Story Rich|Choices Matter|Adventure|Horror,0,2026-12-07,714120/capsule_231x87.jpg
 715380,Those Who Remain,2020-05-28,established,1,Horror,Horror|Psychological Horror|Walking Simulator|Exploration|Singleplayer|Atmospheric|First-Person,0,2026-12-07,715380/b1f20aae231989b7daf238d5b3e1b9b2e70a240f/capsule_231x87.jpg
 720250,Welcome to the Game II,2018-04-03,established,1,Horror,Horror|Hacking|Psychological Horror|Strategy|Indie|Simulation|Difficult,0,2026-12-07,720250/capsule_231x87.jpg
 720350,Mundaun,2021-03-16,established,3,Psychological Horror,Walking Simulator|Hand-drawn|Psychological Horror|Horror|Stylized|Story Rich|Adventure,0,2026-12-07,720350/capsule_231x87.jpg
@@ -637,30 +637,30 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 727730,Shiver,2017-10-25,established,3,Horror,Indie|Adventure|Horror|Point & Click|Free to Play|First-Person|Short,0,2026-12-07,727730/capsule_231x87.jpg
 729060,Silent Descent,2018-02-06,established,4,Horror,Action|Adventure|Indie|Horror|Psychological Horror|Puzzle|Singleplayer,0,2026-12-07,729060/capsule_231x87.jpg
 731720,DOOMED,2018-06-03,established,5,Horror,Action|Adventure|Indie|Simulation|Horror|Gore|Violent,0,2026-12-07,731720/capsule_231x87.jpg
-732690,FIVE NIGHTS AT FREDDY'S: HELP WANTED,2019-05-28,established,1,Horror,Horror|VR|Singleplayer|Robots|Survival Horror|First-Person|Action,1,2026-12-07,732690/capsule_231x87.jpg
+732690,FIVE NIGHTS AT FREDDY'S: HELP WANTED,2019-05-28,established,1,Horror,Horror|VR|Singleplayer|Robots|Survival Horror|First-Person|Action,0,2026-12-07,732690/capsule_231x87.jpg
 733300,My Big Sister,2018-11-09,established,5,Horror,Indie|Adventure|Pixel Graphics|Story Rich|Horror|Psychological Horror|2D,0,2026-12-07,733300/capsule_231x87.jpg
 733800,Frosty Nights,2017-12-08,established,4,Horror,Strategy|Indie|Action|Horror|Survival|Survival Horror|Atmospheric,0,2026-12-07,733800/capsule_231x87.jpg
 734120,Bonbon,2017-10-24,established,3,Horror,Indie|Adventure|Horror|Short|Psychological Horror,0,2026-12-07,734120/capsule_231x87.jpg
 736110,Deep Sorrow,2017-11-12,established,3,Horror,Adventure|Indie|Horror|Short|First-Person|Atmospheric|Dark,0,2026-12-07,736110/capsule_231x87.jpg
-736190,Chinese Parents,2018-09-28,established,2,Psychological Horror,Life Sim|Psychological Horror|Memes|Simulation|Casual|RPG|Indie,1,2026-12-07,736190/capsule_231x87.jpg
+736190,Chinese Parents,2018-09-28,established,2,Psychological Horror,Life Sim|Psychological Horror|Memes|Simulation|Casual|RPG|Indie,0,2026-12-07,736190/capsule_231x87.jpg
 736250,Amberskull,2018-04-13,established,4,Horror,Indie|Action|Violent|Horror|First-Person|Survival Horror,0,2026-12-07,736250/capsule_231x87.jpg
 736570,The Crooked Man,2018-01-16,established,1,Horror,Horror|2D|Psychological Horror|Multiple Endings|Story Rich|Pixel Graphics|Anime,0,2026-12-07,736570/capsule_231x87.jpg
-738060,Freddy Fazbear's Pizzeria Simulator,2017-12-04,established,2,Horror,Free to Play|Horror|Singleplayer|Robots|Survival Horror|Simulation|Difficult,1,2026-12-07,738060/capsule_231x87.jpg
+738060,Freddy Fazbear's Pizzeria Simulator,2017-12-04,established,2,Horror,Free to Play|Horror|Singleplayer|Robots|Survival Horror|Simulation|Difficult,0,2026-12-07,738060/capsule_231x87.jpg
 738560,Fariwalk: The Prelude,2017-11-23,established,3,Horror,Indie|Adventure|Horror|Atmospheric,0,2026-12-07,738560/capsule_231x87.jpg
 738880,Pain of War,2018-02-02,established,3,Horror,Action|Adventure|Horror,0,2026-12-07,738880/capsule_231x87.jpg
-739630,Phasmophobia,2020-09-18,established,1,Horror,Horror|Online Co-Op|Multiplayer|Psychological Horror|Co-op|VR|Supernatural,1,2026-12-07,739630/dfe7779943983fee5396b02bae457295668f44ff/capsule_231x87_alt_assets_15.jpg
+739630,Phasmophobia,2020-09-18,established,1,Horror,Horror|Online Co-Op|Multiplayer|Psychological Horror|Co-op|VR|Supernatural,0,2026-12-07,739630/dfe7779943983fee5396b02bae457295668f44ff/capsule_231x87_alt_assets_15.jpg
 740290,Irony Of Nightmare,2017-12-12,established,3,Horror,Indie|Early Access|Horror|Singleplayer|Atmospheric|Adventure|Violent,0,2026-12-07,740290/capsule_231x87.jpg
 741250,The Sand Man,2018-01-29,established,4,Horror,Indie|Casual|Adventure|Horror|2D|Pixel Graphics|Multiple Endings,0,2026-12-07,741250/capsule_231x87.jpg
 743390,DISTRAINT 2,2018-11-13,established,1,Psychological Horror,Psychological Horror|Horror|Story Rich|Atmospheric|Singleplayer|Side Scroller|Point & Click,0,2026-12-07,743390/capsule_231x87.jpg
 743770,Stockwrk7,2022-10-28,established,5,Horror,Exploration|Mystery Dungeon|Puzzle|Walking Simulator|Horror|Adventure|3D,0,2026-12-07,743770/capsule_231x87.jpg
 744190,Rusty Lake Paradise,2018-01-11,established,5,Psychological Horror,Puzzle|Point & Click|Indie|Adventure|Psychological Horror|Horror|Atmospheric,0,2026-12-07,744190/capsule_231x87.jpg
-744900,Dead Frontier 2,2019-07-15,established,3,Survival Horror,Free to Play|Multiplayer|Survival Horror|Horror|Zombies|Online Co-Op|Third-Person Shooter,1,2026-12-07,744900/capsule_231x87.jpg
+744900,Dead Frontier 2,2019-07-15,established,3,Survival Horror,Free to Play|Multiplayer|Survival Horror|Horror|Zombies|Online Co-Op|Third-Person Shooter,0,2026-12-07,744900/capsule_231x87.jpg
 745950,Apparition,2018-10-31,established,1,Horror,Horror|Indie|Gore|Mystery|Demons|Violent|First-Person,0,2026-12-07,745950/capsule_231x87.jpg
 746510,Duck Season PC,2019-06-17,established,1,Horror,Horror|Indie|Casual|Psychological Horror|Atmospheric|First-Person|Singleplayer,0,2026-12-07,746510/capsule_231x87.jpg
 746920,Rapid Tap,2018-01-22,established,3,Psychological Horror,Free to Play|Memes|Psychological Horror|Sexual Content|Indie|Casual|Cold War,0,2026-12-07,746920/capsule_231x87.jpg
 747340,Unforgiving - A Northern Hymn,2017-11-27,established,1,Horror,Horror|Indie|Adventure|Nudity|Action|Gore|Mythology,0,2026-12-07,747340/capsule_231x87.jpg
 747360,Gray Dawn,2018-06-07,established,3,Psychological Horror,Adventure|Indie|Psychological Horror|Story Rich|Thriller|Lovecraftian|Horror,0,2026-12-07,747360/capsule_231x87.jpg
-747660,Five Nights at Freddy's: Security Breach,2021-12-16,established,1,Horror,Horror|Singleplayer|Survival Horror|Robots|First-Person|Multiple Endings|Stealth,1,2026-12-07,747660/capsule_231x87.jpg
+747660,Five Nights at Freddy's: Security Breach,2021-12-16,established,1,Horror,Horror|Singleplayer|Survival Horror|Robots|First-Person|Multiple Endings|Stealth,0,2026-12-07,747660/capsule_231x87.jpg
 747690,Sinister Halloween,2019-10-31,established,2,Horror,VR|Horror|Singleplayer|Atmospheric|Indie|Survival Horror|Adventure,0,2026-12-07,747690/9bc5b4e3644e68960dfc4ba36d41b44c55b6982c/capsule_231x87.jpg
 749840,The Boogie Man,2018-02-12,established,3,Horror,Adventure|Indie|Horror|Casual|Pixel Graphics|Dark|Singleplayer,0,2026-12-07,749840/capsule_231x87.jpg
 749890,The Hanged Man,2018-02-27,established,5,Horror,Indie|Adventure|Casual|Pixel Graphics|Horror|Story Rich|Anime,0,2026-12-07,749890/capsule_231x87.jpg
@@ -712,7 +712,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 811720,Outbreak: The Nightmare Chronicles,2018-04-02,established,1,Survival Horror,Survival Horror|Third-Person Shooter|Exploration|Difficult|PvE|Action RPG|Arcade,0,2026-12-07,811720/capsule_231x87.jpg
 812070,Project Nightmares Case 36: Henrietta Kedward,2021-09-29,established,2,Horror,Action|Horror|Indie|Gore|Violent|Nudity|Survival Horror,0,2026-12-07,812070/capsule_231x87.jpg
 812090,RAW FOOTAGE,2018-08-15,established,4,Horror,Adventure|Indie|Violent|Horror|Multiplayer|Survival Horror|Atmospheric,0,2026-12-07,812090/capsule_231x87.jpg
-814540,Changed,2018-04-04,established,4,Psychological Horror,Cute|Sexual Content|Difficult|Psychological Horror|Puzzle|Singleplayer|Pixel Graphics,0,2026-12-07,814540/capsule_231x87.jpg
+814540,Changed,2018-04-04,established,4,Psychological Horror,Cute|Sexual Content|Difficult|Psychological Horror|Puzzle|Singleplayer|Pixel Graphics,1,2026-12-07,814540/capsule_231x87.jpg
 815660,Lucie,2018-03-20,established,4,Horror,RPG|Indie|Violent|Horror,0,2026-12-07,815660/capsule_231x87.jpg
 817860,Perceptions of the Dead 2,2018-06-14,established,4,Horror,Adventure|Indie|Visual Novel|Horror|Fantasy|Comedy,0,2026-12-07,817860/capsule_231x87.jpg
 818390,The Deer,2019-12-16,established,5,Horror,Adventure|Indie|Violent|Gore|Horror|First-Person|Hunting,0,2026-12-07,818390/capsule_231x87.jpg
@@ -746,7 +746,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 854870,Perseverance: Part 1,2018-07-23,established,4,Horror,Adventure|Indie|Visual Novel|Horror|Zombies|Story Rich|Violent,0,2026-12-07,854870/capsule_231x87.jpg
 858360,The Initiate 2: The First Interviews,2018-10-16,established,4,Horror,Indie|Action|Adventure|Horror|Puzzle|Psychological Horror|Atmospheric,0,2026-12-07,858360/capsule_231x87.jpg
 859570,Secret Neighbor: Hello Neighbor Multiplayer,2019-10-24,established,2,Horror,Multiplayer|Horror|Online Co-Op|PvP|Co-op|Cartoony|Survival Horror,0,2026-12-07,859570/cc3c90360bfb7048cdb676a9d703a7c5f842a2dc/capsule_231x87.jpg
-860510,Little Nightmares II,2021-02-10,established,1,Horror,Horror|Adventure|Singleplayer|Puzzle|Dark|Atmospheric|Psychological Horror,0,2026-12-07,860510/capsule_231x87.jpg
+860510,Little Nightmares II,2021-02-10,established,1,Horror,Horror|Adventure|Singleplayer|Puzzle|Dark|Atmospheric|Psychological Horror,1,2026-12-07,860510/capsule_231x87.jpg
 861930,Kidz,2018-07-26,established,4,Horror,Free to Play|Indie|Casual|Horror|2D,0,2026-12-07,861930/capsule_231x87.jpg
 862690,"Kid,napper: Gosh, I'm Kidnapped by a Pupil",2018-05-31,established,4,Horror,Visual Novel|Cute|Casual|Horror|Free to Play|Anime|Psychological Horror,0,2026-12-07,862690/capsule_231x87.jpg
 867050,Endless Fables 3: Dark Moor,2018-07-19,established,5,Horror,Casual|Adventure|Hidden Object|Point & Click|Horror|Fantasy|Puzzle,0,2026-12-07,867050/capsule_231x87.jpg
@@ -760,10 +760,10 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 870290,The Miskatonic,2018-07-19,established,1,Lovecraftian,Lovecraftian|Indie|Visual Novel|Nudity|Casual|Female Protagonist|Gore,0,2026-12-07,870290/capsule_231x87.jpg
 871100,Animyst,2018-07-02,established,3,Horror,Dark Fantasy|Demons|Horror|Philosophical|Surreal|Free to Play|War,0,2026-12-07,871100/capsule_231x87.jpg
 871420,Lovecraft's Untold Stories,2019-01-31,established,1,Lovecraftian,Lovecraftian|Action|Adventure|Action Roguelike|Indie|RPG|Roguelite,0,2026-12-07,871420/capsule_231x87.jpg
-871720,Ultimate Custom Night,2018-06-27,established,2,Horror,Free to Play|Horror|Singleplayer|Survival Horror|Difficult|Robots|Strategy,0,2026-12-07,871720/capsule_231x87.jpg
+871720,Ultimate Custom Night,2018-06-27,established,2,Horror,Free to Play|Horror|Singleplayer|Survival Horror|Difficult|Robots|Strategy,1,2026-12-07,871720/capsule_231x87.jpg
 871810,Blackout,2019-04-23,established,2,Horror,Indie|Horror|First-Person|Singleplayer|Survival Horror|Gore|Mystery,0,2026-12-07,871810/capsule_231x87.jpg
 871950,DERE EVIL EXE,2018-07-03,established,2,Horror,Indie|Horror|Pixel Graphics|Platformer|Retro|Action|Casual,0,2026-12-07,871950/capsule_231x87.jpg
-872670,SCP: 5K,2022-02-22,established,3,Horror,Strategy|Co-op|Horror|Shooter|Tactical|Multiplayer|FPS,0,2026-12-07,872670/capsule_231x87.jpg
+872670,SCP: 5K,2022-02-22,established,3,Horror,Strategy|Co-op|Horror|Shooter|Tactical|Multiplayer|FPS,1,2026-12-07,872670/capsule_231x87.jpg
 872970,Azurael's Circle: Chapter 1,2018-09-03,established,5,Horror,Free to Play|Indie|Adventure|Gore|Horror,0,2026-12-07,872970/capsule_231x87.jpg
 873190,ЕСТЬ ДВА СТУЛА,2018-06-19,established,3,Psychological Horror,Simulation|Sexual Content|Psychological Horror|Violent|Memes|Story Rich|Horror,0,2026-12-07,873190/capsule_231x87.jpg
 873960,Panic Room 2: Hide and Seek,2018-07-09,established,5,Horror,Free to Play|Casual|Adventure|Hidden Object|Horror|Puzzle|CRPG,0,2026-12-07,873960/capsule_231x87.jpg
@@ -775,7 +775,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 881560,How To Date A Magical Girl!,2019-01-31,established,3,Psychological Horror,Visual Novel|Anime|Psychological Horror|Violent|Adventure|Simulation|Casual,0,2026-12-07,881560/capsule_231x87.jpg
 881920,Depression The Game,2018-07-07,established,5,Psychological Horror,Atmospheric|Life Sim|Interactive Fiction|Psychological|Psychological Horror|Story Rich|Visual Novel,0,2026-12-07,881920/capsule_231x87.jpg
 883070,Viviette,2018-10-18,established,1,Horror,Horror|Pixel Graphics|2D|Adventure|Indie|Psychological Horror|Anime,0,2026-12-07,883070/capsule_231x87.jpg
-883710,Resident Evil 2,2019-01-24,established,2,Survival Horror,Zombies|Survival Horror|Horror|Singleplayer|Remake|Third Person|Gore,0,2026-12-07,883710/capsule_231x87.jpg
+883710,Resident Evil 2,2019-01-24,established,2,Survival Horror,Zombies|Survival Horror|Horror|Singleplayer|Remake|Third Person|Gore,1,2026-12-07,883710/capsule_231x87.jpg
 884550,Mist of the Dark,2018-08-18,established,1,Horror,Horror|Free to Play|Early Access|Multiplayer|Gore|Action|Violent,0,2026-12-07,884550/capsule_231x87.jpg
 884990,Absinth,2020-10-23,established,3,Horror,Indie|Puzzle|Horror|Psychological Horror|Action-Adventure|Thriller|Psychological,0,2026-12-07,884990/capsule_231x87.jpg
 885640,Lynne,2018-07-13,established,3,Psychological Horror,Free to Play|Visual Novel|Psychological Horror|Horror|Sexual Content|Indie|Simulation,0,2026-12-07,885640/capsule_231x87.jpg
@@ -798,7 +798,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 907470,Iris.Fall,2018-12-07,established,5,Horror,Adventure|Puzzle|Casual|Indie|Horror|Female Protagonist|Atmospheric,0,2026-12-07,907470/capsule_231x87.jpg
 907710,This is the Zodiac Speaking,2020-10-15,established,2,Survival Horror,Noir|Survival Horror|Mystery|Story Rich|Action|Horror|Walking Simulator,0,2026-12-07,907710/capsule_231x87.jpg
 908310,The Call,2018-08-08,established,3,Horror,Action|Indie|Horror|Puzzle|Experimental|Shooter|FPS,0,2026-12-07,908310/capsule_231x87.jpg
-909080,Cube Escape: Paradox,2018-09-20,established,3,Psychological Horror,Puzzle|Free to Play|Psychological Horror|Point & Click|Mystery|Singleplayer|Escape Room,0,2026-12-07,909080/capsule_231x87.jpg
+909080,Cube Escape: Paradox,2018-09-20,established,3,Psychological Horror,Puzzle|Free to Play|Psychological Horror|Point & Click|Mystery|Singleplayer|Escape Room,1,2026-12-07,909080/capsule_231x87.jpg
 913740,WORLD OF HORROR,2023-10-19,established,1,Horror,Horror|Pixel Graphics|Lovecraftian|Psychological Horror|Survival Horror|Point & Click|Roguelite,0,2026-12-07,913740/capsule_231x87.jpg
 914450,Test Subject 901,2018-09-11,established,4,Horror,Free to Play|Strategy|Singleplayer|Horror|VR|Indie|Multiplayer,0,2026-12-07,914450/capsule_231x87.jpg
 914720,SHIKIYOKU -Teru Yumemi in the Nightmare-,2025-08-03,established,5,Horror,Action|Adventure|Side Scroller|Dark|Horror|Indie|Violent,0,2026-12-07,914720/d6002089f4c7aa6fc37e08eccd6b35930eac83e7/capsule_231x87.jpg
@@ -811,7 +811,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 924250,PROZE: Enlightenment,2019-04-25,established,5,Horror,Adventure|Indie|VR|Action|Horror|Sci-fi|Atmospheric,0,2026-12-07,924250/capsule_231x87.jpg
 926370,Home Security,2018-09-21,established,2,Horror,Indie|Horror|Survival Horror,0,2026-12-07,926370/capsule_231x87.jpg
 926810,Dark Places,2019-04-09,established,5,Horror,Action|Adventure|Indie|Simulation|Horror|Violent|Retro,0,2026-12-07,926810/capsule_231x87.jpg
-931060,Tormentum II,2026-07-23,established,3,Psychological Horror,Point & Click|Story Rich|Psychological Horror|Atmospheric|Dark|2D|Horror,0,2026-12-07,931060/a118db92041753be46f397bdb94e30f73195c32e/capsule_231x87.jpg
+931060,Tormentum II,2026-07-23,established,3,Psychological Horror,Point & Click|Story Rich|Psychological Horror|Atmospheric|Dark|2D|Horror,0,2026-12-07,931060/42257973f5af856564751cd1c794b18cf1e035e7/capsule_231x87_alt_assets_2.jpg
 932220,IMMURE,2019-05-08,established,4,Psychological Horror,Violent|Gore|Indie|Psychological Horror|Horror|Mystery,0,2026-12-07,932220/capsule_231x87.jpg
 934580,Hell Wedding 夜嫁,2020-06-01,established,2,Horror,Indie|Horror|Visual Novel|Free to Play,0,2026-12-07,934580/capsule_231x87.jpg
 935580,True Fear: Forsaken Souls Part 2,2018-11-02,established,3,Psychological Horror,Adventure|Casual|Psychological Horror|Hidden Object|Horror|Point & Click|Puzzle,0,2026-12-07,935580/8bbc805f980c7076e054b6d8e6261cd010e52daf/capsule_231x87.jpg
@@ -826,7 +826,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 947940,SCP: Ground Zero,2022-08-15,established,5,Horror,Free to Play|Action|Indie|Strategy|Horror|Singleplayer|Violent,0,2026-12-07,947940/capsule_231x87.jpg
 950400,Blame Him,2019-06-02,established,2,Horror,Indie|Horror|Action|Adventure|Casual|Simulation|Strategy,0,2026-12-07,950400/capsule_231x87.jpg
 951570,Deadness,2022-02-22,established,5,Horror,FPS|Shooter|VR|Action-Adventure|Horror|Psychological Horror|Linear,0,2026-12-07,951570/capsule_231x87.jpg
-952060,Resident Evil 3,2019-01-24,established,3,Horror,Action|Zombies|Horror|Female Protagonist|Multiplayer|Survival Horror|Singleplayer,0,2026-12-07,952060/capsule_231x87.jpg
+952060,Resident Evil 3,2019-01-24,established,3,Horror,Action|Zombies|Horror|Female Protagonist|Multiplayer|Survival Horror|Singleplayer,1,2026-12-07,952060/capsule_231x87.jpg
 952250,SEPTEMBER 1999,2018-10-10,established,1,Horror,Horror|Indie|Psychological Horror|Free to Play|Multiplayer|Gore|First-Person,0,2026-12-07,952250/capsule_231x87.jpg
 952950,03.04,2019-01-01,established,4,Horror,Indie|Action|Adventure|Horror|FPS|Survival Horror|Multiplayer,0,2026-12-07,952950/capsule_231x87.jpg
 953230,Quiver Dick's Terrible Tale For Terrible Parents To Read To Their Equally Terrible Children,2018-10-26,established,1,Horror,Horror|Choose Your Own Adventure|CRPG|JRPG|Trading|Survival Horror|Casual,0,2026-12-07,953230/capsule_231x87.jpg
@@ -837,7 +837,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 960420,Hello Neighbor: Hide and Seek,2019-12-10,established,1,Horror,Horror|Adventure|Singleplayer|First-Person|Puzzle|Stealth|Story Rich,0,2026-12-07,960420/93294cf2a3a0320363ed0c343a160316ee087940/capsule_231x87.jpg
 960980,Apsulov: End of Gods,2019-08-08,established,2,Horror,Adventure|Horror|Female Protagonist|Mythology|Action|Indie|Gore,0,2026-12-07,960980/capsule_231x87.jpg
 961040,Down to Hell,2019-08-30,established,5,Horror,Action|Indie|Violent|Singleplayer|Horror|Gore|Survival,0,2026-12-07,961040/capsule_231x87.jpg
-962400,Granny,2018-11-20,established,1,Horror,Horror|Survival Horror|Multiplayer|Singleplayer|First-Person|Puzzle|VR,0,2026-12-07,962400/capsule_231x87.jpg
+962400,Granny,2018-11-20,established,1,Horror,Horror|Survival Horror|Multiplayer|Singleplayer|First-Person|Puzzle|VR,1,2026-12-07,962400/capsule_231x87.jpg
 962630,Transient: Extended Edition,2020-10-28,established,1,Lovecraftian,Lovecraftian|Cyberpunk|Adventure|Psychological Horror|Story Rich|Puzzle|Dystopian ,0,2026-12-07,962630/capsule_231x87.jpg
 962700,Chronicle of Innsmouth: Mountains of Madness,2021-03-23,established,1,Horror,Horror|Lovecraftian|Point & Click|Psychological Horror|Detective|Mystery|Dark,0,2026-12-07,962700/8247074b44b912d556cab84c4a0c76ff3876447a/capsule_231x87.jpg
 963400,SCP: Blackout,2024-03-26,established,1,Horror,Horror|Indie|VR|Survival Horror|First-Person|Psychological Horror|Multiplayer,0,2026-12-07,963400/capsule_231x87.jpg
@@ -845,7 +845,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 964350,At Home Alone,2018-11-01,established,2,Horror,Free to Play|Horror|Psychological Horror|Anime|Indie|RPG|Adventure,0,2026-12-07,964350/capsule_231x87.jpg
 964440,Hell is Others,2022-10-20,established,4,Horror,Roguelike|Shooter|Top-Down|Horror|Survival|Extraction Shooter|PvP,0,2026-12-07,964440/capsule_231x87.jpg
 965640,Horror Legends,2021-09-24,established,2,Survival Horror,Multiplayer|Survival Horror|Horror|Hero Shooter|Atmospheric|Vampires|Survival,0,2026-12-07,965640/capsule_231x87.jpg
-967050,Pacify,2019-02-22,established,1,Horror,Horror|Online Co-Op|Multiplayer|Co-op|Psychological Horror|Survival Horror|Exploration,0,2026-12-07,967050/3970442a6058b9bba86a1a665df828bb8ab9ccfb/capsule_231x87.jpg
+967050,Pacify,2019-02-22,established,1,Horror,Horror|Online Co-Op|Multiplayer|Co-op|Psychological Horror|Survival Horror|Exploration,1,2026-12-07,967050/3970442a6058b9bba86a1a665df828bb8ab9ccfb/capsule_231x87.jpg
 971430,From Beyond Prologue,2018-12-07,established,4,Horror,Adventure|Indie|Point & Click|Horror|Pixel Graphics|Puzzle|Retro,0,2026-12-07,971430/capsule_231x87.jpg
 972740,KOBOLD: Chapter I,2018-11-14,established,3,Horror,Adventure|VR|Horror|Mystery|Survival,0,2026-12-07,972740/capsule_231x87.jpg
 975470,Silver Chains,2019-08-06,established,1,Horror,Horror|Adventure|Indie|Psychological Horror|Multiplayer|First-Person|Gore,0,2026-12-07,975470/capsule_231x87.jpg
@@ -860,7 +860,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 986680,PAGUI打鬼,2019-10-08,established,4,Horror,PvP|Action-Adventure|RPG|Horror|Funny|Story Rich|Action,0,2026-12-07,986680/capsule_231x87.jpg
 989490,The Emulator,2018-12-21,established,4,Horror,Violent|Gore|Indie|Horror|Free to Play|Action|Psychological Horror,0,2026-12-07,989490/capsule_231x87.jpg
 990360,SKYHILL: Black Mist,2020-06-11,established,4,Survival Horror,Action|Adventure|Survival|Survival Horror|Horror|Atmospheric|Dark,0,2026-12-07,990360/capsule_231x87.jpg
-991780,Notes of Soul,2019-01-17,established,1,Horror,Horror|Massively Multiplayer|Sexual Content|Action|Adventure|Nudity|Indie,0,2026-12-07,991780/capsule_231x87.jpg
+991780,Notes of Soul,2019-01-17,established,1,Horror,Horror|Massively Multiplayer|Sexual Content|Action|Adventure|Nudity|Indie,1,2026-12-07,991780/capsule_231x87.jpg
 992330,Nightmare (Incubo),2019-01-31,established,5,Horror,Indie|Adventure|Gore|Violent|Horror|Story Rich|Puzzle,0,2026-12-07,992330/capsule_231x87.jpg
 993110,Skinwalker Hunt,2022-08-19,established,1,Survival Horror,Survival Horror|Horror|Open World|First-Person|Shooter|Singleplayer|Dark,0,2026-12-07,993110/capsule_231x87.jpg
 993170,THE DEVIL HAUNTS ME,2019-01-06,established,3,Survival Horror,Adventure|Gore|Survival Horror|Survival|Free to Play|Horror|Pixel Graphics,0,2026-12-07,993170/capsule_231x87.jpg
@@ -964,7 +964,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1121590,Adam - Lost Memories,2020-07-04,established,4,Horror,Adventure|Indie|Action|Horror|Psychological Horror|First-Person|Puzzle,0,2026-12-07,1121590/capsule_231x87.jpg
 1122180,Curse of Anabelle,2020-02-20,established,4,Horror,Adventure|Indie|Action|Horror|Mystery|Atmospheric|Exploration,0,2026-12-07,1122180/capsule_231x87.jpg
 1122750,异化之恶〇Abnormal Treatment,2019-08-02,established,5,Psychological Horror,RPG|Cute|Adventure|Anime|Psychological Horror|Story Rich|Pixel Graphics,0,2026-12-07,1122750/capsule_231x87.jpg
-1123990,Ake no Yosuga - Twilight Loop,2026-11-18,new_release,2,Psychological Horror,Visual Novel|Psychological Horror|Horror|Time Travel|Psychological|Emotional|Dark Fantasy,0,2026-12-07,1123990/e6b6e86f86f0b8f195cb706c6c5a81f719f7bf79/capsule_231x87.jpg
+1123990,Ake no Yosuga - Twilight Loop,2026-11-18,new_release,2,Psychological Horror,Visual Novel|Psychological Horror|Horror|Time Travel|Psychological|Emotional|Dark Fantasy,1,2026-12-07,1123990/e6b6e86f86f0b8f195cb706c6c5a81f719f7bf79/capsule_231x87.jpg
 1126770,My Bones Remastered,2019-08-06,established,2,Horror,Indie|Horror|Short|Walking Simulator|Adventure|Choose Your Own Adventure|3D,0,2026-12-07,1126770/capsule_231x87.jpg
 1128140,Under: Depths of Fear,2020-10-26,established,4,Horror,Action|Adventure|Indie|Horror|First-Person|Historical|Story Rich,0,2026-12-07,1128140/capsule_231x87.jpg
 1130620,[Chilla's Art] Aka Manto | 赤マント,2019-09-23,established,1,Horror,Horror|Indie|Violent|Gore|Action|Survival Horror|Adventure,0,2026-12-07,1130620/capsule_231x87.jpg
@@ -1041,65 +1041,65 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1200770,Deathground,2025-10-07,established,2,Horror,Early Access|Horror|Dinosaurs|Survival Horror|PvE|Stealth|Hunting,0,2026-12-07,1200770/5705e9a80e5b48925ee95044e465b13cafe1897a/capsule_231x87.jpg
 1205040,Granny: Chapter Two,2019-12-30,established,2,Horror,Adventure|Horror|Indie|Gore|Violent|First-Person|Stealth,0,2026-12-07,1205040/capsule_231x87.jpg
 1206060,Happy Game,2021-10-28,established,1,Horror,Horror|Psychedelic|Dark|Adventure|Point & Click|Surreal|Atmospheric,0,2026-12-07,1206060/capsule_231x87.jpg
-1208520,The Alchemist's House,2019-12-24,established,2,Horror,Free to Play|Horror|Adventure|Indie|Gore|First-Person|Psychological,1,2026-12-07,1208520/capsule_231x87.jpg
+1208520,The Alchemist's House,2019-12-24,established,2,Horror,Free to Play|Horror|Adventure|Indie|Gore|First-Person|Psychological,0,2026-12-07,1208520/capsule_231x87.jpg
 1209970,Blind Descent,2026-12-02,established,3,Horror,Multiplayer|Survival|Horror|Exploration|Space Sim|Action-Adventure|Immersive Sim,0,2026-12-07,1209970/8b6094c9aab1c1c4271e825bbc2db0fa55515f0b/capsule_231x87.jpg
 1210220,Circle,2020-01-17,established,5,Horror,Adventure|Free to Play|Indie|Short|Horror|Psychological Horror|Dark,0,2026-12-07,1210220/capsule_231x87.jpg
 1215090,My Friend is a Raven,2020-01-04,established,2,Horror,Free to Play|Horror|Indie|Adventure|Psychological Horror|Casual|RPG,0,2026-12-07,1215090/capsule_231x87.jpg
 1215870,The Walking Evil,2020-05-01,established,1,Survival Horror,Survival Horror|Horror|Puzzle|Psychological Horror|Atmospheric|Third Person|Singleplayer,0,2026-12-07,1215870/capsule_231x87.jpg
 1217200,Grimm 1865,2020-01-28,established,5,Horror,Free to Play|Indie|Action|Adventure|Horror|First-Person|Atmospheric,0,2026-12-07,1217200/capsule_231x87.jpg
-1218170,回门 Way Back Home,2021-01-29,established,1,Horror,Horror|Indie|2D|Puzzle|RPG|Story Rich|Singleplayer,1,2026-12-07,1218170/capsule_231x87.jpg
-1218250,We Went Back,2020-04-03,established,2,Horror,Free to Play|Horror|Adventure|Indie|Singleplayer|First-Person|Space,1,2026-12-07,1218250/capsule_231x87.jpg
+1218170,回门 Way Back Home,2021-01-29,established,1,Horror,Horror|Indie|2D|Puzzle|RPG|Story Rich|Singleplayer,0,2026-12-07,1218170/capsule_231x87.jpg
+1218250,We Went Back,2020-04-03,established,2,Horror,Free to Play|Horror|Adventure|Indie|Singleplayer|First-Person|Space,0,2026-12-07,1218250/capsule_231x87.jpg
 1221230,Derange,2020-05-28,established,2,Horror,Adventure|Horror|Gore|Pixel Graphics|Survival Horror|Retro|Anime,0,2026-12-07,1221230/capsule_231x87.jpg
 1224530,Naked News,2020-02-07,established,2,Horror,Casual|Horror|Visual Novel|Interactive Fiction|Artificial Intelligence|RPG|Board Game,0,2026-12-07,1224530/capsule_231x87.jpg
-1228520,[Chilla's Art] The Convenience Store | 夜勤事件,2020-02-17,established,1,Horror,Horror|Indie|Psychological Horror|Adventure|Simulation|Casual|Atmospheric,1,2026-12-07,1228520/capsule_231x87.jpg
-1231950,The Innsmouth Case,2020-06-23,established,1,Lovecraftian,Lovecraftian|Choose Your Own Adventure|Multiple Endings|Visual Novel|Story Rich|Atmospheric|Mystery,1,2026-12-07,1231950/capsule_231x87.jpg
+1228520,[Chilla's Art] The Convenience Store | 夜勤事件,2020-02-17,established,1,Horror,Horror|Indie|Psychological Horror|Adventure|Simulation|Casual|Atmospheric,0,2026-12-07,1228520/capsule_231x87.jpg
+1231950,The Innsmouth Case,2020-06-23,established,1,Lovecraftian,Lovecraftian|Choose Your Own Adventure|Multiple Endings|Visual Novel|Story Rich|Atmospheric|Mystery,0,2026-12-07,1231950/capsule_231x87.jpg
 1234240,Last Farewell,2022-04-19,established,5,Survival Horror,Action|Indie|Violent|Survival|Survival Horror|Multiplayer|Co-op,0,2026-12-07,1234240/capsule_231x87.jpg
-1234430,Ad Infinitum,2023-09-14,established,1,Horror,Horror|Psychological Horror|Action|First-Person|Atmospheric|Survival Horror|Singleplayer,1,2026-12-07,1234430/capsule_231x87.jpg
-1238060,Dead Space™ 3,2020-06-18,established,1,Horror,Horror|Action|Online Co-Op|Co-op|Sci-fi|Shooter|Third-Person Shooter,1,2026-12-07,1238060/capsule_231x87.jpg
-1239050,Mists of Aiden,2020-11-10,established,1,Horror,Horror|Adventure|Indie|Violent|Action|Psychological Horror|First-Person,1,2026-12-07,1239050/capsule_231x87.jpg
-1239300,Gravewood High,2023-05-03,established,1,Horror,Horror|Stealth|Multiplayer|Survival Horror|Action-Adventure|Adventure|Singleplayer,1,2026-12-07,1239300/abcbefc634470cd51bdb3f5e751dca93c31f44dd/capsule_231x87.jpg
+1234430,Ad Infinitum,2023-09-14,established,1,Horror,Horror|Psychological Horror|Action|First-Person|Atmospheric|Survival Horror|Singleplayer,0,2026-12-07,1234430/capsule_231x87.jpg
+1238060,Dead Space™ 3,2020-06-18,established,1,Horror,Horror|Action|Online Co-Op|Co-op|Sci-fi|Shooter|Third-Person Shooter,0,2026-12-07,1238060/capsule_231x87.jpg
+1239050,Mists of Aiden,2020-11-10,established,1,Horror,Horror|Adventure|Indie|Violent|Action|Psychological Horror|First-Person,0,2026-12-07,1239050/capsule_231x87.jpg
+1239300,Gravewood High,2023-05-03,established,1,Horror,Horror|Stealth|Multiplayer|Survival Horror|Action-Adventure|Adventure|Singleplayer,0,2026-12-07,1239300/abcbefc634470cd51bdb3f5e751dca93c31f44dd/capsule_231x87.jpg
 1241520,The Horrorscope,2020-03-09,established,2,Psychological Horror,Simulation|Psychological Horror|Atmospheric|Psychological|Adventure|Singleplayer|Choices Matter,0,2026-12-07,1241520/capsule_231x87.jpg
-1243670,Higurashi When They Cry Hou - Ch.8 Matsuribayashi,2020-05-14,established,3,Psychological Horror,Adventure|Visual Novel|Psychological Horror|Indie|Horror|2D|Anime,1,2026-12-07,1243670/capsule_231x87.jpg
-1243880,Evil Inside,2021-03-25,established,1,Psychological Horror,Psychological Horror|Horror|Story Rich|Singleplayer|Controller|Psychological|Realistic,1,2026-12-07,1243880/capsule_231x87.jpg
-1246020,NOeSIS01_诉说谎言记忆物语,2020-03-19,established,4,Psychological Horror,Visual Novel|RPG|Mystery|Psychological Horror|Horror|Indie|Anime,1,2026-12-07,1246020/capsule_231x87.jpg
-1247570,Expedition Zero,2022-03-24,established,2,Horror,Action|Horror|Indie|Survival|Adventure|Action-Adventure|Sandbox,0,2026-12-07,1247570/capsule_231x87.jpg
-1249880,Tiny Bunny: Prologue,2020-03-19,established,1,Horror,Horror|Indie|Visual Novel|Adventure|Free to Play|2D|Point & Click,0,2026-12-07,1249880/capsule_231x87.jpg
+1243670,Higurashi When They Cry Hou - Ch.8 Matsuribayashi,2020-05-14,established,3,Psychological Horror,Adventure|Visual Novel|Psychological Horror|Indie|Horror|2D|Anime,0,2026-12-07,1243670/capsule_231x87.jpg
+1243880,Evil Inside,2021-03-25,established,1,Psychological Horror,Psychological Horror|Horror|Story Rich|Singleplayer|Controller|Psychological|Realistic,0,2026-12-07,1243880/capsule_231x87.jpg
+1246020,NOeSIS01_诉说谎言记忆物语,2020-03-19,established,4,Psychological Horror,Visual Novel|RPG|Mystery|Psychological Horror|Horror|Indie|Anime,0,2026-12-07,1246020/capsule_231x87.jpg
+1247570,Expedition Zero,2022-03-24,established,2,Horror,Action|Horror|Indie|Survival|Adventure|Action-Adventure|Sandbox,1,2026-12-07,1247570/capsule_231x87.jpg
+1249880,Tiny Bunny: Prologue,2020-03-19,established,1,Horror,Horror|Indie|Visual Novel|Adventure|Free to Play|2D|Point & Click,1,2026-12-07,1249880/capsule_231x87.jpg
 1250870,Cyrano Story,2020-04-16,established,5,Horror,Free to Play|Adventure|Indie|Puzzle|Horror|Lovecraftian|Psychological Horror,0,2026-12-07,1250870/capsule_231x87.jpg
-1251300,Last Floor,2020-03-16,established,4,Horror,Indie|Action|Adventure|Horror|Psychological Horror|Survival Horror|Atmospheric,0,2026-12-07,1251300/capsule_231x87.jpg
-1251690,My Hole is a Mouth of Dirt,2020-04-13,established,5,Horror,Indie|Adventure|Violent|Gore|Horror|Psychological Horror|Atmospheric,0,2026-12-07,1251690/capsule_231x87.jpg
+1251300,Last Floor,2020-03-16,established,4,Horror,Indie|Action|Adventure|Horror|Psychological Horror|Survival Horror|Atmospheric,1,2026-12-07,1251300/capsule_231x87.jpg
+1251690,My Hole is a Mouth of Dirt,2020-04-13,established,5,Horror,Indie|Adventure|Violent|Gore|Horror|Psychological Horror|Atmospheric,1,2026-12-07,1251690/capsule_231x87.jpg
 1253520,Heidelberg 1693,2021-05-21,established,2,Horror,Dark Fantasy|Horror|Swordplay|Medieval|Adventure|Action|Arcade,0,2026-12-07,1253520/capsule_231x87.jpg
-1253690,Teke Teke - テケテケ,2021-01-20,established,1,Horror,Horror|Indie|Psychological Horror|Stealth|Multiple Endings|Choices Matter|Puzzle,0,2026-12-07,1253690/capsule_231x87.jpg
-1254370,No one lives under the lighthouse Director's cut,2020-04-21,established,2,Horror,Indie|Horror|Adventure|Lovecraftian|Atmospheric|Psychological Horror|Retro,0,2026-12-07,1254370/capsule_231x87.jpg
-1256060,Cosmodread,2021-03-25,established,2,Survival Horror,VR|Survival Horror|Sci-fi|Atmospheric|Perma Death|Survival|Horror,0,2026-12-07,1256060/capsule_231x87.jpg
-1257030,Heartworm,2025-07-31,established,2,Psychological Horror,Adventure|Psychological Horror|Survival Horror|Action-Adventure|Exploration|Narrative|Puzzle,0,2026-12-07,1257030/capsule_231x87.jpg
-1257410,Cat in the Box,2020-05-01,established,1,Horror,Horror|Adventure|Mystery|Pixel Graphics|Indie|Psychological Horror|2D,0,2026-12-07,1257410/capsule_231x87.jpg
-1257810,I'm on Observation Duty 2,2020-03-23,established,5,Horror,Indie|Strategy|Nudity|Gore|Horror|Psychological Horror|Singleplayer,0,2026-12-07,1257810/329d9f05e8177452fe7879a58d0b8391903b87f0/capsule_231x87.jpg
-1257860,Clea 2,2021-03-25,established,2,Survival Horror,Anime|Survival Horror|Stealth|Cute|Female Protagonist|Adventure|Horror,0,2026-12-07,1257860/capsule_231x87.jpg
-1257930,Zero Tolerance,2020-08-18,established,2,Horror,Arena Shooter|Horror|Action|Survival Horror|Outbreak Sim|Shooter|2.5D,0,2026-12-07,1257930/capsule_231x87.jpg
-1258590,Locked Up,2020-04-23,established,3,Horror,Indie|Violent|Horror|Simulation|Psychological Horror|First-Person|Singleplayer,0,2026-12-07,1258590/ebca4b8e6d7cf2ed07a0e2f54a5d8e44c70d0ff5/capsule_231x87.jpg
+1253690,Teke Teke - テケテケ,2021-01-20,established,1,Horror,Horror|Indie|Psychological Horror|Stealth|Multiple Endings|Choices Matter|Puzzle,1,2026-12-07,1253690/capsule_231x87.jpg
+1254370,No one lives under the lighthouse Director's cut,2020-04-21,established,2,Horror,Indie|Horror|Adventure|Lovecraftian|Atmospheric|Psychological Horror|Retro,1,2026-12-07,1254370/capsule_231x87.jpg
+1256060,Cosmodread,2021-03-25,established,2,Survival Horror,VR|Survival Horror|Sci-fi|Atmospheric|Perma Death|Survival|Horror,1,2026-12-07,1256060/capsule_231x87.jpg
+1257030,Heartworm,2025-07-31,established,2,Psychological Horror,Adventure|Psychological Horror|Survival Horror|Action-Adventure|Exploration|Narrative|Puzzle,1,2026-12-07,1257030/capsule_231x87.jpg
+1257410,Cat in the Box,2020-05-01,established,1,Horror,Horror|Adventure|Mystery|Pixel Graphics|Indie|Psychological Horror|2D,1,2026-12-07,1257410/capsule_231x87.jpg
+1257810,I'm on Observation Duty 2,2020-03-23,established,5,Horror,Indie|Strategy|Nudity|Gore|Horror|Psychological Horror|Singleplayer,1,2026-12-07,1257810/329d9f05e8177452fe7879a58d0b8391903b87f0/capsule_231x87.jpg
+1257860,Clea 2,2021-03-25,established,2,Survival Horror,Anime|Survival Horror|Stealth|Cute|Female Protagonist|Adventure|Horror,1,2026-12-07,1257860/capsule_231x87.jpg
+1257930,Zero Tolerance,2020-08-18,established,2,Horror,Arena Shooter|Horror|Action|Survival Horror|Outbreak Sim|Shooter|2.5D,1,2026-12-07,1257930/capsule_231x87.jpg
+1258590,Locked Up,2020-04-23,established,3,Horror,Indie|Violent|Horror|Simulation|Psychological Horror|First-Person|Singleplayer,1,2026-12-07,1258590/ebca4b8e6d7cf2ed07a0e2f54a5d8e44c70d0ff5/capsule_231x87.jpg
 1258770,6 PEOPLE,2020-03-26,established,3,Horror,Free to Play|Indie|Horror|Visual Novel|Mystery|Short,0,2026-12-07,1258770/capsule_231x87.jpg
-1259510,Venge,2020-07-28,established,1,Horror,Horror|Survival Horror|Exploration|Interactive Fiction|Stealth|Survival|Action-Adventure,0,2026-12-07,1259510/ff7b95049639332b963778947dd22b81da126ab9/capsule_231x87.jpg
+1259510,Venge,2020-07-28,established,1,Horror,Horror|Survival Horror|Exploration|Interactive Fiction|Stealth|Survival|Action-Adventure,1,2026-12-07,1259510/ff7b95049639332b963778947dd22b81da126ab9/capsule_231x87.jpg
 1261880,Education,2020-04-23,established,2,Horror,Adventure|Horror|Puzzle|Gore|First-Person|Violent|Exploration,0,2026-12-07,1261880/e15c8a6a51d36de7740884469caab294f1a30a9c/capsule_231x87.jpg
-1263230,Cooking Companions,2021-10-07,established,2,Horror,Visual Novel|Horror|Anime|Dating Sim|Cute|Casual|Lore-Rich,0,2026-12-07,1263230/3d157ce4661f79b9e1c7259790b7efbbb40ffefd/capsule_231x87.jpg
-1264350,夜弦之音 - Echoes of Nocturnal Chords,2020-04-10,established,3,Horror,RPG|Adventure|Horror|Indie|Violent|Romance|Female Protagonist,0,2026-12-07,1264350/c7e4e0c71fc2cc629bd96808df5af92cfa092163/capsule_231x87.jpg
-1264740,Lucid Dream,2020-05-04,established,4,Horror,Free to Play|Adventure|Indie|Horror|Point & Click|Mystery|Anime,0,2026-12-07,1264740/capsule_231x87.jpg
-1266680,STROBO | Rave Horror,2020-10-28,established,3,Survival Horror,Psychedelic|Adventure|Survival Horror|Choices Matter|Multiple Endings|Mystery|Psychological Horror,0,2026-12-07,1266680/250f21f8dc22095816bf49e76bec7e9c504212d5/capsule_231x87.jpg
-1266690,Dark Deception: Monsters & Mortals,2020-11-02,established,2,Horror,Indie|Horror|Multiplayer|Action|PvP|Survival Horror|Casual,0,2026-12-07,1266690/capsule_231x87.jpg
+1263230,Cooking Companions,2021-10-07,established,2,Horror,Visual Novel|Horror|Anime|Dating Sim|Cute|Casual|Lore-Rich,1,2026-12-07,1263230/3d157ce4661f79b9e1c7259790b7efbbb40ffefd/capsule_231x87.jpg
+1264350,夜弦之音 - Echoes of Nocturnal Chords,2020-04-10,established,3,Horror,RPG|Adventure|Horror|Indie|Violent|Romance|Female Protagonist,1,2026-12-07,1264350/c7e4e0c71fc2cc629bd96808df5af92cfa092163/capsule_231x87.jpg
+1264740,Lucid Dream,2020-05-04,established,4,Horror,Free to Play|Adventure|Indie|Horror|Point & Click|Mystery|Anime,1,2026-12-07,1264740/capsule_231x87.jpg
+1266680,STROBO | Rave Horror,2020-10-28,established,3,Survival Horror,Psychedelic|Adventure|Survival Horror|Choices Matter|Multiple Endings|Mystery|Psychological Horror,1,2026-12-07,1266680/250f21f8dc22095816bf49e76bec7e9c504212d5/capsule_231x87.jpg
+1266690,Dark Deception: Monsters & Mortals,2020-11-02,established,2,Horror,Indie|Horror|Multiplayer|Action|PvP|Survival Horror|Casual,1,2026-12-07,1266690/capsule_231x87.jpg
 1267400,Test Of Courage,2020-10-26,established,4,Horror,Adventure|Indie|Exploration|Horror|Survival Horror|Psychological Horror|Puzzle,0,2026-12-07,1267400/capsule_231x87.jpg
 1268250,GAG,2020-08-07,established,4,Psychological Horror,Indie|Experimental|Interactive Fiction|Psychological Horror|Surreal|Story Rich|Horror,0,2026-12-07,1268250/capsule_231x87.jpg
-1269520,Let Me Out,2024-08-08,established,2,Horror,Action|Horror|Mystery|Creature Collector|Puzzle|Detective|Exploration,0,2026-12-07,1269520/capsule_231x87.jpg
-1269950,Buddy Simulator 1984,2021-02-18,established,1,Psychological Horror,Psychological Horror|Indie|Retro|Horror|Story Rich|Pixel Graphics|1980s,0,2026-12-07,1269950/9241a5faa2c7d31033c217af469f5a8fd397ccfa/capsule_231x87.jpg
-1271050,Shrine,2020-04-03,established,4,Horror,Action|FPS|Retro|Horror|Free to Play|First-Person|Lovecraftian,0,2026-12-07,1271050/capsule_231x87.jpg
-1273260,Corpse Party (2021),2021-10-20,established,1,Horror,Horror|Psychological Horror|Pixel Graphics|Choices Matter|Multiple Endings|Dark|Story Rich,0,2026-12-07,1273260/capsule_231x87.jpg
-1273480,The Highrise,2023-11-29,established,1,Survival Horror,Survival Horror|Open World|Crafting|First-Person|Stealth|Open World Survival Craft|Horror,0,2026-12-07,1273480/capsule_231x87.jpg
-1274360,幽灵高校(Ghost College),2021-05-28,established,1,Survival Horror,Survival Horror|RPG|2D Platformer|Action-Adventure|2D|Horror|Text-Based,0,2026-12-07,1274360/capsule_231x87.jpg
+1269520,Let Me Out,2024-08-08,established,2,Horror,Action|Horror|Mystery|Creature Collector|Puzzle|Detective|Exploration,1,2026-12-07,1269520/capsule_231x87.jpg
+1269950,Buddy Simulator 1984,2021-02-18,established,1,Psychological Horror,Psychological Horror|Indie|Retro|Horror|Story Rich|Pixel Graphics|1980s,1,2026-12-07,1269950/9241a5faa2c7d31033c217af469f5a8fd397ccfa/capsule_231x87.jpg
+1271050,Shrine,2020-04-03,established,4,Horror,Action|FPS|Retro|Horror|Free to Play|First-Person|Lovecraftian,1,2026-12-07,1271050/capsule_231x87.jpg
+1273260,Corpse Party (2021),2021-10-20,established,1,Horror,Horror|Psychological Horror|Pixel Graphics|Choices Matter|Multiple Endings|Dark|Story Rich,1,2026-12-07,1273260/capsule_231x87.jpg
+1273480,The Highrise,2023-11-29,established,1,Survival Horror,Survival Horror|Open World|Crafting|First-Person|Stealth|Open World Survival Craft|Horror,1,2026-12-07,1273480/capsule_231x87.jpg
+1274360,幽灵高校(Ghost College),2021-05-28,established,1,Survival Horror,Survival Horror|RPG|2D Platformer|Action-Adventure|2D|Horror|Text-Based,1,2026-12-07,1274360/capsule_231x87.jpg
 1274570,DEVOUR,2021-01-28,established,1,Horror,Horror|Online Co-Op|Multiplayer|Survival Horror|Sexual Content|Co-op|Psychological Horror,1,2026-12-07,1274570/2bb13acfb7a1803ce427263e03a00d005029b490/capsule_231x87.jpg
 1275660,Sanity of Morris,2021-03-23,established,1,Psychological Horror,Psychological Horror|Detective|First-Person|Action-Adventure|Survival Horror|Horror|Action,0,2026-12-07,1275660/capsule_231x87.jpg
-1275890,Baldi's Basics Plus,2020-06-11,established,2,Horror,Roguelike|Horror|Stealth|Procedural Generation|Funny|Retro|Indie,0,2026-12-07,1275890/5cd3a2d4ac7c4791eff386d4a68db8d684bd8080/capsule_231x87.jpg
+1275890,Baldi's Basics Plus,2020-06-11,established,2,Horror,Roguelike|Horror|Stealth|Procedural Generation|Funny|Retro|Indie,1,2026-12-07,1275890/5cd3a2d4ac7c4791eff386d4a68db8d684bd8080/capsule_231x87.jpg
 1277970,I'mitation The Eight Suicide Note,2020-04-19,established,2,Horror,Free to Play|Horror|Action|Indie|Multiplayer|FPS|Gore,0,2026-12-07,1277970/capsule_231x87.jpg
-1278150,Nayati River,2021-08-20,established,4,Survival Horror,Adventure|Zombies|Base Building|Survival Horror|Exploration|Post-apocalyptic|Combat,0,2026-12-07,1278150/capsule_231x87.jpg
+1278150,Nayati River,2021-08-20,established,4,Survival Horror,Adventure|Zombies|Base Building|Survival Horror|Exploration|Post-apocalyptic|Combat,1,2026-12-07,1278150/capsule_231x87.jpg
 1279330,Under Lock,2021-01-12,established,3,Horror,Early Access|Online Co-Op|Horror|Multiplayer|Co-op|Survival Horror|VR,0,2026-12-07,1279330/capsule_231x87.jpg
-1279700,Midnight Scenes: The Highway,2020-07-15,established,4,Horror,Point & Click|Adventure|Supernatural|Horror|Female Protagonist|Mystery|Psychological Horror,0,2026-12-07,1279700/f626695992d45a1df73b618d67a11e3761dde1d2/capsule_231x87.jpg
+1279700,Midnight Scenes: The Highway,2020-07-15,established,4,Horror,Point & Click|Adventure|Supernatural|Horror|Female Protagonist|Mystery|Psychological Horror,1,2026-12-07,1279700/f626695992d45a1df73b618d67a11e3761dde1d2/capsule_231x87.jpg
 1281200,The Walking Fish 2: Final Frontier,2020-06-01,established,3,Horror,Adventure|Indie|Horror|Surreal|Comedy|Experimental|Multiplayer,0,2026-12-07,1281200/capsule_231x87.jpg
 1281590,The Dark Pictures Anthology: House of Ashes,2021-10-21,established,2,Horror,Choices Matter|Horror|Multiple Endings|Survival Horror|Psychological Horror|Action-Adventure|Story Rich,0,2026-12-07,1281590/capsule_231x87.jpg
 1282200,The Test: Hypothesis Rising,2020-04-27,established,4,Horror,Simulation|Multiple Endings|Choices Matter|Horror|Visual Novel|Choose Your Own Adventure|Story Rich,0,2026-12-07,1282200/capsule_231x87.jpg
@@ -1522,7 +1522,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1726400,The Death | Thần Trùng,2022-09-14,established,1,Horror,Horror|Psychological Horror|Puzzle|Indie|Adventure|Casual|Realistic,0,2026-12-07,1726400/capsule_231x87.jpg
 1726870,Nebraska,2021-10-19,established,4,Survival Horror,Adventure|Puzzle|Exploration|Survival Horror|Horror|First-Person|Atmospheric,0,2026-12-07,1726870/capsule_231x87.jpg
 1728610,Beyond The Darkness,2024-11-14,established,1,Horror,Horror|Atmospheric|Puzzle Platformer|Action|Adventure|Dark|Singleplayer,0,2026-12-07,1728610/capsule_231x87.jpg
-1729140,Hired 2 Die,2025-01-31,established,4,Horror,Stealth|Atmospheric|Singleplayer|Horror|Online Co-Op|Multiplayer|Co-op,0,2026-12-07,1729140/67e97b9b5ade07a34c5b8bd73ad8a4c0991a00f6/capsule_231x87.jpg
+1729140,Hired 2 Die,2025-01-31,established,4,Horror,Stealth|Atmospheric|Singleplayer|Horror|Online Co-Op|Co-op|Multiplayer,0,2026-12-07,1729140/67e97b9b5ade07a34c5b8bd73ad8a4c0991a00f6/capsule_231x87.jpg
 1729740,Luto,2025-07-21,established,1,Psychological Horror,Psychological Horror|Walking Simulator|Story Rich|Dark|Cinematic|Exploration|Puzzle,0,2026-12-07,1729740/c985b1725956e2dd28ff59bbec652d6a622bfaee/capsule_231x87.jpg
 1729790,Escape From School,2021-09-07,established,5,Horror,Online Co-Op|Multiplayer|Puzzle|Adventure|Horror|Hidden Object|First-Person,0,2026-12-07,1729790/capsule_231x87.jpg
 1730140,LIGHT: Black Cat & Amnesia Girl,2022-04-14,established,4,Horror,Cats|Adventure|Puzzle|Horror|Atmospheric|Singleplayer|Cute,0,2026-12-07,1730140/capsule_231x87.jpg
@@ -1594,7 +1594,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1804170,Mimicry,2022-08-25,established,1,Horror,Horror|Comedy|Online Co-Op|Action|Sci-fi|Minigames|3D,0,2026-12-07,1804170/99beecf3e9bc1be40f774db63f6dcf50d28b13db/capsule_231x87.jpg
 1805040,Implements of Hell,2021-11-26,established,2,Psychological Horror,Walking Simulator|Psychological Horror|Atmospheric|Horror|Thriller|Realistic|Psychological,0,2026-12-07,1805040/capsule_231x87.jpg
 1805930,Pumpkin Eater,2021-11-17,established,2,Psychological Horror,Visual Novel|Psychological Horror|Casual|Thriller|Education|Dark|Atmospheric,0,2026-12-07,1805930/capsule_231x87.jpg
-1807080,Ghost Exile,2022-01-07,established,1,Horror,Horror|Online Co-Op|Co-op|Multiplayer|Psychological Horror|Action|Perma Death,0,2026-12-07,1807080/b432a0abf57a6e534235dc562631469a015ead15/capsule_231x87_alt_assets_1.jpg
+1807080,Ghost Exile,2022-01-07,established,1,Horror,Horror|Online Co-Op|Co-op|Multiplayer|Psychological Horror|Action|Perma Death,0,2026-12-07,1807080/capsule_231x87.jpg
 1807200,Mirror Forge,2022-12-06,established,1,Psychological Horror,Psychological Horror|Horror|Survival Horror|Survival|Dark|Psychological|First-Person,0,2026-12-07,1807200/capsule_231x87.jpg
 1807810,The Axis Unseen,2024-10-22,established,1,Horror,Horror|Action|Action-Adventure|Archery|Shooter|Mythology|Hunting,0,2026-12-07,1807810/6390f27aa65052bbd8219e00004be1632d25345f/capsule_231x87.jpg
 1808060,Obama Maze,2022-08-01,established,2,Horror,Free to Play|Horror|Psychological Horror|Exploration|Puzzle|3D|Strategy,0,2026-12-07,1808060/capsule_231x87.jpg
@@ -1725,7 +1725,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 1950200,Loathful,2024-04-03,established,1,Psychological Horror,Psychological Horror|Retro|Horror|Survival Horror|Stylized|Adventure|Exploration,0,2026-12-07,1950200/capsule_231x87.jpg
 1952590,Future Racer 2000,2023-05-22,established,1,Psychological Horror,Psychological Horror|Dark Humor|1980s|Walking Simulator|Surreal|Female Protagonist|Rhythm,0,2026-12-07,1952590/1133caaa17e518b237854909a4e2ada64fc651e5/capsule_231x87.jpg
 1952900,Traumada,2022-08-11,established,2,Horror,Adventure|Horror|Survival Horror|First-Person|Puzzle|Exploration|Lovecraftian,0,2026-12-07,1952900/capsule_231x87.jpg
-1953230,Whisper Mountain Outbreak,2025-08-11,established,3,Survival Horror,Early Access|Online Co-Op|Survival Horror|Isometric|2.5D|Zombies|Action Roguelike,0,2026-12-07,1953230/d185d90d429ba198b70c13cf0d0583c343cda487/capsule_231x87_alt_assets_4.jpg
+1953230,Whisper Mountain Outbreak,2025-08-11,established,3,Survival Horror,Early Access|Online Co-Op|Survival Horror|Isometric|2.5D|Zombies|Action Roguelike,0,2026-12-07,1953230/d185d90d429ba198b70c13cf0d0583c343cda487/capsule_231x87.jpg
 1956330,revere,2024-03-13,established,1,Survival Horror,Survival Horror|Point & Click|Lore-Rich|1980s|Singleplayer|Horror|Realistic,0,2026-12-07,1956330/e78e0689a2eae8c6d5e185de52f53e072fb66596/capsule_231x87.jpg
 1957300,The Sirena Expedition,2023-10-26,established,1,Horror,Horror|Platformer|Underwater|Atmospheric|Supernatural|2D Platformer|Retro,0,2026-12-07,1957300/capsule_231x87.jpg
 1959390,Fear the Spotlight,2024-10-22,established,2,Survival Horror,Adventure|Survival Horror|Atmospheric|Story Rich|Puzzle|Female Protagonist|Stealth,0,2026-12-07,1959390/f7f87dec1ddd48c32b2e124e050ff57a456267e2/capsule_231x87.jpg
@@ -1832,7 +1832,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 2101960,Cronos: The New Dawn,2025-09-05,established,1,Survival Horror,Survival Horror|Horror|Sci-fi|Third-Person Shooter|Combat|Post-apocalyptic|Difficult,0,2026-12-07,2101960/a1c111cb6fdc5dd1d3236b0f48abc327338c491d/capsule_231x87_alt_assets_6.jpg
 2103020,Frightened,2023-04-30,established,2,Horror,Early Access|Horror|Multiplayer|Online Co-Op|Survival Horror|Co-op|Dark,0,2026-12-07,2103020/capsule_231x87.jpg
 2103680,Mediterranea Inferno,2023-08-24,established,4,Horror,Visual Novel|LGBTQ+|Choose Your Own Adventure|Horror|Comic Book|Romance|Surreal,0,2026-12-07,2103680/capsule_231x87.jpg
-2104080,Discharge Pending,2026-11-27,new_release,1,Psychological Horror,Psychological Horror|Horror|First-Person|Atmospheric|Mystery|Singleplayer|Walking Simulator,0,2026-12-07,2104080/237d3cb9387d629b09d527cbded978cf4320239f/capsule_231x87.jpg
+2104080,Discharge Pending,2026-11-27,new_release,1,Psychological Horror,Psychological Horror|Horror|First-Person|Atmospheric|Mystery|Singleplayer|Walking Simulator,1,2026-12-07,2104080/237d3cb9387d629b09d527cbded978cf4320239f/capsule_231x87.jpg
 2105660,I live under your house.,2022-10-31,established,1,Horror,Horror|Exploration|CRPG|Visual Novel|Hidden Object|Point & Click|Interactive Fiction,0,2026-12-07,2105660/capsule_231x87.jpg
 2106810,The Forest of Drizzling Rain,2022-11-16,established,3,Horror,RPG|Adventure|Horror|2D|Pixel Graphics|Action-Adventure|Anime,0,2026-12-07,2106810/capsule_231x87.jpg
 2106840,PARANORMASIGHT: The Seven Mysteries of Honjo,2023-03-08,established,3,Horror,Visual Novel|Adventure|Horror|Anime|Simulation|Text-Based|Supernatural,0,2026-12-07,2106840/capsule_231x87.jpg
@@ -1848,7 +1848,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 2118130,Chicken Feet,2022-10-24,established,2,Horror,Adventure|Horror|Psychological Horror|Stealth|Action|Story Rich|Atmospheric,0,2026-12-07,2118130/capsule_231x87.jpg
 2118540,My Big Sister: Remastered,2022-10-25,established,1,Horror,Horror|Psychological Horror|Story Rich|Dark Comedy|Dark Humor|Exploration|Puzzle,0,2026-12-07,2118540/capsule_231x87.jpg
 2118910,The Chaput's Baby,2022-09-26,established,1,Horror,Horror|Supernatural|Mystery|Demons|Dark|Psychological Horror|First-Person,0,2026-12-07,2118910/fbd9016248ee24f59a9034b629e19496ea903df8/capsule_231x87.jpg
-2119830,MISERY,2025-10-23,established,5,Survival Horror,Survival|Online Co-Op|Open World Survival Craft|Post-apocalyptic|Survival Horror|Multiplayer|Sandbox,0,2026-12-07,2119830/9ac5fcd5ec0de485a101d31385aeb4c7ca6fdbd5/capsule_231x87.jpg
+2119830,MISERY,2025-10-23,established,5,Survival Horror,Survival|Online Co-Op|Post-apocalyptic|Open World Survival Craft|Survival Horror|Multiplayer|Sandbox,0,2026-12-07,2119830/9ac5fcd5ec0de485a101d31385aeb4c7ca6fdbd5/capsule_231x87.jpg
 2119940,Her World,2022-10-06,established,3,Horror,Visual Novel|Dating Sim|Horror|Casual|Cute|Romance|Anime,0,2026-12-07,2119940/capsule_231x87.jpg
 2120900,Fears to Fathom - Carson House,2023-01-09,established,1,Psychological Horror,Psychological Horror|Horror|Atmospheric|Episodic|Adventure|Crime|Story Rich,0,2026-12-07,2120900/capsule_231x87.jpg
 2121490,Otome Legends,2023-02-08,established,3,Psychological Horror,Visual Novel|Otome|Psychological Horror|Anime|Horror|Dating Sim|Comedy,0,2026-12-07,2121490/capsule_231x87.jpg
@@ -2118,6 +2118,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 2429720,Effugium,2023-07-03,established,2,Horror,Atmospheric|Horror|Walking Simulator|Exploration|First-Person|Psychological Horror|Free to Play,0,2026-12-07,2429720/capsule_231x87.jpg
 2430510,Pyramid Curse,2023-09-20,established,1,Horror,Horror|Atmospheric|1990's|Dark|Casual|Adventure|Point & Click,0,2026-12-07,2430510/capsule_231x87.jpg
 2430900,Among Ashes,2024-12-09,established,1,Horror,Horror|Psychological Horror|Survival Horror|First-Person|Dark|Atmospheric|FPS,0,2026-12-07,2430900/e42debb3bb47511ec0bf4682c275ab34f6766916/capsule_231x87.jpg
+2430980,Staircase55: A SCP-087 Story,2026-12-10,new_release,2,Horror,Adventure|Horror|Psychological Horror|Survival Horror|Psychological|Simulation|Multiple Endings,0,2026-12-10,2430980/5c81c9371c18a51095aa17d13fa117e73b192b98/capsule_231x87.jpg
 2431070,98xx,2023-05-29,established,2,Horror,Simulation|Horror|Point & Click|Psychological Horror|Puzzle|2D Platformer|Dark,0,2026-12-07,2431070/capsule_231x87.jpg
 2431100,That Which Gave Chase,2023-06-23,established,2,Horror,Atmospheric|Horror|Dogs|First-Person|Dark|Action-Adventure|Walking Simulator,0,2026-12-07,2431100/c1b8571ac48d621f9740e9bdb8b3b76c05641b35/capsule_231x87.jpg
 2431840,Cannibal Tales - Episode 1,2024-05-07,established,3,Horror,Adventure|Visual Novel|Horror|Indie|Psychological Horror|Female Protagonist|Multiple Endings,0,2026-12-07,2431840/546cccb19256447f5b825e8741e8d4503be12e9a/capsule_231x87.jpg
@@ -2328,14 +2329,14 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 2714970,Backrooms Media,2025-12-16,established,4,Psychological Horror,Co-op|Multiplayer|Casual|Psychological Horror|Horror|Online Co-Op|Survival Horror,0,2026-12-07,2714970/ebf5fb603016fae1510272ec11fee041f57a7559/capsule_231x87.jpg
 2715280,Meet Your Oshi,2024-01-05,established,1,Horror,Horror|Robots|Survival Horror|Simulation|Point & Click|First-Person|Strategy,0,2026-12-07,2715280/capsule_231x87.jpg
 2716110,[Chilla's Art] Jisatsu | 自撮,2023-12-15,established,1,Horror,Horror|Psychological Horror|Immersive Sim|Realistic|Demons|First-Person|Atmospheric,0,2026-12-07,2716110/capsule_231x87.jpg
-2716830,Don't Fret,2026-12-08,new_release,1,Horror,Horror|Psychological Horror|Survival Horror|Puzzle|Stealth|First-Person|Story Rich,0,2026-12-08,2716830/fcdbf22fc373fab1ffdfdfe129870db20d6bec88/capsule_231x87.jpg
+2716830,Don't Fret,2026-12-08,new_release,4,Survival Horror,Exploration|Puzzle|Action-Adventure|Survival Horror|Strategy|3D|First-Person,0,2026-12-08,2716830/fcdbf22fc373fab1ffdfdfe129870db20d6bec88/capsule_231x87.jpg
 2719940,The Bonerooms,2024-10-30,established,1,Horror,Horror|Multiplayer|Free to Play|First-Person|Action|Surreal|Casual,0,2026-12-07,2719940/dadfff22315f568a48c5bc4fae08c5889a61bc3d/capsule_231x87.jpg
 2720430,Deteriorate.1,2024-01-19,established,3,Horror,RPG|Side Scroller|Horror|Puzzle|Difficult|2D|Dialogue Heavy,0,2026-12-07,2720430/capsule_231x87.jpg
 2720950,Grunn,2024-10-04,established,1,Horror,Horror|Multiple Endings|Choices Matter|Mystery|Simulation|Adventure|Farming Sim,0,2026-12-07,2720950/a26eced2b28791c5a714366fd818b4e70a1ca893/capsule_231x87.jpg
 2722680,The Winter Mind,2025-09-07,established,3,Psychological Horror,Pixel Graphics|Visual Novel|Psychological Horror|Minimalist|Interactive Fiction|2D|Surreal,0,2026-12-07,2722680/997a62d3a6f9fe0a1e67bd2bfa00003b273ae96d/capsule_231x87.jpg
 2726490,Hamster Hunter,2023-12-31,established,3,Psychological Horror,Exploration|Arcade|Psychological Horror|Action-Adventure|3D|First-Person|Horror,0,2026-12-07,2726490/capsule_231x87.jpg
 2734830,Joy Land,2024-04-25,established,1,Horror,Horror|Detective|Puzzle|Psychological Horror|Mystery|Adventure|Exploration,0,2026-12-07,2734830/capsule_231x87.jpg
-2735850,Wilderdark,2026-11-10,new_release,4,Survival Horror,Exploration|Dinosaurs|Mystery|Survival Horror|Investigation|Sci-fi|Singleplayer,0,2026-12-07,2735850/b843c5ec5707abf2b53ec98fe2018524838cec4a/capsule_231x87.jpg
+2735850,Wilderdark,2026-11-10,new_release,4,Survival Horror,Exploration|Dinosaurs|Mystery|Survival Horror|Investigation|Sci-fi|Singleplayer,1,2026-12-07,2735850/b843c5ec5707abf2b53ec98fe2018524838cec4a/capsule_231x87.jpg
 2736020,Fuck You Witch,2024-03-29,established,1,Horror,Horror|Story Rich|Psychological Horror|Atmospheric|Realistic|First-Person|Dark,0,2026-12-07,2736020/capsule_231x87.jpg
 2737580,The Lancaster Leak - Entity Exam,2024-02-05,established,1,Horror,Horror|Action|Text-Based|2D|1980s|Linear|1990's,0,2026-12-07,2737580/capsule_231x87.jpg
 2738050,エスカレーター | Escalator,2024-01-06,established,4,Horror,Adventure|Walking Simulator|Simulation|Horror|3D|First-Person|Singleplayer,0,2026-12-07,2738050/capsule_231x87.jpg
@@ -2569,7 +2570,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 2967860,MY ADAPTATION IN(TO) HUMAN,2024-05-14,established,2,Horror,Adventure|Horror|Point & Click|Visual Novel|Simulation|Interactive Fiction|Exploration,0,2026-12-07,2967860/capsule_231x87.jpg
 2968020,Deep Inside,2024-11-01,established,4,Horror,Indie|Action|Adventure|Horror|Psychological Horror,0,2026-12-07,2968020/b3488db38bfd5867ec248c1a20e6faeae254981e/capsule_231x87.jpg
 2968170,Hazing - Night Shift,2024-05-28,established,1,Horror,Horror|Supernatural|Psychological Horror|Psychological|Simulation|Dark|Realistic,0,2026-12-07,2968170/capsule_231x87.jpg
-2968230,RUN Gor I,2026-11-26,new_release,2,Horror,Early Access|Horror|Building|Singleplayer|Survival Horror|Jump Scare|Psychological Horror,1,2026-12-07,2968230/3df4f458ec16236d0b43094ded21631d9215363d/capsule_231x87.jpg
+2968230,RUN Gor I,2026-11-26,new_release,2,Horror,Early Access|Horror|Psychological Horror|Singleplayer|Survival Horror|Jump Scare|Solitaire,0,2026-12-07,2968230/3df4f458ec16236d0b43094ded21631d9215363d/capsule_231x87.jpg
 2969160,除邪(CHUXIE),2024-07-28,established,3,Horror,Adventure|Action|Horror|FPS|Action-Adventure|Surreal|Realistic,0,2026-12-07,2969160/capsule_231x87.jpg
 2971610,HOLE,2024-11-28,established,3,Horror,FPS|Extraction Shooter|Horror|Indie|Singleplayer|Psychological Horror|Surreal,0,2026-12-07,2971610/capsule_231x87.jpg
 2971900,Welcome to Dustown,2025-04-12,established,1,Psychological Horror,Psychological Horror|Online Co-Op|Horror|Multiplayer|FPS|First-Person|1980s,0,2026-12-07,2971900/capsule_231x87.jpg
@@ -2664,7 +2665,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3069620,Dog,2024-07-10,established,5,Psychological Horror,Incremental|Cute|Simulation|2D|Psychological Horror|Horror|Idler,0,2026-12-07,3069620/capsule_231x87.jpg
 3070370,Invasion of The Halloween Fiends,2024-10-01,established,1,Horror,Horror|Thriller|Dark Comedy|1990's|Psychological Horror|Retro|Aliens,0,2026-12-07,3070370/capsule_231x87.jpg
 3070500,Coin,2024-07-19,established,3,Psychological Horror,Free to Play|Incremental|Psychological Horror|Simulation|Horror|Action|Survival Horror,0,2026-12-07,3070500/capsule_231x87.jpg
-3070520,Granny: Escape Together,2024-12-06,established,1,Horror,Horror|Survival Horror|Multiplayer|Atmospheric|Hidden Object|Puzzle|PvP,0,2026-12-07,3070520/8dd94951d3104295b155000a04c81cece5505a97/capsule_231x87_alt_assets_0.jpg
+3070520,Granny: Escape Together,2024-12-06,established,1,Horror,Horror|Survival Horror|Multiplayer|Atmospheric|Hidden Object|Puzzle|PvP,0,2026-12-07,3070520/9defa5ebc6f9cc4c6150f8514d46c991cf9da41c/capsule_231x87.jpg
 3072120,Backrooms Lost Runners,2026-06-17,established,2,Survival Horror,Early Access|Survival Horror|Online Co-Op|Horror|Exploration|First-Person|Co-op,0,2026-12-07,3072120/5ba78aba55893418b1ef6d20574ee3eea2d0e911/capsule_231x87.jpg
 3072450,FAKEBOOK,2024-11-10,established,5,Psychological Horror,Mystery|Story Rich|Investigation|Visual Novel|Psychological Horror|Horror|Interactive Fiction,0,2026-12-07,3072450/1bb7840bbac6921613051709093aece06e2f075b/capsule_231x87.jpg
 3073900,SLACKJAW,2025-08-08,established,4,Horror,Exploration|Escape Room|Stealth|Horror|First-Person|Dark|3D,0,2026-12-07,3073900/eab134feb099d9bd8cfacf356757554c42532b71/capsule_231x87.jpg
@@ -2738,7 +2739,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3146120,Ayasa: Shadows of Silence,2025-11-28,established,1,Psychological Horror,Psychological Horror|Puzzle Platformer|Surreal|Horror|Philosophical|Atmospheric|Dark,0,2026-12-07,3146120/669e5e151fb525cf88f214b12457a0a3bf97bcd8/capsule_231x87.jpg
 3147190,Julian & Friends,2025-01-03,established,3,Horror,Singleplayer|Point & Click|Horror|2D|Cartoon|Cartoony|Cinematic,0,2026-12-07,3147190/4a12a59df5e8e27f342413f210f1d83ca87876ff/capsule_231x87.jpg
 3147870,In My Head,2024-09-05,established,2,Horror,Adventure|Horror|Psychological Horror|Walking Simulator|First-Person|Atmospheric|Supernatural,0,2026-12-07,3147870/a1af758bd467442f546ff7ca223756bbef98806a/capsule_231x87.jpg
-3148090,Safe House,2026-11-24,new_release,1,Psychological Horror,Psychological Horror|Horror|Story Rich|Choices Matter|Multiple Endings|Resource Management|Atmospheric,0,2026-12-07,3148090/13b4beba991bcc7a11dfadd4017c05a5ced550ce/capsule_231x87.jpg
+3148090,Safe House,2026-11-24,new_release,1,Psychological Horror,Psychological Horror|Horror|Story Rich|Choices Matter|Multiple Endings|Resource Management|Atmospheric,1,2026-12-07,3148090/13b4beba991bcc7a11dfadd4017c05a5ced550ce/capsule_231x87.jpg
 3148790,MiSa,2025-01-16,established,3,Horror,Anime|Casual|Horror|First-Person|Parody |Souls-like|Linear,0,2026-12-07,3148790/a287fbb12b81f6dbbcae3d4ce07ea0fcc41a6e8b/capsule_231x87.jpg
 3150720,Mint's Hints,2024-10-01,established,3,Survival Horror,Action|Adventure|Survival Horror|Action-Adventure|Puzzle|Cartoony|Walking Simulator,0,2026-12-07,3150720/2d518301ebd3c8e1e0716f1f8baace538f3acbfc/capsule_231x87.jpg
 3151400,Liminal Universe,2024-11-12,established,3,Psychological Horror,Exploration|Walking Simulator|Psychological Horror|3D|First-Person|Surreal|Horror,0,2026-12-07,3151400/ae856e7bd107d1e5ffa314d80cc0e5a9cff0a3ce/capsule_231x87.jpg
@@ -2986,7 +2987,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3453910,Happy's Humble Burger Cult,2026-07-16,established,4,Horror,Online Co-Op|Simulation|Cooking|Horror|Comedy|Atmospheric|Dark Humor,0,2026-12-07,3453910/82f49306f782189b4ee78fc69ac219774f75b67f/capsule_231x87.jpg
 3459210,Veil of Sanity,2025-04-01,established,3,Horror,Exploration|First-Person|Horror|Action-Adventure|Action|Psychological Horror|Story Rich,0,2026-12-07,3459210/1cbc302671f8cdc125b289bcc4881a6455453ea6/capsule_231x87.jpg
 3459340,Lacey's Flash Games,2026-10-31,established,1,Psychological Horror,Psychological Horror|Cute|Horror|Point & Click|Puzzle|Action|Singleplayer,0,2026-12-07,3459340/ec041afee0a968355562ff321c045c5f13c1bd23/capsule_231x87.jpg
-3460230,Rake: The lake,2026-11-16,new_release,1,Survival Horror,Survival Horror|Online Co-Op|Hunting|First-Person|Atmospheric|Horror|3D,1,2026-12-07,3460230/eac9d181744bebedfc558be441cf9690dbab8e43/capsule_231x87.jpg
+3460230,Rake: The lake,2026-11-16,new_release,1,Survival Horror,Survival Horror|Online Co-Op|Hunting|First-Person|Atmospheric|Horror|3D,0,2026-12-07,3460230/eac9d181744bebedfc558be441cf9690dbab8e43/capsule_231x87.jpg
 3460910,Whale Flesh,2025-02-10,established,2,Psychological Horror,Adventure|Psychological Horror|Horror|Dystopian |Indie|Atmospheric|Short,0,2026-12-07,3460910/e6d72aa17fec637e8709bd78fcfa1820bc455e8c/capsule_231x87.jpg
 3461060,New Face On The Block,2026-02-02,established,2,Psychological Horror,Atmospheric|Psychological Horror|Horror|First-Person|Realistic|Thriller|Walking Simulator,0,2026-12-07,3461060/1ecfe56101b10298c9aec22ae9efe07adfb7d49e/capsule_231x87.jpg
 3461300,I'm Truely a Good Guy!,2025-04-01,established,5,Horror,Social Deduction|Casual|Dark|First-Person|Horror|Cartoony|Sci-fi,0,2026-12-07,3461300/b7f8434c0e28ce8e7bc008fb92eebdf2737518c3/capsule_231x87.jpg
@@ -3080,13 +3081,12 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3611760,Hypnostasis,2026-10-15,established,1,Psychological Horror,Psychological Horror|FPS|Nonlinear|Surreal|Resource Management|Multiple Endings|Crafting,0,2026-12-07,3611760/7e5f2993e56e0b51140df35a44cc77f2badfca8b/capsule_231x87.jpg
 3612850,The Lightkeeper,2025-09-07,established,1,Horror,Horror|Adventure|Atmospheric|Psychological Horror|Dark|Exploration|Cinematic,0,2026-12-07,3612850/12324f8faa81c5175bd986db8bcb47afda261862/capsule_231x87.jpg
 3614720,鬼灵的冒险GUILING's Adventure,2025-08-20,established,1,Survival Horror,Survival Horror|Puzzle|Zombies|Adventure|Horror|Battle Royale|RPG,0,2026-12-07,3614720/d5d69ab9040b4371649209c3a239ad88c0e29642/capsule_231x87.jpg
-3616260,"MAZEBOUND: Hunt, Gather, Run!",2026-05-13,established,5,Horror,Survival|Multiplayer|Co-op|Singleplayer|Horror|Action|Adventure,0,2026-12-07,3616260/73ff0330648548012c8450e0f9f3653309d25966/capsule_231x87.jpg
+3616260,"MAZEBOUND: Hunt, Gather, Run!",2026-05-13,established,5,Horror,Survival|Multiplayer|Co-op|Singleplayer|Horror|Action|Adventure,0,2026-12-07,3616260/2054b2fd2945243aa5c874116da7883c6cafc3ff/capsule_231x87_alt_assets_0.jpg
 3620240,Yots,2026-10-16,new_release,4,Survival Horror,Early Access|Action|Action-Adventure|Survival Horror|Action Roguelike|Third Person|Co-op,0,2026-12-07,3620240/335cb5a53c43042b729c698e6d32f0b32dfaeb05/capsule_231x87.jpg
 3620600,QuattroMan,2025-05-08,established,2,Horror,Adventure|Horror|First-Person|Modern|3D Platformer|Free to Play|Action-Adventure,0,2026-12-07,3620600/ca7a21055fd8d5e0e9d994183227c69836324b94/capsule_231x87.jpg
 3622230,MOONROT,2026-02-19,established,1,Horror,Horror|Exploration|Space|Sci-fi|Action-Adventure|3D|Retro,0,2026-12-07,3622230/6f05fc5243f9407a76ec5bae122be284e841181a/capsule_231x87.jpg
 3622920,Green Pond Town,2026-01-27,established,5,Psychological Horror,Adventure|Puzzle|Indie|Point & Click|Psychological Horror|Exploration|Noir,0,2026-12-07,3622920/fd9ff2adb453fd556baaf2a37746a008985a210a/capsule_231x87.jpg
 3624790,Letter Lost,2026-06-10,established,2,Horror,Mystery|Horror|Story Rich|Dark|Adventure|Choices Matter|Puzzle,0,2026-12-07,3624790/13f87c78e1f5f407695ff567b0ff69e11b9f4730/capsule_231x87.jpg
-3627560,Bounty Hunter Horrors,2026-10-10,new_release,1,Survival Horror,Survival Horror|Action|Adventure|Horror|Online Co-Op|Multiplayer|Singleplayer,0,2026-12-07,3627560/7fb5a4baa22ac31375ffeab6701c92c87dc262af/capsule_231x87.jpg
 3628640,Marked Souls,2026-10-25,new_release,1,Psychological Horror,Psychological Horror|Visual Novel|Choices Matter|Mystery|Atmospheric|Interactive Fiction|Choose Your Own Adventure,0,2026-12-07,3628640/dbc381e630244a0391ee89ead59d72fa7b5cb5d0/capsule_231x87.jpg
 3629200,Synthesis of Corruption,2026-01-26,established,1,Horror,Horror|Survival Horror|First-Person|Sci-fi|FPS|Exploration|1990's,0,2026-12-07,3629200/9859f24aeb62c366ba62a764810f117aa9dbcdec/capsule_231x87.jpg
 3629290,Paragnosia: Museum,2026-03-30,established,1,Psychological Horror,Psychological Horror|Hidden Object|Atmospheric|Time Manipulation|Stealth|Puzzle|Horror,0,2026-12-07,3629290/9766ee85a329428e63f18e438317fff924622466/capsule_231x87.jpg
@@ -3164,7 +3164,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3751490,Sitter,2026-11-12,new_release,1,Psychological Horror,Psychological Horror|Adventure|Dark|Horror|Atmospheric|Psychological|Simulation,1,2026-12-07,3751490/8a0d94b9bc0f842e1c7fbb88caac36ecd79571ec/capsule_231x87.jpg
 3751730,Loan Shark,2025-08-08,established,3,Psychological Horror,Adventure|Fishing|Psychological Horror|Story Rich|Dark Humor|3D|Interactive Fiction,0,2026-12-07,3751730/3f22860a6bd06f389cc0709d6948c0a172ef8d64/capsule_231x87.jpg
 3754180,The Test: Reimagined,2026-02-09,established,3,Psychological Horror,Simulation|Choices Matter|Psychological Horror|Visual Novel|Multiple Endings|Choose Your Own Adventure|Dialogue Heavy,0,2026-12-07,3754180/81b1570fb90e823825c2c4b5c11c3e3c46356993/capsule_231x87.jpg
-3758440,Maja Island,2026-10-26,new_release,1,Survival Horror,Survival Horror|Horror|Open World|First-Person|Sailing|Adventure|Action,0,2026-12-07,3758440/c80ae916489f21d371af786bc9272900bd8509eb/capsule_231x87.jpg
+3758440,Maja Island,2026-10-26,new_release,1,Survival Horror,Survival Horror|Horror|Open World|First-Person|Sailing|Adventure|Action,0,2026-12-07,3758440/464b7c17ddc40be5950b8d7a675e7ed6db736586/capsule_231x87_alt_assets_0.jpg
 3759670,no fox season,2026-07-24,established,2,Horror,Visual Novel|Horror|Anime|Psychological Horror|Female Protagonist|2D|Cute,0,2026-12-07,3759670/f495334f8d4edae3d35b3ba2ac6405d03e8ff7f2/capsule_231x87.jpg
 3761810,ミガカミカガミ -reviver-,2025-07-31,established,2,Horror,Free to Play|Horror|Adventure|RPG|JRPG|2D|2D Platformer,0,2026-12-07,3761810/b0e1ca3fe15d6b7c0a60656310fdc2ad62ad0ade/capsule_231x87.jpg
 3761880,Night Shippers,2026-04-06,established,2,Horror,Online Co-Op|Horror|Multiplayer|Comedy|Funny|Survival Horror|Roguelite,0,2026-12-07,3761880/5ab58c5ad20b11e482d1572036e1ba9ce18d52ad/capsule_231x87.jpg
@@ -3184,7 +3184,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3788120,The Island of Doctor Morose,2026-05-14,established,3,Survival Horror,2D|Cartoon|Survival Horror|Point & Click|Lovecraftian|Adventure|Stylized,0,2026-12-07,3788120/c370dc0a16c9b8201a55f91a83d499f0919e038a/capsule_231x87.jpg
 3795720,The Night Is Long,2025-09-12,established,4,Lovecraftian,Singleplayer|Exploration|Short|Lovecraftian|Horror|Psychological Horror|Free to Play,0,2026-12-07,3795720/6c0512a9a43381d64e6e59d103c581b41aaa2813/capsule_231x87.jpg
 3795760,Burger Bots Inc.,2026-06-17,established,3,Horror,Cooking|Online Co-Op|Horror|Comedy|Multiplayer|Tabletop|Co-op,0,2026-12-07,3795760/09ca2c3a2d161490182e04fa5e1fc7d1ff0e390f/capsule_231x87.jpg
-3797790,Abyssal Lapidary,2026-12-09,new_release,2,Lovecraftian,Job Simulator|Lovecraftian|Immersive Sim|Crafting|RPG|Shop Keeper|Collectathon,0,2026-12-09,3797790/3ec43ca831cfadded8de061689747338c5055f57/capsule_231x87.jpg
+3797790,Abyssal Lapidary,2026-12-09,established,2,Lovecraftian,Job Simulator|Lovecraftian|Crafting|RPG|Immersive Sim|Shop Keeper|Collectathon,0,2026-12-09,3797790/3ec43ca831cfadded8de061689747338c5055f57/capsule_231x87.jpg
 3799100,SIDE EFFECTS,2025-11-21,established,3,Horror,Strategy|Gambling|Horror|Dark|3D|Multiplayer|First-Person,0,2026-12-07,3799100/d70fbe162144673586a57de1e47c8298d6ec7c29/capsule_231x87.jpg
 3800140,Whispering Fog,2025-11-10,established,1,Horror,Horror|Psychological Horror|Dark|Atmospheric|First-Person|Singleplayer|Realistic,0,2026-12-07,3800140/f259be2d9f4648556e2aa0d2d051889eb9b3a1f3/capsule_231x87.jpg
 3802770,BLOODVILLE,2026-10-22,new_release,2,Psychological Horror,Boomer Shooter|Psychological Horror|FPS|Shooter|3D|First-Person|Horror,0,2026-12-07,3802770/3f6be10e5435e5fd5dd92ff09c797c5c7260bd46/capsule_231x87.jpg
@@ -3261,7 +3261,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 3906770,HorrorToleranceTest,2025-08-19,established,1,Horror,Horror|Action|First-Person|3D|Singleplayer|Gore|Indie,0,2026-12-07,3906770/8c021c1deb7a4227e1fca6c0cb225f4bf0034a2e/capsule_231x87.jpg
 3908200,背后3:阴戏,2025-09-26,established,1,Horror,Horror|Thriller|Psychological Horror|RPG|Survival Horror|Supernatural|FMV,0,2026-12-07,3908200/f41c8b518fa2ae6794b8ae5b4feaba380a726980/capsule_231x87.jpg
 3908270,Letherfall,2025-12-19,established,1,Horror,Horror|Psychological Horror|Survival Horror|Cinematic|Psychological|First-Person|Atmospheric,0,2026-12-07,3908270/4fa883bb458af921f8ac1d6ee454b633db669f54/capsule_231x87.jpg
-3908940,Inferno Protocol,2026-08-28,established,2,Horror,Early Access|Horror|Survival|Survival Horror|Co-op|Adventure|Online Co-Op,0,2026-12-07,3908940/82e9a433a0320f70eb6e6a898a68f59001c73147/capsule_231x87.jpg
+3908940,Inferno Protocol,2026-08-28,established,4,Horror,Early Access|Survival|Co-op|Horror|Survival Horror|Adventure|Online Co-Op,0,2026-12-07,3908940/82e9a433a0320f70eb6e6a898a68f59001c73147/capsule_231x87.jpg
 3909960,Dementium: The Ward,2025-10-27,established,1,Survival Horror,Survival Horror|Gore|Survival|Psychological Horror|Horror|Retro|Psychological,0,2026-12-07,3909960/e20ca38146611a3c7bc00a4a70787f927ba18e51/capsule_231x87.jpg
 3911240,Shawarma Hell,2026-10-30,new_release,2,Horror,Simulation|Horror|Singleplayer|3D|Action|Cartoon|Cartoony,0,2026-12-07,3911240/57d283475cb5c918c3495f96d48a5f568acf8ab7/capsule_231x87.jpg
 3912310,blank_01,2025-08-13,established,2,Psychological Horror,Walking Simulator|Psychological Horror|Horror|Psychedelic|Pixel Graphics|Psychological|Adventure,0,2026-12-07,3912310/bbdcbb31e67a2c75e8db45e70e531127bf8eb803/capsule_231x87.jpg
@@ -3334,7 +3334,6 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4021380,Absum,2025-10-23,established,2,Horror,Simulation|Horror|Walking Simulator|Singleplayer|Realistic|Linear|Indie,0,2026-12-07,4021380/5d71168e89a5852931dd234cc514e50ac5817403/capsule_231x87.jpg
 4022710,Shadows Of Thornkeep,2026-10-28,new_release,5,Horror,RPG|Party-Based RPG|Dungeon Crawler|Pixel Graphics|Horror|Turn-Based Combat|Singleplayer,0,2026-12-07,4022710/b62bb96aa7a665152ff260d6f083ef24fb354f02/capsule_231x87.jpg
 4024440,Haunted Heist,2026-10-12,established,2,Horror,Party Game|Horror|Action|Funny|PvP|FPS|Heist,0,2026-12-07,4024440/ab9001bb1f70b895aa84db581e49fc19b9acef11/capsule_231x87.jpg
-4025270,Sancta,2026-10-30,new_release,1,Psychological Horror,Psychological Horror|Horror|Psychological|Atmospheric|Medieval|Dungeon Crawler|Action-Adventure,0,2026-12-07,4025270/3fa48352c676eac3280747253627fb8db1eb3f21/capsule_231x87.jpg
 4025330,林葬屋前传：冥声,2025-10-25,established,3,Horror,Story Rich|Choices Matter|Horror|Casual|Psychological Horror|Survival Horror|FMV,0,2026-12-07,4025330/cd01cdc43b346e348ebc121009946f3f4a74fa6e/capsule_231x87.jpg
 4027820,Asylium,2026-10-27,new_release,1,Psychological Horror,Psychological Horror|Puzzle|Horror|Escape Room|Stealth|First-Person|Atmospheric,0,2026-12-07,4027820/d1144666bc8ca06eb883c819a9167ddea76aa925/capsule_231x87.jpg
 4028600,TERPENIE,2025-10-17,established,1,Horror,Horror|Adventure|Walking Simulator|Multiplayer|Exploration|3D|Hidden Object,0,2026-12-07,4028600/ad34224c46a585750d5cc901064b8b9be8c1c61c/capsule_231x87.jpg
@@ -3342,7 +3341,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4034000,Box of Broken Nails,2025-11-11,established,1,Psychological Horror,Psychological Horror|Psychological|Atmospheric|Exploration|Horror|Action|Surreal,0,2026-12-07,4034000/72e17f7b2b05ff2ccaf5034f48528a8f58db6d64/capsule_231x87.jpg
 4042160,Static Dread: The Submarine,2026-08-14,established,1,Psychological Horror,Psychological Horror|Horror|Story Rich|Atmospheric|Retro|Lovecraftian|Indie,0,2026-12-07,4042160/61264d5c6f70f1da9fc59b783efbf973a5293441/capsule_231x87.jpg
 4043580,RADZIMA,2026-11-12,new_release,5,Horror,Early Access|Action|Indie|Survival|Horror|Co-op|Stealth,0,2026-12-07,4043580/c5680995da13efce4af36937f81d409a28588cb2/capsule_231x87.jpg
-4044900,Evades X,2026-11-19,new_release,4,Horror,Difficult|Multiplayer|Parkour|Horror|2D|Indie|Exploration,1,2026-12-07,4044900/02d203e7c823e4d9f48488d833f02facc7c381c2/capsule_231x87.jpg
+4044900,Evades X,2026-11-19,new_release,4,Horror,Difficult|Multiplayer|Parkour|Horror|2D|Indie|Exploration,0,2026-12-07,4044900/02d203e7c823e4d9f48488d833f02facc7c381c2/capsule_231x87.jpg
 4046950,Uh Oh!,2025-12-11,established,1,Horror,Horror|Survival Horror|Adventure|Puzzle|First-Person|Dark|Action,0,2026-12-07,4046950/d91462a87f75c615399d3be1276b408f9c6f093c/capsule_231x87.jpg
 4053130,Abyss Depth: Control,2026-10-29,new_release,2,Horror,Point & Click|Horror|Anime|Simulation|Time Management|Survival Horror|2D,0,2026-12-07,4053130/a5c87c79cc2e0043ccdb59e5646a9cb690d656b5/capsule_231x87.jpg
 4057670,The Midnighters,2026-10-28,new_release,2,Horror,Online Co-Op|Horror|Psychological Horror|Survival Horror|Co-op|Exploration|Puzzle,0,2026-12-07,4057670/92acb5983e383884484603c0629192e7b958a330/capsule_231x87.jpg
@@ -3367,7 +3366,9 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4095020,Midnight Hoops,2026-04-22,established,2,Horror,Adventure|Horror|Simulation|Sports|Atmospheric|Basketball|Psychological Horror,0,2026-12-07,4095020/4b58a76504f1f270c876a22b0ad488dcae7afb75/capsule_231x87.jpg
 4101750,PHOBOS,2026-10-14,new_release,3,Horror,Early Access|Online Co-Op|Horror|Multiplayer|Social Deduction|Co-op|Funny,0,2026-12-07,4101750/94df39da9c7b07702d16da30c4ece7742ae0ce02/capsule_231x87.jpg
 4102120,Resequence: The Orchard,2026-11-19,new_release,3,Horror,Adventure|Visual Novel|Horror|Story Rich|Psychological Horror|Indie|Supernatural,1,2026-12-07,4102120/c82acefd2a12c104247b2454f667db119b4779a8/capsule_231x87.jpg
+4109820,CLOWNROT -Kyoukan-,2026-12-09,new_release,1,Horror,Horror|Psychological Horror|First-Person|Atmospheric|Survival Horror|Multiple Endings|Dark,0,2026-12-10,4109820/1d882eeda8262b74554bcccf76bc60b31887fb14/capsule_231x87.jpg
 4111260,Dread Neighbor,2026-05-07,established,3,Psychological Horror,Walking Simulator|Female Protagonist|Psychological Horror|First-Person|Horror|Thriller|Singleplayer,0,2026-12-07,4111260/d2dc0878dbb0aa692b9e2cef3b805f5ba46fac63/capsule_231x87.jpg
+4113190,The Story of Mikagoyama,2026-12-10,new_release,3,Horror,RPG|JRPG|Horror|Roguelite|Hack and Slash|Turn-Based Combat|2D,0,2026-12-10,4113190/505b33af9023e11c522b668fe17a3b175703e42a/capsule_231x87.jpg
 4113260,みつめ,2026-02-20,established,3,Horror,Walking Simulator|Online Co-Op|Horror|Simulation|3D Platformer|First-Person|Free to Play,0,2026-12-07,4113260/a712db26ff6312206cd79e6818d6e2baf82fb1ab/capsule_231x87.jpg
 4113470,魔王跳 《More Jump》,2025-11-27,established,2,Psychological Horror,Indie|Psychological Horror|Difficult|Precision Platformer|Adventure|Platformer|Singleplayer,0,2026-12-07,4113470/068d8222f1eb6a73261ef2f706b2430a62ef4b95/capsule_231x87.jpg
 4117440,The Trailer Incident,2026-11-13,new_release,1,Horror,Horror|Aliens|Supernatural|Adventure|Time Management|Action|Simulation,0,2026-12-07,4117440/b08a7c44c2b9432dbdfef6a2d5950a7468b452cf/capsule_231x87.jpg
@@ -3417,14 +3418,14 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4186870,Beso's Shawarma,2026-06-30,established,1,Psychological Horror,Psychological Horror|Horror|Walking Simulator|Atmospheric|Choose Your Own Adventure|Interactive Fiction|Multiple Endings,0,2026-12-07,4186870/49356f98fec334e907a5c6f35299a8e2c4324d76/capsule_231x87.jpg
 4187020,Murmurs of the Mist,2026-01-11,established,2,Psychological Horror,Casual|Psychological Horror|Horror|Story Rich|Puzzle|Short|Singleplayer,0,2026-12-07,4187020/85c8b98decfc2c3a12a497ce909922f77348517e/capsule_231x87.jpg
 4190900,Within His View,2026-10-28,new_release,1,Psychological Horror,Psychological Horror|Horror|Survival Horror|First-Person|Hidden Object|Puzzle|Detective,0,2026-12-07,4190900/c1625464b8bf849001ca2d2a44044d84cd004f10/capsule_231x87.jpg
-4191350,Tales of Fear - Episode Zero,2026-09-01,established,3,Horror,Adventure|Mystery|Horror|Atmospheric|Exploration|Free to Play|Supernatural,0,2026-12-07,4191350/1aa01d0561eef8a3a5ab798716625c0b65d23dd7/capsule_231x87.jpg
+4191350,Tales of Fear - Episode Zero,2026-09-01,established,2,Horror,Adventure|Horror|Mystery|Atmospheric|Exploration|Free to Play|Supernatural,0,2026-12-07,4191350/1aa01d0561eef8a3a5ab798716625c0b65d23dd7/capsule_231x87.jpg
 4191830,OH DEMON! Fix my TV,2026-01-15,established,2,Horror,Adventure|Horror|Puzzle|First-Person|Singleplayer|Indie|Comedy,0,2026-12-07,4191830/7a6fba290715fc7431d2d99d3072aae70ea1ee84/capsule_231x87.jpg
 4192250,The Christmas Cackler,2025-12-15,established,2,Horror,Comedy|Horror|Dark Comedy|Casual|Story Rich|Funny|First-Person,0,2026-12-07,4192250/23df1926892aa1ed8fcee391c8e967971b16408c/capsule_231x87.jpg
 4193270,日本事故物件監視協会2 -Japan Stigmatized Property-,2025-12-17,established,1,Horror,Horror|Adventure|Hidden Object|Casual|Point & Click|Psychological Horror|Simulation,0,2026-12-07,4193270/416919fc0641d2fa6148a5f881cafc595077de80/capsule_231x87.jpg
 4195400,The December Job,2025-12-12,established,1,Horror,Horror|Stylized|Stealth|Pixel Graphics|Retro|Free to Play|Survival Horror,0,2026-12-07,4195400/5e8f54a160bc67aa0fee41851f6e460508136377/capsule_231x87.jpg
 4204360,Horror,2026-01-25,established,1,Horror,Horror|Exploration|Hidden Object|Simulation|Multiplayer|Action|Puzzle,0,2026-12-07,4204360/c1b97b1a565a81c937e5bdbf0461e9a1a61da988/capsule_231x87.jpg
 4204530,Knights End,2026-03-13,established,1,Horror,Horror|Action|PvE|Roguelike|3D|First-Person|Funny,0,2026-12-07,4204530/f310132a99099b155b24fd5f8c5ced14a362ca79/capsule_231x87.jpg
-4205650,Ash Hills: Descent,2026-11-10,new_release,1,Horror,Horror|Adventure|Psychological Horror|Action|Atmospheric|Dark|Investigation,1,2026-12-07,4205650/ffd0828da6337a497f34c5a54b9e55d1fa2410ee/capsule_231x87.jpg
+4205650,Ash Hills: Descent,2026-11-10,new_release,1,Horror,Horror|Adventure|Psychological Horror|Action|Atmospheric|Dark|Investigation,0,2026-12-07,4205650/ffd0828da6337a497f34c5a54b9e55d1fa2410ee/capsule_231x87.jpg
 4214320,我的美味丈夫 My Tasty Husband,2026-07-23,established,3,Psychological Horror,Visual Novel|Female Protagonist|Psychological Horror|RPG|Adventure|Mystery|Choices Matter,0,2026-12-07,4214320/ee54a604873fb015dbf2ff11e63393446195d68b/capsule_231x87.jpg
 4216400,DEDA,2026-02-13,established,4,Horror,PvE|3D|Action|Horror|First-Person|Psychological Horror|Multiple Endings,0,2026-12-07,4216400/c19ecc75a7618042f2359504c1f920234241e041/capsule_231x87.jpg
 4217690,Uncanny Tales: The Watcher,2026-08-05,established,1,Horror,Horror|Violent|Thriller|Gore|Atmospheric|Psychological Horror|Story Rich,0,2026-12-07,4217690/f0e6a75f68670dd3e8c37b87e2db2ecff92b665c/capsule_231x87.jpg
@@ -3434,6 +3435,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4232190,Sato Killing Time Chat.exe,2026-03-12,established,4,Horror,Romance|Adventure|Puzzle|Horror|Psychedelic|Anime|Casual,0,2026-12-07,4232190/1bf6a1b8ab457bb70ec20f3abd2010375eee8484/capsule_231x87.jpg
 4234130,LOST IN THE DARK LABYRINTH,2026-11-11,new_release,1,Survival Horror,Survival Horror|Horror|Exploration|FPS|Dark|First-Person|Underground,0,2026-12-07,4234130/5b5e5b8b1c642ec0623c186c0501b64f536670a6/capsule_231x87.jpg
 4235230,Werewolf: The Inner Beast,2026-05-06,established,5,Survival Horror,Female Protagonist|Action|Sexual Content|Third-Person Shooter|Survival Horror|Nudity|Third Person,0,2026-12-07,4235230/ad1ec88c94e6cb4882186806be1df499a12f8986/capsule_231x87.jpg
+4236810,Haze of Lucidity (Halu) - The Fish,2026-07-14,established,2,Horror,Simulation|Horror|Psychological Horror|Multiple Endings|Singleplayer|Indie|Casual,0,2026-12-10,4236810/ab740bcbc3bd36d0df8bf5bb8ae6872125873211/capsule_231x87.jpg
 4240090,KunKunNest,2026-03-04,established,1,Horror,Horror|Thriller|Abstract|Memes|Singleplayer|Psychological Horror|Supernatural,0,2026-12-07,4240090/3b6dea2378f5ebf1dcd406b124c8520b0da36d33/capsule_231x87.jpg
 4244040,Sector 13: Haunted Woods,2026-09-25,established,1,Horror,Horror|Online Co-Op|Survival Horror|Voice Control|Jump Scare|Psychological Horror|Co-op,0,2026-12-07,4244040/72262e7a954bb066c20469ef258ad4b8f95e545d/capsule_231x87.jpg
 4244640,Foghorns Drown,2026-07-20,established,2,Psychological Horror,Indie|Psychological Horror|Story Rich|Mystery|Horror|Thriller|Surreal,0,2026-12-07,4244640/d47067af56dcb2a4ad1f9136128c3aa0d1965c46/capsule_231x87.jpg
@@ -3458,6 +3460,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4258330,CALLUS,2026-01-26,established,1,Psychological Horror,Psychological Horror|Horror|Atmospheric|3D|Cinematic|Realistic|Dark,0,2026-12-07,4258330/48421d642cc38716c989ba253944a8b4df4b7906/capsule_231x87.jpg
 4258680,Arctic Grave,2026-11-18,new_release,1,Horror,Horror|Singleplayer|Psychological Horror|Atmospheric|Adventure|First-Person|Walking Simulator,1,2026-12-07,4258680/bc80511339b01c703bb0bb3b84b33211efaa9989/capsule_231x87.jpg
 4258770,Dread Fields,2026-05-28,established,1,Horror,Horror|Multiple Endings|Farming Sim|First-Person|Cute|Mystery|Psychological Horror,0,2026-12-07,4258770/2695e57453727c8ca8213582419ec2313c8db9b2/capsule_231x87.jpg
+4258910,Hunter From Hell,2026-12-10,new_release,4,Horror,Adventure|Action-Adventure|First-Person|Horror|Survival Horror|Psychological Horror|4 Player Local,0,2026-12-10,4258910/52cd36c3d27fd20bb77df00ad786f13e79f863ed/capsule_231x87.jpg
 4259220,SUBSUMED,2026-01-30,established,1,Horror,Horror|Atmospheric|Linear|Exploration|Psychological Horror|Multiple Endings|Singleplayer,0,2026-12-07,4259220/5b2fff8e6acc7e176d92522d0c3399e69a418dfe/capsule_231x87.jpg
 4260610,Null Recall,2026-11-02,new_release,1,Psychological Horror,Psychological Horror|Word Game|Supernatural|Detective|Female Protagonist|Adventure|Puzzle,0,2026-12-07,4260610/da17b2c1f412a5490dcf56cbe5e66841c4f1e800/capsule_231x87.jpg
 4262030,Last Fisherman,2026-10-24,new_release,1,Horror,Horror|Fishing|Post-apocalyptic|Atmospheric|Dark|Collectathon|Creature Collector,0,2026-12-07,4262030/f3a945d7f6103722eaa8bfcabb50669bd85779a1/capsule_231x87.jpg
@@ -3474,12 +3477,13 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4288390,Um Al-Saaf,2026-11-14,new_release,5,Horror,Puzzle Platformer|Puzzle|PvE|First-Person|Horror|Linear|Adventure,1,2026-12-07,4288390/35ee49e0a3f330bca3e89524063199028069cb06/capsule_231x87.jpg
 4289590,Horrorvania,2026-10-14,new_release,1,Survival Horror,Survival Horror|FPS|Indie|Horror|Action|Shooter|Gore,0,2026-12-07,4289590/00fb713946cdf2455390d1fc47f61527bb6bc407/capsule_231x87.jpg
 4289830,Watch Eye,2026-11-11,new_release,1,Horror,Horror|Adventure|Mystery|Survival Horror|Third Person|Singleplayer|Female Protagonist,0,2026-12-07,4289830/46a190dbea8db39c3d42ed7aededf25d6d3a8254/capsule_231x87.jpg
-4295860,Yami Mura,2026-11-15,new_release,2,Horror,Early Access|Horror|Female Protagonist|Psychological Horror|Survival Horror|Third Person|Singleplayer,0,2026-12-07,4295860/7d8a4bbe38e9be7db8d8cb6ccca539b8963b89d1/capsule_231x87.jpg
+4295860,Yami Mura,2026-11-15,new_release,2,Horror,Early Access|Horror|Female Protagonist|Psychological Horror|Survival Horror|Third Person|Singleplayer,1,2026-12-07,4295860/7d8a4bbe38e9be7db8d8cb6ccca539b8963b89d1/capsule_231x87.jpg
 4298500,Last Breath 最后的气息,2026-08-27,established,5,Survival Horror,Female Protagonist|Sexual Content|2.5D|Adventure|Survival Horror|Shooter|Action,0,2026-12-07,4298500/a2a57ce23126be66c18c59cfb93a3b553ca26bc3/capsule_231x87.jpg
 4299990,Unwilling Host,2026-03-19,established,1,Horror,Horror|Psychological Horror|Walking Simulator|Singleplayer|Adventure|Indie|Exploration,0,2026-12-07,4299990/bad2754a4afebf2387216fb1d788a7feb05280be/capsule_231x87.jpg
 4301580,Greedy,2026-11-09,established,2,Horror,Online Co-Op|Horror|Multiplayer|Action|Co-op|Comedy|First-Person,1,2026-12-07,4301580/a1c3c8b380191492d894ebf19264f199ade7d915/capsule_231x87.jpg
 4301970,Anomaly Corp.,2026-11-19,new_release,1,Horror,Horror|Survival Horror|First-Person|Singleplayer|Psychological Horror|Adventure|Action,0,2026-12-07,4301970/c6968b4b4526e238cc713ab7135938c4bcf5e730/capsule_231x87.jpg
 4303040,Pyromaniac,2026-01-30,established,2,Psychological Horror,Indie|Psychological Horror|Action|Adventure|Survival Horror|Horror|Action-Adventure,0,2026-12-07,4303040/484d964a823ea89f2ceb980d9cba96745fed257f/capsule_231x87.jpg
+4304150,Recovered Occurrence,2026-12-09,new_release,1,Horror,Horror|Puzzle|Realistic|Investigation|Atmospheric|Exploration|Adventure,0,2026-12-10,4304150/eec9ecd3cb0096c85627185f2e78a91051c84131/capsule_231x87.jpg
 4306200,Last Shift: Gas Station,2026-04-07,established,1,Horror,Horror|Simulation|Survival Horror|Interactive Fiction|Shop Keeper|Atmospheric|Mystery,0,2026-12-07,4306200/69b4cc77329e93ea42e0233c201ebc3996de6451/capsule_231x87.jpg
 4307150,At Night: The Student,2026-03-19,established,2,Horror,Adventure|Horror|Singleplayer|Atmospheric|Multiplayer|Crime|Dark,0,2026-12-07,4307150/e0e844869afa109489847dbe17315677b0b095c5/capsule_231x87.jpg
 4310350,Siren's Call: Second Wind,2026-11-02,new_release,2,Psychological Horror,Visual Novel|Psychological Horror|Choices Matter|Dating Sim|Lore-Rich|Choose Your Own Adventure|Point & Click,0,2026-12-07,4310350/d916f5c2fdb0529cc96818cebc3b6cb5275405b3/capsule_231x87.jpg
@@ -3537,14 +3541,14 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4420660,ZONE L.O.S.T.,2026-11-05,new_release,1,Horror,Horror|Online Co-Op|Action|Multiplayer|Comedy|Team-Based|Co-op,0,2026-12-07,4420660/35523cc683f4739527b4f1367eedc9dbd55b9356/capsule_231x87.jpg
 4423640,Someday Youll Get There(언젠가는 도착해),2026-04-07,established,1,Psychological Horror,Psychological Horror|Difficult|Precision Platformer|Indie|Platformer|Adventure|2D,0,2026-12-07,4423640/ee16e1e1e36c7c6adf3273463d3bb8677cf22448/capsule_231x87.jpg
 4426010,Seven Nights Ghost 2,2026-12-09,new_release,1,Horror,Horror|Dating Sim|Dark Comedy|Emotional|Action-Adventure|Psychological Horror|Tutorial,0,2026-12-09,4426010/bf102bdaaf38383aa26a9ac1a536549ec5d7f756/capsule_231x87.jpg
-4427280,Lingering Shadow,2026-12-03,new_release,5,Psychological Horror,Adventure|Emotional|Atmospheric|Exploration|Psychological Horror|Nostalgia|Surreal,0,2026-12-07,4427280/75d183fe2a98267ae95c28d44da23c706aee4ae8/capsule_231x87.jpg
+4427280,Lingering Shadow,2026-12-03,established,5,Psychological Horror,Adventure|Emotional|Atmospheric|Exploration|Psychological Horror|Nostalgia|Surreal,0,2026-12-07,4427280/75d183fe2a98267ae95c28d44da23c706aee4ae8/capsule_231x87.jpg
 4429870,There's Nothing Down There,2026-06-04,established,1,Horror,Horror|Submarine|Adventure|Exploration|First-Person|3D|Linear,0,2026-12-07,4429870/5e19476afc5ee99fcdd04fca3f6410a0a4ad7c75/capsule_231x87.jpg
 4434380,Blackout Route,2026-11-23,established,4,Survival Horror,Early Access|FPS|Online Co-Op|Survival Horror|Crafting|Zombies|Co-op,0,2026-12-07,4434380/4559ba13d7c07b0407bd83a2c13fb8b4dbe804d1/capsule_231x87.jpg
 4437770,迷失综合征 Disorientation Syndrome,2026-10-16,new_release,4,Psychological Horror,Interactive Fiction|Word Game|Visual Novel|Psychological Horror|Horror|Multiple Endings|Pixel Graphics,0,2026-12-07,4437770/e5097a3721343ce0b2610f082df84147e237f78b/capsule_231x87.jpg
 4442840,Crime Podcast: Welcome to the Neighborhood,2026-11-02,new_release,1,Psychological Horror,Psychological Horror|Horror|Adventure|First-Person|Thriller|Walking Simulator|Singleplayer,0,2026-12-07,4442840/480197b62efe422ece2c49ef91f9413fa26c1382/capsule_231x87.jpg
 4445910,Dry Meadow,2026-11-01,new_release,3,Horror,Early Access|Atmospheric|Horror|Boomer Shooter|Action|Immersive Sim|Lovecraftian,0,2026-12-07,4445910/7a512561773f7872c52700c086d601eb9bd29416/capsule_231x87.jpg
 4448570,STILL BOUND,2026-11-30,new_release,5,Psychological Horror,Story Rich|Psychological|Atmospheric|Mystery|Psychological Horror|Thriller|First-Person,0,2026-12-07,4448570/31fb60bc5ef634b3a7ed63c307b50fdb313a90fc/capsule_231x87.jpg
-4450620,GRAIN ROT,2026-08-07,established,3,Survival Horror,Online Co-Op|First-Person|Survival Horror|Action Roguelike|Building|Base Building|Procedural Generation,0,2026-12-07,4450620/4cbcd93991fb6ca72c0fdc637c6f7580453c55c3/capsule_231x87.jpg
+4450620,GRAIN ROT,2026-08-07,established,3,Survival Horror,Online Co-Op|First-Person|Survival Horror|Action Roguelike|Building|Base Building|Procedural Generation,0,2026-12-07,4450620/70e59ab6d37be8daa034eb11bd5dfbf1e4ad9e17/capsule_231x87.jpg
 4450660,Flick,2026-11-19,established,1,Psychological Horror,Psychological Horror|Atmospheric|Supernatural|Dark|Horror|First-Person|Demons,0,2026-12-07,4450660/a8e0083c48d07762b79cc3ad4263921e3943ea0d/capsule_231x87.jpg
 4450800,Idols of Ash,2026-04-09,established,1,Horror,Horror|Atmospheric|Parkour|Dark Fantasy|First-Person|Dark|3D Platformer,0,2026-12-07,4450800/7092397a582a3fb53657a1f77ec15202793a69f6/capsule_231x87.jpg
 4451040,Corridor 13,2026-11-16,new_release,1,Psychological Horror,Psychological Horror|Horror|Walking Simulator|Atmospheric|Dark|Indie|Choices Matter,1,2026-12-07,4451040/0fe178d4d9ea7d8457bb06b4f08f37ea9d9ff87f/capsule_231x87.jpg
@@ -3589,9 +3593,9 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4548120,Tumblebee,2026-09-17,established,1,Horror,Horror|Atmospheric|Flight|Nature|Indie|Exploration|Silent Protagonist,0,2026-12-07,4548120/7ed73be919b7084a5b917c013a59fa17292fcfda/capsule_231x87.jpg
 4550810,Typing Frankenstein,2026-12-08,new_release,2,Horror,Typing|Horror|Casual|Science|Story Rich|Spelling|Thriller,0,2026-12-08,4550810/694b405a1d0149cc142b20badff5c20a0f939e10/capsule_231x87.jpg
 4550980,Jokey and Jolly´s,2026-11-02,new_release,1,Horror,Horror|Singleplayer|Survival Horror|Hidden Object|Point & Click|Action-Adventure|2D,0,2026-12-07,4550980/43097c2cca20fd1aa33ad2a620bccdd7fe631b1d/capsule_231x87.jpg
-4551040,Animal Company,2026-05-21,established,2,Survival Horror,VR|Survival Horror|Adventure|Sandbox|Online Co-Op|Psychological Horror|Exploration,0,2026-12-07,4551040/f7aa2d6d062bac7cfdedecf266b7bba02a9f070d/capsule_231x87_alt_assets_0.jpg
+4551040,Animal Company,2026-05-21,established,2,Survival Horror,VR|Survival Horror|Adventure|Sandbox|Online Co-Op|Psychological Horror|Exploration,0,2026-12-07,4551040/a8692197840d9c04aadd0f920759a7baf85c375a/capsule_231x87.jpg
 4553370,SOMBRAS: negative frames,2026-12-03,new_release,2,Psychological Horror,Adventure|Psychological Horror|Female Protagonist|Story Rich|Supernatural|Simulation|Exploration,0,2026-12-07,4553370/80cd2e859b1d4b440275ca1193ae857f2111068f/capsule_231x87.jpg
-4553800,Bloody Lens,2026-11-13,new_release,1,Survival Horror,Survival Horror|FPS|Horror|Combat|Exploration|First-Person|Cinematic,0,2026-12-07,4553800/47b02db98d862deba37d724ea81e754447afc954/capsule_231x87.jpg
+4553800,Bloody Lens,2026-11-13,new_release,1,Survival Horror,Survival Horror|FPS|Horror|Combat|Exploration|First-Person|Cinematic,1,2026-12-07,4553800/47b02db98d862deba37d724ea81e754447afc954/capsule_231x87.jpg
 4562850,I Fell for Her,2026-04-30,established,1,Horror,Horror|Psychological Horror|Thriller|Retro|Mystery|Multiple Endings|Psychological,0,2026-12-07,4562850/317440a3e8304df6302ddb352eedcb782380f568/capsule_231x87.jpg
 4563540,糺糺縁糸（きゅうきゅうえんし）,2026-07-23,established,2,Horror,Adventure|Horror|Story Rich|Multiple Endings|Exploration|Mystery|Visual Novel,0,2026-12-07,4563540/2158fa304d5cc8839a7e21001b833ddda342ab33/capsule_231x87.jpg
 4564400,THE HALLWAY,2026-11-04,new_release,4,Psychological Horror,Text-Based|Singleplayer|Casual|Psychological Horror|Choices Matter|Atmospheric|Multiple Endings,0,2026-12-07,4564400/71628592bd6ff49219ac22675f4bf01ebdd10db0/capsule_231x87.jpg
@@ -3622,12 +3626,12 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4611210,Crimson Solstice,2026-11-05,new_release,5,Horror,Adventure|RPG|Life Sim|Time Management|Horror|Supernatural|Mystery,0,2026-12-07,4611210/111750b68d251d5a4833cacf81279e21a5287289/capsule_231x87.jpg
 4612650,Metro Anomaly,2026-11-06,established,1,Psychological Horror,Psychological Horror|Horror|Walking Simulator|Immersive Sim|Exploration|Surreal|First-Person,0,2026-12-07,4612650/aa72674b9cf1cda02f317c358920d14814500520/capsule_231x87.jpg
 4624140,Murder Castle,2026-10-13,new_release,2,Horror,Escape Room|Horror|Puzzle|Female Protagonist|Casual|Violent|Adventure,0,2026-12-07,4624140/3130f813108725d2aff126c148279f8c7152ab01/capsule_231x87.jpg
-4627220,Untold Memories: Grandma's House,2026-11-14,new_release,2,Horror,Indie|Horror|Psychological Horror|Psychological|Survival Horror|Story Rich|Cinematic,0,2026-12-07,4627220/85c3127608467df49ef1acb7d24ec56e5291bb44/capsule_231x87.jpg
+4627220,Untold Memories: Grandma's House,2026-11-14,new_release,2,Horror,Indie|Horror|Psychological Horror|Psychological|Survival Horror|Story Rich|Cinematic,1,2026-12-07,4627220/85c3127608467df49ef1acb7d24ec56e5291bb44/capsule_231x87.jpg
 4630260,Room Zero,2026-10-26,new_release,1,Horror,Horror|Psychological|Multiple Endings|Adventure|Story Rich|Exploration|Mystery,0,2026-12-07,4630260/e70c59a8637b23055c65010f30588ea1b64c9cf5/capsule_231x87.jpg
 4631310,Anomaly Road,2026-11-05,new_release,1,Psychological Horror,Psychological Horror|Simulation|Adventure|Indie|Horror|Driving|Automobile Sim,0,2026-12-07,4631310/61831b328315a2965c9e010f9c3014dbf61af72a/capsule_231x87.jpg
 4631470,Where It Happened,2026-10-14,new_release,1,Horror,Horror|Indie|Psychological Horror|Walking Simulator|First-Person|Singleplayer|Atmospheric,0,2026-12-07,4631470/1f7e7c7690311d77e0df96a3e12e111956dbe46f/capsule_231x87.jpg
 4633060,Pareidolia,2026-10-19,new_release,1,Horror,Horror|Psychological|Survival Horror|3D|Atmospheric|FPS|First-Person,0,2026-12-07,4633060/93ff30dbd07574651cee3009284a791a3cc9c5b2/capsule_231x87.jpg
-4634660,Your Friends Vs Hidebehind,2026-11-09,new_release,4,Horror,Co-op|Online Co-Op|Multiplayer|Horror|Voice Control|Survival Horror|Psychological Horror,0,2026-12-07,4634660/f2740665dd97c75c6a31f08b2425f0f9c9ace723/capsule_231x87.jpg
+4634660,Your Friends Vs Hidebehind,2026-11-09,new_release,4,Horror,Co-op|Online Co-Op|Multiplayer|Horror|Voice Control|Survival Horror|Psychological Horror,1,2026-12-07,4634660/f2740665dd97c75c6a31f08b2425f0f9c9ace723/capsule_231x87.jpg
 4635840,Play Things,2026-05-08,established,1,Psychological Horror,Psychological Horror|Action|Horror|Atmospheric|Pixel Graphics|First-Person|Point & Click,0,2026-12-07,4635840/185fa5a3095755f2308610fb0cdd93fd3c666af1/capsule_231x87.jpg
 4635890,Night Guard - The Last Shift,2026-08-14,established,1,Horror,Horror|Psychological Horror|Psychological|Thriller|Survival Horror|Old School|Adventure,0,2026-12-07,4635890/df5921019c8872d86d4c6c066eb3e92b4b607318/capsule_231x87.jpg
 4640180,Watermellionaire,2026-11-16,new_release,2,Horror,Multiplayer|Horror|Simulation|Casual|PvP|Puzzle|3D,0,2026-12-07,4640180/6bebac090f3d61b1c666267462ecb2b4ea61a3c4/capsule_231x87.jpg
@@ -3639,7 +3643,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4655530,Phantasma Hotel,2026-10-29,new_release,1,Horror,Horror|Dark|Turn-Based Combat|Investigation|Choices Matter|1980s|Psychedelic,0,2026-12-07,4655530/85b4f97c9fd109f8fe74a9bfeededb87f229303e/capsule_231x87.jpg
 4656560,Not My Son,2026-11-05,established,1,Psychological Horror,Psychological Horror|Horror|Dark|Atmospheric|Walking Simulator|Supernatural|Mystery,0,2026-12-07,4656560/f6828a0cc2f029707e994075c43cb7c9d2b51aad/capsule_231x87.jpg
 4656810,Reunion Fate,2026-10-25,new_release,5,Psychological Horror,Exploration|Female Protagonist|2.5D|First-Person|Psychological Horror|Dialogue Heavy|Multiple Endings,0,2026-12-07,4656810/f75a3ba0499ccbf67e221286529d488b5e4b753b/capsule_231x87.jpg
-4657320,The Lifeline,2026-11-12,new_release,1,Horror,Horror|Zombies|Survival Horror|FPS|First-Person|Atmospheric|Thriller,0,2026-12-07,4657320/800357d58e01216cc242a6b7577d33749ab55575/capsule_231x87.jpg
+4657320,The Lifeline,2026-11-12,new_release,1,Horror,Horror|Zombies|Survival Horror|FPS|First-Person|Atmospheric|Thriller,1,2026-12-07,4657320/800357d58e01216cc242a6b7577d33749ab55575/capsule_231x87.jpg
 4658450,House Of Trauma,2026-10-31,new_release,3,Horror,Strategy|Singleplayer|Horror|Action|First-Person|3D|Multiple Endings,0,2026-12-07,4658450/b50ec3e81e3b183484debb968f28dfaf361df562/capsule_231x87.jpg
 4659660,Graveyard Cabin,2026-11-02,established,2,Psychological Horror,FMV|Psychological Horror|Horror|Point & Click|Hidden Object|First-Person|Investigation,0,2026-12-07,4659660/1d880f92e40b321c53f78336ceae04a6b97a4d5b/capsule_231x87.jpg
 4660920,DREGS,2026-10-15,new_release,1,Horror,Horror|Action|Adventure|Online Co-Op|Co-op|Multiplayer|Comedy,0,2026-12-07,4660920/b5b39a051422ab6a86b3615068594bfc94449f47/capsule_231x87.jpg
@@ -3668,7 +3672,6 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4703560,Soviet Backrooms,2026-11-01,established,1,Psychological Horror,Psychological Horror|Horror|Walking Simulator|Atmospheric|Exploration|First-Person|Survival Horror,0,2026-12-07,4703560/2f911d2392c69031eb530481548f1a9adb7af6e0/capsule_231x87.jpg
 4703570,Blood Park,2026-06-25,established,1,Survival Horror,Survival Horror|Horror|Psychological Horror|Gore|Detective|Action|Difficult,0,2026-12-07,4703570/93a686bad628ce2b017abfb3839a99bdc801853c/capsule_231x87.jpg
 4709550,Behind the Corner,2026-10-24,new_release,2,Horror,Action|Horror|Hidden Object|Singleplayer|First-Person|Indie|Atmospheric,0,2026-12-07,4709550/e87f5d23cc9bc271660786d8351d943ea7ab35b5/capsule_231x87.jpg
-4711830,Evenin' Shift,2026-10-10,new_release,2,Horror,First-Person|Horror|Shop Keeper|Cult|Choices Matter|Multiple Endings|1990's,0,2026-12-07,4711830/0d405378b2b63dc2d6277757e0ab564e5caf4195/capsule_231x87.jpg
 4713410,Cthuloop,2026-10-30,new_release,3,Horror,Adventure|First-Person|Horror|Hidden Object|Walking Simulator|Indie|Psychological Horror,0,2026-12-07,4713410/ad3be95591022e740e731c85cbb026992f207a61/capsule_231x87.jpg
 4715430,River Secret,2026-10-26,new_release,2,Psychological Horror,Visual Novel|Psychological Horror|Horror|Atmospheric|Story Rich|Female Protagonist|Adventure,0,2026-12-07,4715430/3778d29620889fdfe4dfcd67a14ba71a8809c6a3/capsule_231x87.jpg
 4716540,Maple Ridge,2026-06-23,established,1,Horror,Horror|Adventure|Psychological Horror|Atmospheric|Walking Simulator|Thriller|First-Person,0,2026-12-07,4716540/048a7488b2768d49f8cdeb3be051009c507a52a6/capsule_231x87.jpg
@@ -3676,6 +3679,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4723300,The Castle of Dr. Hoot,2026-08-07,established,1,Horror,Horror|Point & Click|Retro|Puzzle|Lore-Rich|Dark Humor|Spelling,0,2026-12-07,4723300/37341f3378bb1ff7e75900dd411c10d4f1012b89/capsule_231x87.jpg
 4725700,Midnight Scour,2026-12-02,new_release,1,Horror,Horror|Survival Horror|Psychological Horror|Atmospheric|Puzzle|Multiple Endings|Stealth,0,2026-12-07,4725700/833f24c4c751a85c9d67d75670d1041840a353ea/capsule_231x87.jpg
 4727390,After All Is Abraded: A Study on Disappearing Completely,2026-11-10,new_release,1,Psychological Horror,Psychological Horror|Horror|Atmospheric|Surreal|Exploration|First-Person|Adventure,0,2026-12-07,4727390/6272d191091b832d85695a82509c2c9f167dfabc/capsule_231x87.jpg
+4727960,The Deepest Shift,2026-12-10,new_release,1,Psychological Horror,Psychological Horror|Horror|3D|Singleplayer|First-Person|1990's|Walking Simulator,0,2026-12-10,4727960/7f1de18719c42af52fd2fdc9480d553c9e3726c0/capsule_231x87.jpg
 4735450,OKUREK,2026-11-17,new_release,2,Psychological Horror,Atmospheric|Psychological Horror|Nature|Psychedelic|Retro|Dark|Exploration,0,2026-12-07,4735450/485fee7a7978bcaa6107f1d995eb7838ba47b481/capsule_231x87.jpg
 4737240,Stevedore,2026-11-24,new_release,1,Horror,Horror|Psychological Horror|Atmospheric|Dark|Simulation|Adventure|Short,0,2026-12-07,4737240/30b787757c2b70bf2ef763cd30bc038dc6e47033/capsule_231x87.jpg
 4738410,Silent Abbey,2026-10-27,new_release,2,Horror,Early Access|Horror|Medieval|Psychological Horror|Dark|Action|Survival Horror,0,2026-12-07,4738410/a54cd9edf73579f689ff567e3d232e8023825e66/capsule_231x87_alt_assets_0.jpg
@@ -3696,7 +3700,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4764460,Dungeon Monster Master,2026-10-29,new_release,2,Horror,Action RPG|Horror|Boss Rush|Story Rich|Action|Psychological Horror|Adventure,0,2026-12-07,4764460/60d95260993157f7b39010954799e9ab1016aafb/capsule_231x87.jpg
 4764810,Step Lightly,2026-07-10,established,1,Horror,Horror|Stealth|Puzzle Platformer|Female Protagonist|Singleplayer|Side Scroller|Platformer,0,2026-12-07,4764810/ce67a363fc1ce59b85fe6eaa6a1be42d9517b3b4/capsule_231x87.jpg
 4765880,Idle Primes,2026-11-09,new_release,3,Horror,Incremental|Demons|Horror|Idler|Abstract|Minimalist|Retro,0,2026-12-07,4765880/08749452485e257a145dce2ec1afa669b66d903a/capsule_231x87.jpg
-4767740,The Inspector,2026-11-09,new_release,5,Horror,Exploration|Puzzle|Immersive Sim|Walking Simulator|Horror|Underground|Psychological Horror,0,2026-12-07,4767740/7fe1051e898e55a0602ff6acb1d39931e8caa18a/capsule_231x87.jpg
+4767740,The Inspector,2026-11-09,new_release,5,Horror,Exploration|Puzzle|Immersive Sim|Walking Simulator|Horror|Underground|Psychological Horror,1,2026-12-07,4767740/7fe1051e898e55a0602ff6acb1d39931e8caa18a/capsule_231x87.jpg
 4767900,The Tolerance Group,2026-12-01,new_release,1,Psychological Horror,Psychological Horror|Horror|Hidden Object|Singleplayer|Puzzle|Story Rich|Immersive Sim,0,2026-12-07,4767900/1c725157263907bf59560656159dc8251180c2df/capsule_231x87.jpg
 4770940,Clairvoyage: The Lighthouse,2026-11-04,new_release,5,Psychological Horror,Adventure|Atmospheric|Time Travel|Exploration|Psychological Horror|Mystery|Puzzle,0,2026-12-07,4770940/bb8b378f8848e20dd6b746230a3880c7eb7b25ba/capsule_231x87.jpg
 4775410,Jeffrey Eggstein,2026-12-04,established,2,Psychological Horror,Physics|Psychological Horror|Time Management|Co-op Campaign|Survival Horror|Singleplayer|Incremental,0,2026-12-07,4775410/961df01e59d4cd51413b41902395067c4f084916/capsule_231x87.jpg
@@ -3752,6 +3756,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4862000,COLONY 2,2026-12-04,new_release,1,Horror,Horror|Psychological Horror|Atmospheric|First-Person|Mystery|Supernatural|Story Rich,0,2026-12-07,4862000/3696ff4ec63a5f56539306f2b316b0227341977d/capsule_231x87.jpg
 4864080,SSTWL - Sector Breach,2026-07-25,established,1,Horror,Horror|Dark Comedy|Hand-drawn|Point & Click|Strategy|Lore-Rich|First-Person,0,2026-12-07,4864080/3333bd8e8f6858119b8115d27ded024f83939b50/capsule_231x87.jpg
 4866750,A Northern Evil: Tape One,2026-10-23,established,1,Psychological Horror,Psychological Horror|Atmospheric|1980s|Dark|Adventure|Puzzle|Walking Simulator,0,2026-12-07,4866750/5dbaab511d72f76f1573b8eecf1cc6f60bea0b81/capsule_231x87.jpg
+4868630,DoNotOpenTheBox,2026-12-09,new_release,2,Horror,Strategy|Horror|Puzzle|First-Person|3D|Action|Action-Adventure,0,2026-12-10,4868630/506fe9c4c9fb66187bbf98b0a0768cd6478221b6/capsule_231x87.jpg
 4871080,SHARDS,2026-10-26,new_release,4,Horror,Adventure|Puzzle|Roguelite|Horror|Atmospheric|Online Co-Op|Co-op,0,2026-12-07,4871080/45e4bf05324a421e75329cdc0dda0c5cd84329ff/capsule_231x87.jpg
 4872270,APARTMENT 001,2026-11-20,new_release,1,Horror,Horror|Psychological Horror|Dark|Adventure|Puzzle|First-Person|Multiple Endings,0,2026-12-07,4872270/59e8691c40259b5f8539163bc24020c2ba7382cf/capsule_231x87.jpg
 4884060,The Sin of Ritter,2026-11-16,new_release,2,Horror,Walking Simulator|Horror|Psychological Horror|Adventure|Survival Horror|First-Person|Action,0,2026-12-07,4884060/657d89c578c6a81ac3eb342c6411bd9548a62438/capsule_231x87.jpg
@@ -3780,7 +3785,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4936690,Hideout Heist,2026-10-27,new_release,1,Horror,Horror|Multiplayer|Co-op|Physics|Action|3D|First-Person,0,2026-12-07,4936690/6a8e91a3f824032e8daaf1988c1989814a230ea1/capsule_231x87.jpg
 4937900,NODE ZERO,2026-11-13,new_release,1,Psychological Horror,Psychological Horror|Investigation|Artificial Intelligence|Puzzle|Simulation|Text-Based|Atmospheric,0,2026-12-07,4937900/2b755c5952977975b5f15cef64b1053bf82c590d/capsule_231x87.jpg
 4938200,Snowed Under | 雪葬,2026-08-13,established,2,Psychological Horror,Snow|Psychological Horror|Horror|Incremental|Immersive Sim|Thriller|Crime,0,2026-12-07,4938200/e807b16ee7ba1d943fc443a5770506a728b5605c/capsule_231x87.jpg
-4940980,The Ramen Bar,2026-11-10,new_release,3,Horror,Simulation|Cooking|Horror|Psychological Horror|Cozy|Casual|Atmospheric,1,2026-12-07,4940980/d16edfc024a56614a57227adb7d80907f3fab9c7/capsule_231x87.jpg
+4940980,The Ramen Bar,2026-11-10,new_release,3,Horror,Simulation|Cooking|Horror|Psychological Horror|Cozy|Casual|Atmospheric,0,2026-12-07,4940980/d16edfc024a56614a57227adb7d80907f3fab9c7/capsule_231x87.jpg
 4941280,House Of Echoes,2026-11-02,new_release,2,Psychological Horror,Adventure|Psychological Horror|Puzzle|Horror|Logic|Story Rich|First-Person,0,2026-12-07,4941280/9bb228a17b23473133cecbb4ab8f0d21765fa670/capsule_231x87.jpg
 4944970,UNIT 44,2026-10-30,new_release,1,Psychological Horror,Psychological Horror|Horror|Simulation|First-Person|Adventure|Dark|Mystery,0,2026-12-07,4944970/2c1b1418e0049928d2d09f9197c807ba6530fd8d/capsule_231x87.jpg
 4945790,Echoes in Darkness,2026-09-23,established,1,Horror,Horror|Psychological Horror|Survival Horror|Supernatural|Mystery|Exploration|Psychological,0,2026-12-07,4945790/694b2b7f54dee7038032f9c034b7ef4632c5b88e/capsule_231x87.jpg
@@ -3791,7 +3796,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4950410,Pit Purge,2026-10-27,new_release,2,Horror,Online Co-Op|Horror|Co-op|Multiplayer|Action|Funny|First-Person,0,2026-12-07,4950410/3833c43c869747c0edd776bbe8790e0f1a76de3f/capsule_231x87.jpg
 4952170,Her Revenge,2026-10-19,new_release,1,Horror,Horror|Psychological Horror|Survival Horror|Exploration|Dark|Indie|Action-Adventure,0,2026-12-07,4952170/fe3130653c04e87c8da3b4a9b30669f587b77063/capsule_231x87.jpg
 4956380,The Lighthouse Restaurant,2026-10-22,new_release,1,Horror,Horror|Cooking|Story Rich|Dialogue Heavy|Retro|Psychological Horror|Simulation,0,2026-12-07,4956380/d2e5cfda56e57911b8ad25109393b8100849af14/capsule_231x87.jpg
-4961110,NEVER TURN BACK,2026-11-02,new_release,1,Psychological Horror,Psychological Horror|Horror|Dark|Survival Horror|Survival|Adventure|Psychological,0,2026-12-07,4961110/4f706994cb5c7fccdc4936beb255b5c23dbce181/capsule_231x87.jpg
+4961110,NEVER TURN BACK,2026-11-02,new_release,1,Psychological Horror,Psychological Horror|Horror|Dark|Survival Horror|Survival|Adventure|Psychological,0,2026-12-07,4961110/2234732e80ff703e5a4cc47179ba2441a75c8062/capsule_231x87.jpg
 4964640,Infested DX,2026-11-03,new_release,5,Horror,Point & Click|Exploration|Dungeon Crawler|Pixel Graphics|Horror|Escape Room|Puzzle,0,2026-12-07,4964640/f877766162d40c9d52252a50bbbf2870d5f7a16b/capsule_231x87.jpg
 4969050,The Smiling Flesh,2026-11-05,new_release,1,Survival Horror,Survival Horror|Horror|First-Person|Stealth|Puzzle|Psychological Horror|Atmospheric,0,2026-12-07,4969050/d11dd7a38b0c7ed482b442c7ebe1c215b679db72/capsule_231x87.jpg
 4969200,Can I Come In?,2026-08-27,established,1,Horror,Horror|Psychological Horror|Walking Simulator|Atmospheric|Cinematic|Supernatural|First-Person,0,2026-12-07,4969200/dbda0efce080d7694c6e2b0823982664187fca3b/capsule_231x87.jpg
@@ -3809,7 +3814,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 4987400,Cult Crasher,2026-12-04,new_release,1,Survival Horror,Survival Horror|Boomer Shooter|FPS|Shooter|Action-Adventure|Female Protagonist|3D,0,2026-12-07,4987400/16b1770ab762181ca49dc0b39e70341515d61902/capsule_231x87.jpg
 4987640,TRAPPIST-1,2026-10-26,new_release,1,Horror,Horror|Dark|Psychological Horror|Atmospheric|Space|Retro|Indie,0,2026-12-07,4987640/f1eb6f131e537240c9a2cbfd1f8f96ece4f70c7a/capsule_231x87.jpg
 4989240,Backswamps,2026-10-30,new_release,1,Psychological Horror,Psychological Horror|Atmospheric|Horror|Exploration|Mystery|First-Person|Immersive Sim,0,2026-12-07,4989240/2face182737bbd2f7a4dde4fbb6be0e2e4238f72/capsule_231x87.jpg
-4992660,Scawy Game,2026-11-12,established,3,Horror,Parody |Comedy|Horror|Story Rich|Dark Comedy|First-Person|Memes,1,2026-12-07,4992660/a4b2b7ff8ef9dae85e5f380379a51bcab725be5a/capsule_231x87.jpg
+4992660,Scawy Game,2026-11-12,established,3,Horror,Parody |Comedy|Horror|Story Rich|Dark Comedy|First-Person|Memes,0,2026-12-07,4992660/a4b2b7ff8ef9dae85e5f380379a51bcab725be5a/capsule_231x87.jpg
 4993580,Mister Scary - Where Are You?,2026-10-28,new_release,2,Horror,2D Platformer|Horror|2D|Retro|Action|Adventure|Platformer,0,2026-12-07,4993580/7440b85d4bc1f54a1596095fcebee1d299a3babd/capsule_231x87.jpg
 5000170,BORE,2026-11-24,established,1,Survival Horror,Survival Horror|Horror|Action|Online Co-Op|Adventure|PvE|Survival,0,2026-12-07,5000170/0613914a479efd4b25643fab4882c4f8a6b4d01e/capsule_231x87.jpg
 5001040,The Curse,2026-10-16,new_release,3,Psychological Horror,Singleplayer|Visual Novel|Psychological Horror|Horror|Dark|Mystery|Dialogue Heavy,0,2026-12-07,5001040/6b47ecf9b9cef984ef3871b85588593381d93c3f/capsule_231x87.jpg
@@ -3824,10 +3829,11 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5020540,Tanto,2026-11-13,new_release,3,Horror,Action|Adventure|Horror|Multiplayer|Strategy|Psychological Horror|Co-op,0,2026-12-07,5020540/0a7c7b8b78c32426e21a4abacff0344df8aa2ecb/capsule_231x87.jpg
 5023250,The Mannequin Forest,2026-10-26,new_release,1,Horror,Horror|Psychological Horror|Action|Jump Scare|Indie|3D|First-Person,0,2026-12-07,5023250/1c2ec6f985ed825373bf9e99dc7e868381a98e17/capsule_231x87.jpg
 5025980,Cases of the Past: Episode 0 - The Mysterious Neighbor,2026-11-13,new_release,1,Horror,Horror|Psychological Horror|Episodic|Atmospheric|Third Person|Survival Horror|Mystery,0,2026-12-07,5025980/ff14a324c8e596a970251ce11af3b3c749d70b5d/capsule_231x87.jpg
+5027620,Crimson Sanity,2026-12-10,new_release,5,Horror,VR|Shooter|FPS|Action|Horror|Singleplayer|Psychological,0,2026-12-10,5027620/5870b215983e6f07bd84f2cfb6b6822bb4d5e424/capsule_231x87.jpg
 5029430,Empty House,2026-11-03,new_release,2,Survival Horror,Online Co-Op|Survival Horror|Zombies|Exploration|PvE|Horror|Psychological Horror,0,2026-12-07,5029430/8661cb39279f2b9ab776680be42e8985d95a0ff9/capsule_231x87.jpg
 5031360,Halloween Pumpkin Simulator,2026-10-27,new_release,3,Horror,Memes|Idler|Horror|Character Customization|3D|Relaxing|Collectathon,0,2026-12-07,5031360/1b1e63000dec7839dec33ca577c648be7b5943a5/capsule_231x87.jpg
-5033060,Menthal,2026-11-09,new_release,1,Horror,Horror|Psychological Horror|Exploration|Simulation|Medical Sim|Walking Simulator|Adventure,1,2026-12-07,5033060/f6e84126ff981501165542e58388118e75e2e8ad/capsule_231x87.jpg
-5033260,Dying Patience,2026-11-10,new_release,1,Psychological Horror,Psychological Horror|Horror|Psychological|Atmospheric|Dark|Adventure|Action,1,2026-12-07,5033260/474019440fe3ba2ca5db84a5392daeb19239250f/capsule_231x87.jpg
+5033060,Menthal,2026-11-09,new_release,1,Horror,Horror|Psychological Horror|Exploration|Simulation|Medical Sim|Walking Simulator|Adventure,0,2026-12-07,5033060/f6e84126ff981501165542e58388118e75e2e8ad/capsule_231x87.jpg
+5033260,Dying Patience,2026-11-10,new_release,1,Psychological Horror,Psychological Horror|Horror|Psychological|Atmospheric|Dark|Adventure|Action,0,2026-12-07,5033260/474019440fe3ba2ca5db84a5392daeb19239250f/capsule_231x87.jpg
 5033270,Five Signals,2026-10-30,new_release,3,Horror,Action|Adventure|Horror|Psychological Horror|Atmospheric|Supernatural|Realistic,0,2026-12-07,5033270/681d258238ed4c25fd3b7c549216874d64f10dc6/capsule_231x87.jpg
 5033840,Hallness,2026-10-16,new_release,1,Psychological Horror,Psychological Horror|Atmospheric|Horror|Multiplayer|Online Co-Op|Co-op|Exploration,0,2026-12-07,5033840/71baf95c1e1c8c414e18a8142023099ccf54a80d/capsule_231x87.jpg
 5036870,PLEASE CONFIRM THE DECEASED,2026-11-18,new_release,1,Psychological Horror,Psychological Horror|Horror|Investigation|Point & Click|1990's|Dystopian |Mystery,0,2026-12-07,5036870/83e4ebdaf1e752721b012d78cfa4cc75520cdbf1/capsule_231x87.jpg
@@ -3840,8 +3846,8 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5043210,Pipe or Die,2026-12-03,new_release,1,Horror,Horror|Survival Horror|Online Co-Op|First-Person|Funny|Co-op|Action,0,2026-12-07,5043210/fcaf5c6ec9602d52dfcb3555a846523b09f543f6/capsule_231x87.jpg
 5043350,PUGAD,2026-10-14,new_release,2,Survival Horror,Fishing|Survival Horror|Horror|Underwater|Singleplayer|Survival|Exploration,0,2026-12-07,5043350/63bd65d050944868c8b8fec86c9386fd0cc490cd/capsule_231x87.jpg
 5044390,BLOODMONEY: Requiem,2026-09-15,established,2,Psychological Horror,Visual Novel|Psychological Horror|Simulation|Incremental|Capitalism|2D|Horror,0,2026-12-07,5044390/fa3a72c192b43d7cf514874d7919f4bfa0d201e3/capsule_231x87.jpg
-5044500,Palehollow Hospital | 灰谷医院,2026-11-13,established,4,Horror,Exploration|Walking Simulator|First-Person|Horror|Psychological Horror|Linear|Thriller,1,2026-12-07,5044500/52659518a55dd49d8a2573aec89a4119b444711a/capsule_231x87.jpg
-5045380,The Lacuna Tapes: Analog Signal Archive,2026-11-11,new_release,4,Psychological Horror,Puzzle|Logic|2D|Psychological Horror|Anime|Horror|Supernatural,1,2026-12-07,5045380/a67253b1383ce4e2f9ea97c0cdfde95de624fbd9/capsule_231x87.jpg
+5044500,Palehollow Hospital | 灰谷医院,2026-11-13,established,4,Horror,Exploration|Walking Simulator|First-Person|Horror|Psychological Horror|Linear|Thriller,0,2026-12-07,5044500/52659518a55dd49d8a2573aec89a4119b444711a/capsule_231x87.jpg
+5045380,The Lacuna Tapes: Analog Signal Archive,2026-11-11,new_release,4,Psychological Horror,Puzzle|Logic|2D|Psychological Horror|Anime|Horror|Supernatural,0,2026-12-07,5045380/a67253b1383ce4e2f9ea97c0cdfde95de624fbd9/capsule_231x87.jpg
 5045430,宿の掟 / Rules of the Inn,2026-11-14,new_release,1,Horror,Horror|Mystery|Psychological Horror|Puzzle|Investigation|Supernatural|First-Person,0,2026-12-07,5045430/af34fdd3f0b74919e5e38d6fedf794951094469c/capsule_231x87.jpg
 5046190,KALA,2026-11-16,new_release,1,Psychological Horror,Psychological Horror|Fishing|Atmospheric|Horror|Adventure|Retro|Mystery,0,2026-12-07,5046190/faf793e9eca6b90a3d1952f11587e385bc19e159/capsule_231x87.jpg
 5046340,Hotel 13,2026-11-02,new_release,2,Psychological Horror,Early Access|Psychological Horror|Exploration|Puzzle|Walking Simulator|Horror|Immersive Sim,0,2026-12-07,5046340/2959f7a4ef2302bf3f55f5da5a45c8272cbf3c72/capsule_231x87.jpg
@@ -3853,13 +3859,14 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5052990,Don't Get Six,2026-10-13,new_release,4,Horror,Strategy|Puzzle|Gambling|Horror|Roguelike|Simulation|First-Person,0,2026-12-07,5052990/44987a6297f3b17eaf0e7a823f9d57b5af6b19e2/capsule_231x87.jpg
 5055960,We Are Sisters,2026-09-18,established,1,Psychological Horror,Psychological Horror|Adventure|Puzzle|First-Person|Horror|Linear|Story Rich,0,2026-12-07,5055960/3472556f8215e740b529e148e37745bf4406510f/capsule_231x87.jpg
 5056390,Dead of the Brain,2026-10-30,established,1,Horror,Horror|Point & Click|Visual Novel|Pixel Graphics|Zombies|Adventure|Retro,0,2026-12-07,5056390/d4211d5d14419edf492ea24ec48484fb278cf151/capsule_231x87.jpg
-5057050,Rulebound,2026-11-10,new_release,2,Psychological Horror,Incremental|Psychological Horror|Idler|Horror|Surreal|Retro|First-Person,1,2026-12-07,5057050/a1cb29063ed6d66b2b77698ea0a9b75b0a345501/capsule_231x87.jpg
+5057050,Rulebound,2026-11-10,new_release,2,Psychological Horror,Incremental|Psychological Horror|Idler|Horror|Surreal|Retro|First-Person,0,2026-12-07,5057050/a1cb29063ed6d66b2b77698ea0a9b75b0a345501/capsule_231x87.jpg
 5059340,Hush Piñata,2026-11-02,new_release,5,Horror,Party Game|Action|Casual|Multiplayer|Horror|Comedy|Stealth,0,2026-12-07,5059340/de860e56d376bd2cf89316c243e42790329a0737/capsule_231x87.jpg
 5060420,Spooky Dwellers 5 Collector's Edition,2026-10-22,new_release,3,Horror,Casual|Match 3|Horror|Puzzle|2D|Supernatural|Linear,0,2026-12-07,5060420/ef36607913711c773573a08df264ed11438bd068/capsule_231x87.jpg
 5061100,Smiley Steel,2026-10-27,new_release,2,Horror,Puzzle|Horror|Singleplayer|Indie|Adventure|Action,0,2026-12-07,5061100/2f1deca0c1ecbd966a50d21ae36dc8f7af027d47/capsule_231x87.jpg
 5064290,No More Pain,2026-10-12,new_release,1,Psychological Horror,Psychological Horror|Horror|Adventure|First-Person|Simulation|Exploration|Atmospheric,0,2026-12-07,5064290/df840a8b4197019c2dcdd858c7d6f3e69f1c2332/capsule_231x87.jpg
 5065770,Zili Diary escape against witch,2026-11-16,new_release,4,Horror,Visual Novel|Female Protagonist|RPG|Horror|Psychological Horror|Choices Matter|Multiple Endings,0,2026-12-07,5065770/43049a708e32091b4beeb171356c06362c3ba43b/capsule_231x87.jpg
-5070190,Refund This Game,2026-10-12,established,1,Psychological Horror,Psychological Horror|Singleplayer|Capitalism|Horror|Physics|Adventure|Platformer,0,2026-12-07,5070190/2aa8ad72c4f997af15986065ad12486b716619d6/capsule_231x87.jpg
+5070170,Per My Last Email,2026-12-10,new_release,1,Psychological Horror,Psychological Horror|Visual Novel|Dark Humor|Thriller|Story Rich|Multiple Endings|Choices Matter,0,2026-12-10,5070170/89d9b6fb792f0adfa2db248b691133878d2f30dd/capsule_231x87.jpg
+5070190,Refund This Game,2026-10-12,established,1,Psychological Horror,Psychological Horror|Singleplayer|Capitalism|Horror|Physics|Adventure|Platformer,0,2026-12-07,5070190/8af5e6ddd2d24e845ae0f5c316067a6d659bbab6/capsule_231x87_alt_assets_2.jpg
 5073990,Backrooms Insane,2026-10-29,new_release,1,Horror,Horror|Psychological Horror|Survival Horror|First-Person|Atmospheric|Exploration|Singleplayer,0,2026-12-07,5073990/614a398b5d1058b79b3b8bf136cec69c228958f3/capsule_231x87.jpg
 5077160,FOTBackrooms,2026-10-13,new_release,2,Psychological Horror,Adventure|Psychological Horror|Exploration|First-Person|Horror|Atmospheric|Realistic,0,2026-12-07,5077160/335e2a09ae1d68df0b1c8d7502c3cbadb76b3ee4/capsule_231x87.jpg
 5078760,Uncosy,2026-11-16,new_release,1,Psychological Horror,Psychological Horror|Creature Collector|Incremental|Collectathon|Dark|Atmospheric|Horror,0,2026-12-07,5078760/45129bfa3901afc1c732e50ea93771c34b61903e/capsule_231x87.jpg
@@ -3871,7 +3878,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5091700,Special Delivery,2026-10-31,new_release,1,Horror,Horror|Singleplayer|Atmospheric|Retro|3D|First-Person|Management,0,2026-12-07,5091700/ea1245828dbcfca57fd5009b79dc02472e287542/capsule_231x87.jpg
 5094940,Cardsharp,2026-11-04,new_release,4,Horror,First-Person|Multiplayer|Retro|Horror|Dark|Roguelike|Card Game,0,2026-12-07,5094940/3dc8daf61d463fe10668b096ccd52ef00647af3a/capsule_231x87.jpg
 5095920,Unedited Footage: The Abandoned Factory,2026-11-29,new_release,1,Psychological Horror,Psychological Horror|Horror|First-Person|Exploration|Atmospheric|Walking Simulator|Adventure,0,2026-12-07,5095920/0cc6c0de13afcf6938d89674a6cd51b3bcca267e/capsule_231x87.jpg
-5096660,怪談寺,2026-11-08,new_release,3,Horror,Visual Novel|Adventure|Horror|Psychological Horror|Atmospheric|Retro|Indie,1,2026-12-07,5096660/aa47b5f432ce06d67439a6f378e30486e28cd3e2/capsule_231x87.jpg
+5096660,怪談寺,2026-11-08,new_release,3,Horror,Visual Novel|Adventure|Horror|Psychological Horror|Atmospheric|Retro|Indie,0,2026-12-07,5096660/aa47b5f432ce06d67439a6f378e30486e28cd3e2/capsule_231x87.jpg
 5097670,HorseHair,2026-10-29,new_release,1,Horror,Horror|Indie|Psychological Horror|Story Rich|Atmospheric|Dark|Singleplayer,0,2026-12-07,5097670/da3c7abd8ec91ef70217d32b9eb20504f02782b8/capsule_231x87.jpg
 5100510,Heart Harvest: A Detective Game,2026-11-03,new_release,2,Horror,Detective|Horror|Point & Click|Mystery|Investigation|Puzzle|Pixel Graphics,0,2026-12-07,5100510/7e73f93c16ce48699622ef211fb177e903a77f54/capsule_231x87.jpg
 5101180,The World's Shortest Horror Game,2026-10-22,new_release,1,Horror,Horror|Comedy|Indie|Short|Casual|Atmospheric|Dark Humor,0,2026-12-07,5101180/4d99d86adab9328350a06b148a867d3f7d8de3a1/capsule_231x87_alt_assets_2.jpg
@@ -3898,9 +3905,9 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5135070,Nightshift; Nowhere,2026-10-30,new_release,1,Survival Horror,Survival Horror|FPS|Horror|Indie|Psychological Horror|Action|First-Person,0,2026-12-07,5135070/e81e2dd04c119fbcbd71ca1d0467692d587e5a85/capsule_231x87.jpg
 5137200,Bloomstead,2026-10-22,new_release,3,Psychological Horror,Farming Sim|2D|Psychological Horror|Horror|Choices Matter|Multiple Endings|Exploration,0,2026-12-07,5137200/533662201882c526ccf29adc45de1d5347f38da2/capsule_231x87.jpg
 5142680,Expiration,2026-11-10,new_release,1,Psychological Horror,Psychological Horror|Horror|Turn-Based Strategy|Medical Sim|First-Person|Strategy|Tabletop,0,2026-12-07,5142680/c3fcf4f26502297a25d272be4a67c32634c4d0cb/capsule_231x87.jpg
+5146330,Fate Dungeon,2026-12-10,new_release,1,Psychological Horror,Psychological Horror|Gambling|First-Person|Dice|Mystery|Horror|Story Rich,0,2026-12-10,5146330/6434fda7c39fc77f4f7490c275a7d1cc3de176c5/capsule_231x87.jpg
 5147980,DELIVERX,2026-11-23,new_release,3,Horror,Co-op|Online Co-Op|Horror|Survival Horror|Procedural Generation|First-Person|Multiplayer,0,2026-12-07,5147980/586f9ef77b42ce6ebe5c64eb8043d50b73b1c0c3/capsule_231x87.jpg
 5148510,Tea Party For 4,2026-10-28,new_release,4,Psychological Horror,Adventure|Walking Simulator|Puzzle|Psychological Horror|Cozy|Exploration|Choose Your Own Adventure,0,2026-12-07,5148510/e287899047999a73eac6cbfd4b444a7947e70360/capsule_231x87.jpg
-5155170,Not My Dad,2026-12-09,new_release,1,Psychological Horror,Psychological Horror|Horror|Action-Adventure|Exploration|Atmospheric|Life Sim|First-Person,0,2026-12-09,5155170/ee2a54be555b051986cb75d6c20a345c43d9ee75/capsule_231x87.jpg
 5157060,Hotdog Killer,2026-11-09,new_release,1,Horror,Horror|Cooking|Atmospheric|Shop Keeper|Simulation|Life Sim|3D,0,2026-12-07,5157060/d94509f1992a368158c6a4691299ef1eca002a25/capsule_231x87.jpg
 5159800,Mutual Occult Insurance,2026-11-25,new_release,1,Horror,Horror|Action|Online Co-Op|Indie|Multiplayer|Psychological Horror|Co-op,0,2026-12-07,5159800/361c7d2647ec3961fc87175c18ae02105a4dc990/capsule_231x87.jpg
 5160550,Astral Phase,2026-11-14,new_release,1,Psychological Horror,Psychological Horror|Horror|First-Person|Atmospheric|Story Rich|Supernatural|Mystery,0,2026-12-07,5160550/4ebdf6961a2b8020344d185dc68996fc9eabd4ce/capsule_231x87.jpg
@@ -3925,6 +3932,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5174890,Midas: Eoru,2026-10-14,new_release,3,Psychological Horror,VR|Exploration|Psychological Horror|Atmospheric|Sci-fi|PvE|Shooter,0,2026-12-07,5174890/09c8d25a8ad405de374d931bf931beb78b7796e7/capsule_231x87.jpg
 5175610,The Next Stop,2026-11-17,new_release,3,Horror,Early Access|Online Co-Op|Horror|Zombies|FPS|Indie|Roguelite,0,2026-12-07,5175610/2ea997c2f89cbd5bf32deed16dd5dd287fc3a0da/capsule_231x87.jpg
 5175840,The Extractors,2026-12-09,new_release,2,Horror,Early Access|Horror|Multiplayer|First-Person|Survival Horror|Adventure|Online Co-Op,0,2026-12-09,5175840/3b213ebf6af44e82a3a33a8739250459488bbd80/capsule_231x87.jpg
+5176520,Down to Floor Zero,2026-12-10,new_release,1,Survival Horror,Survival Horror|First-Person|Roguelite|Atmospheric|Resource Management|Adventure|Exploration,0,2026-12-10,5176520/60593c53f3927700d3311fd80150f21996eaf321/capsule_231x87.jpg
 5180580,The Inconvenience Store,2026-11-25,new_release,2,Survival Horror,Survival|Survival Horror|Procedural Generation|Base Building|Horror|Action|First-Person,0,2026-12-07,5180580/26c666046a27a5879154ed51d532e78906b8a5ea/capsule_231x87.jpg
 5181860,TOMIDER,2026-11-17,new_release,1,Psychological Horror,Psychological Horror|Horror|Side Scroller|Hand-drawn|Story Rich|Atmospheric|Mystery,0,2026-12-07,5181860/9169e70fd684fbc4c2b7a88d59c5d66917578691/capsule_231x87.jpg
 5182270,J'ba Fofi,2026-12-04,new_release,5,Survival Horror,Adventure|Action-Adventure|FPS|First-Person|Survival Horror|Horror|Psychological Horror,0,2026-12-07,5182270/a30d62aee8c77adade36cede95d85f6679d2d49c/capsule_231x87.jpg
@@ -3942,7 +3950,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5210830,The Halloway Haunting,2026-10-26,new_release,1,Horror,Horror|Puzzle|Exploration|First-Person|Co-op|Action|Adventure,0,2026-12-07,5210830/d0f4d58ad70954f5f04628435bd022159c53d7fb/capsule_231x87.jpg
 5214360,絶望ショッピング ZETSUBO SHOPPING,2026-12-01,new_release,3,Horror,Adventure|Simulation|Horror|Indie|Resource Management|Survival|Story Rich,0,2026-12-07,5214360/35d550b2d085301ee9339d3172d47260ef5b6de5/capsule_231x87.jpg
 5214570,Coma Dreams,2026-11-26,new_release,1,Psychological Horror,Psychological Horror|Adventure|Surreal|Atmospheric|First-Person|Dark|Exploration,0,2026-12-07,5214570/d2dd3a2b71ecea087be0f261e6746a67a6d7d0c7/capsule_231x87.jpg
-5217440,FailRooms,2026-11-10,established,1,Psychological Horror,Psychological Horror|Horror|Exploration|Walking Simulator|First-Person|Comedy|Atmospheric,1,2026-12-07,5217440/8a46ff6c0c21e36184fdd4cb2ec43d3bbaa09870/capsule_231x87.jpg
+5217440,FailRooms,2026-11-10,established,1,Psychological Horror,Psychological Horror|Horror|Exploration|Walking Simulator|First-Person|Comedy|Atmospheric,0,2026-12-07,5217440/8a46ff6c0c21e36184fdd4cb2ec43d3bbaa09870/capsule_231x87.jpg
 5219870,Academy Anomaly,2026-11-20,new_release,5,Survival Horror,Online Co-Op|Female Protagonist|Action|First-Person|Survival Horror|Anime|Atmospheric,0,2026-12-07,5219870/287021f4c840056128c38ff6331b9acfb277bc89/capsule_231x87.jpg
 5224530,MEAT AND FLOWERS,2026-10-14,new_release,4,Lovecraftian,Adventure|Atmospheric|Multiple Endings|Lovecraftian|Horror|Survival Horror|Dialogue Heavy,0,2026-12-07,5224530/3fca271cbda619a5cfb5be2434bd7f3540791741/capsule_231x87.jpg
 5224540,AREA 51: The Awakening,2026-12-01,new_release,1,Horror,Horror|Aliens|Atmospheric|Dark|Adventure|Realistic|Psychological Horror,0,2026-12-07,5224540/753ee9ce0c7139a551af748a6fd55cdd037192a5/capsule_231x87.jpg
@@ -3950,6 +3958,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5225090,BLINDSIGHT,2026-11-05,new_release,2,Horror,Online Co-Op|Horror|First-Person|Co-op|Survival Horror|Funny|Exploration,0,2026-12-07,5225090/cfc9306239efb992ab82ad384823d40e102c8554/capsule_231x87.jpg
 5226140,The Unhidden,2026-12-08,new_release,1,Horror,Horror|Action|Psychological Horror|Survival Horror|Exploration|Adventure|Action-Adventure,0,2026-12-08,5226140/8880232b267dc28e7aa81be0afc5d279a4d79a80/capsule_231x87.jpg
 5227100,Mimicry Kingdom,2026-10-29,new_release,3,Horror,Online Co-Op|Action|Horror|Walking Simulator|Open World|Party-Based RPG|Action RPG,0,2026-12-07,5227100/9aca8300e2a9748a709e60e2fe4d833d8690ae25/capsule_231x87.jpg
+5227160,Impferno,2026-12-09,new_release,3,Horror,Early Access|Online Co-Op|Horror|First-Person|Multiplayer|Co-op|Funny,0,2026-12-10,5227160/690f141fe5fac8bebb79df557f1b200809bd0299/capsule_231x87.jpg
 5229130,Late Night with Ken Hayes,2026-11-05,new_release,1,Horror,Horror|Psychological Horror|Atmospheric|First-Person|Story Rich|Adventure|1990's,0,2026-12-07,5229130/c4aeaebca1f0bbdd9d0eef7f92b04030e9a94634/capsule_231x87.jpg
 5230130,The Consumed,2026-10-23,new_release,1,Horror,Horror|Simulation|3D|Psychological Horror|First-Person|Adventure|Singleplayer,0,2026-12-07,5230130/79851c7265fc9626768e86db1afbe2fdad216dca/capsule_231x87.jpg
 5230310,Cradle of Ash,2026-10-31,new_release,1,Survival Horror,Survival Horror|Horror|Co-op|Online Co-Op|Multiplayer|First-Person|Zombies,0,2026-12-07,5230310/718393e136bb91dc91bd6868d688daad9a9ec306/capsule_231x87.jpg
@@ -3995,6 +4004,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5312950,Lightkeeper: Frozen Bay,2026-11-08,new_release,1,Horror,Horror|Survival Horror|Psychological Horror|Thriller|Survival|Atmospheric|Dark,0,2026-12-07,5312950/130e06e3c91a7f25df55e5dfd7ae51b08b54f616/capsule_231x87.jpg
 5313690,It Will Open,2026-11-06,new_release,1,Horror,Horror|Adventure|Psychological Horror|Simulation|First-Person|Atmospheric|Job Simulator,0,2026-12-07,5313690/d26f07ca35b7a7739dd7f5411e67b04e01439cf6/capsule_231x87.jpg
 5314330,Mandela Invasion: Alternates,2026-10-27,new_release,5,Horror,Adventure|Puzzle|Exploration|3D|Horror|Psychological Horror|Story Rich,0,2026-12-07,5314330/ad996d3d0e43acd302dfc8945cdd30fe98ca0039/capsule_231x87.jpg
+5314630,Just Until Morning,2026-12-10,new_release,1,Horror,Horror|Psychological Horror|Atmospheric|Job Simulator|First-Person|Walking Simulator|Multiple Endings,0,2026-12-10,5314630/224ed0fac1e60fafb68742ee5067457370756e67/capsule_231x87.jpg
 5315570,ZERO VISIBILITY,2026-11-05,new_release,1,Survival Horror,Survival Horror|Action|Zombies|Survival|FPS|Base Building|Adventure,0,2026-12-07,5315570/df058c928c79a277dbe1d1f9b01d14a3ee6a129f/capsule_231x87.jpg
 5316430,In Your Dreams,2026-10-29,new_release,1,Horror,Horror|Action|Casual|Survival Horror|Psychological Horror|Atmospheric|Escape Room,0,2026-12-07,5316430/5592406fe79877a0f02f7c155035ff9c830f4465/capsule_231x87.jpg
 5317740,Something in the Rows,2026-11-04,new_release,1,Survival Horror,Survival Horror|Horror|Psychological Horror|First-Person|Online Co-Op|Adventure|Atmospheric,0,2026-12-07,5317740/9e9ac2463cb30890a44c0e9c69cb66a750bddcd7/capsule_231x87.jpg
@@ -4036,13 +4046,14 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5365500,The Banishing Act,2026-11-18,new_release,1,Horror,Horror|Online Co-Op|Investigation|Action|Demons|Psychological Horror|Supernatural,0,2026-12-07,5365500/e8df148ea2265b88ccad02ff2f3e2ab904da5d2b/capsule_231x87.jpg
 5365990,Mall Slop,2026-11-11,new_release,1,Horror,Horror|First-Person|Multiplayer|Action|Adventure|PvE|PvP,0,2026-12-07,5365990/e5b294d7d87d444df7bce8d61e2122b83023c760/capsule_231x87.jpg
 5366230,Make Me Whole,2026-11-03,new_release,1,Psychological Horror,Psychological Horror|Horror|Walking Simulator|First-Person|Atmospheric|Adventure|Indie,0,2026-12-07,5366230/340aba7a84af747717228b8d61d059062bf99dbd/capsule_231x87.jpg
+5371380,Kick On Air,2026-12-09,new_release,1,Horror,Horror|Adventure|2.5D|Thriller|Surreal|Anime|Visual Novel,0,2026-12-10,5371380/44547cd42795542c1645a693a87374328599f548/capsule_231x87.jpg
 5371390,Finnigan's Magical Puppets,2026-11-21,new_release,1,Horror,Horror|Action|Adventure|Singleplayer|Survival Horror|First-Person|Dark,0,2026-12-07,5371390/1462ba6cda3afad6103979936979267de2efa445/capsule_231x87.jpg
 5375610,THERE IS NO ROOM 0,2026-10-28,new_release,2,Horror,Adventure|Horror|Singleplayer|Psychological Horror|Retro|Indie|Exploration,0,2026-12-07,5375610/71b91c02e41318d907a5c77c4a36ebb9c007c3d5/capsule_231x87.jpg
 5376580,Killer in a Corn Maze,2026-11-05,new_release,1,Horror,Horror|Survival Horror|Action|Adventure|Action-Adventure|Gore|2D,0,2026-12-07,5376580/aeb6bc5c80f52715e0b14e341b989bc94adea6c7/capsule_231x87.jpg
 5376720,Still Not Dead Yet,2026-11-26,new_release,1,Horror,Horror|Story Rich|Lovecraftian|Dialogue Heavy|Visual Novel|Gothic|Dark,0,2026-12-07,5376720/e8c9f833601725fbffe3373cf436f6c0606f5fe6/capsule_231x87.jpg
 5377190,Halloweenies Candy Run,2026-10-22,new_release,3,Horror,Physics|Procedural Generation|Horror|Online Co-Op|Comedy|Time Management|Loot,0,2026-12-07,5377190/a1971e261b742ff79aa9650c639ac2bcc0496d6f/capsule_231x87.jpg
 5377530,GRAVE SHIFT,2026-10-27,new_release,1,Survival Horror,Survival Horror|Action|Roguelike|Adventure|Horror|Isometric|Action Roguelike,0,2026-12-07,5377530/e28d6c66f500cece07b05ed7da25bab5dbf0fefd/capsule_231x87.jpg
-5379260,REC:REWIND,2026-11-09,established,1,Horror,Horror|Adventure|Survival Horror|Psychological Horror|Story Rich|First-Person|Exploration,1,2026-12-07,5379260/57181c66f3318e7829430022b0962f4f67a5748b/capsule_231x87.jpg
+5379260,REC:REWIND,2026-11-09,established,1,Horror,Horror|Adventure|Survival Horror|Psychological Horror|Story Rich|First-Person|Exploration,0,2026-12-07,5379260/57181c66f3318e7829430022b0962f4f67a5748b/capsule_231x87.jpg
 5379640,HEADSHOT: Zombie Doomsday,2026-11-11,new_release,3,Horror,Action|Zombies|Horror|Arcade|Singleplayer|Shooter|Violent,0,2026-12-07,5379640/5086be584f628a0f10580a85d6ddded9d943da20/capsule_231x87.jpg
 5379860,Maze Echo,2026-11-13,new_release,5,Psychological Horror,Interactive Fiction|Visual Novel|2D|Text-Based|Psychological Horror|Horror|Surreal,0,2026-12-07,5379860/0090cbf4921b739bd32fe93c94f762d1c1048909/capsule_231x87.jpg
 5381090,Nothing to Report,2026-10-28,new_release,3,Psychological Horror,Online Co-Op|Hidden Object|Psychological Horror|Puzzle|Horror|Jump Scare|Adventure,0,2026-12-07,5381090/a01a1e77543b022e2426c38b633624b77ef28370/capsule_231x87_alt_assets_1.jpg
@@ -4050,7 +4061,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5388110,VINDARI,2026-10-29,new_release,1,Horror,Horror|Psychological Horror|Survival Horror|Adventure|First-Person|Atmospheric|Indie,0,2026-12-07,5388110/c6d2d221b86cb77ed95e92dbff258ca16383bc99/capsule_231x87.jpg
 5391420,Found You,2026-10-28,new_release,1,Survival Horror,Survival Horror|Horror|First-Person|Stealth|Exploration|Psychological Horror|Indie,0,2026-12-07,5391420/dbfc633ea57a78ba4f851975755f3e3e66ce096d/capsule_231x87.jpg
 5391620,Beast Hunt,2026-10-26,new_release,1,Survival Horror,Survival Horror|Puzzle|Adventure|Horror|Resource Management|Action|First-Person,0,2026-12-07,5391620/79aef662b33d5f9d15e6c011f45448abb84161c2/capsule_231x87.jpg
-5392300,Specimen Zero,2026-11-10,new_release,1,Survival Horror,Survival Horror|Horror|Jump Scare|Escape Room|Online Co-Op|Action|Adventure,1,2026-12-07,5392300/e3c22ccfd07d5d0840c02840c95ff6704c4a9628/capsule_231x87.jpg
+5392300,Specimen Zero,2026-11-10,new_release,1,Survival Horror,Survival Horror|Horror|Jump Scare|Escape Room|Online Co-Op|Action|Adventure,0,2026-12-07,5392300/e3c22ccfd07d5d0840c02840c95ff6704c4a9628/capsule_231x87.jpg
 5393660,Last Light,2026-10-25,new_release,3,Horror,2D|Adventure|Horror|Psychological Horror|Atmospheric|Mystery|Survival,0,2026-12-07,5393660/e58efb1c3987aa55e146aace2de8fff7be118b67/capsule_231x87.jpg
 5393710,Lingering Torment,2026-11-15,new_release,1,Horror,Horror|Psychological Horror|Puzzle|Point & Click|Atmospheric|3D|First-Person,0,2026-12-07,5393710/54aa517d5348f599741475b615c7503c918543a9/capsule_231x87.jpg
 5394070,"The Usual, Please",2026-11-12,established,2,Horror,Job Simulator|Horror|Crime|Shop Keeper|Cooking|Simulation|3D,0,2026-12-07,5394070/df50d76e9d139638bef8592c37b69e596af7bf25/capsule_231x87.jpg
@@ -4059,7 +4070,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5406550,Goshiwon | 고시원,2026-11-26,new_release,3,Psychological Horror,Indie|First-Person|Psychological Horror|Simulation|Walking Simulator|Choices Matter|Multiple Endings,0,2026-12-07,5406550/558d27387ddca4e16bb576a3e15402e9692b3c9d/capsule_231x87.jpg
 5408770,5 Nights at Data Center,2026-11-13,new_release,1,Psychological Horror,Psychological Horror|Horror|Walking Simulator|First-Person|Atmospheric|Story Rich|Adventure,0,2026-12-07,5408770/da28855953180711ceb048fbfde531b9faccc41a/capsule_231x87.jpg
 5409780,4th Supplementary,2026-11-26,new_release,4,Horror,Exploration|Hidden Object|Walking Simulator|Horror|Casual|Puzzle|Immersive Sim,0,2026-12-07,5409780/a3b974d0add17c77185dc4c8aca6eea7c4168755/capsule_231x87.jpg
-5417190,Oops! All Mimics,2026-11-26,new_release,4,Survival Horror,Dungeon Crawler|Extraction Shooter|Funny|Survival Horror|Action Roguelike|First-Person|Mystery Dungeon,1,2026-12-07,5417190/d0c33fd6d5de5afd185a71d0bceb7ac79a61c2e1/capsule_231x87.jpg
+5417190,Oops! All Mimics,2026-11-26,new_release,4,Survival Horror,Dungeon Crawler|Extraction Shooter|Funny|Survival Horror|Action Roguelike|First-Person|Mystery Dungeon,0,2026-12-07,5417190/d0c33fd6d5de5afd185a71d0bceb7ac79a61c2e1/capsule_231x87.jpg
 5417380,Runaway Rocket,2026-11-02,new_release,3,Horror,Casual|Strategy|Horror|Singleplayer|3D|Flight|Jump Scare,0,2026-12-07,5417380/d4eff495879afbc0be6f9eb2d9fc65a1f15d441a/capsule_231x87.jpg
 5418810,OPEN UP! IT'S ME,2026-12-09,new_release,1,Psychological Horror,Psychological Horror|Horror|Atmospheric|Choices Matter|Story Rich|First-Person|Mystery,0,2026-12-09,5418810/19b3b939ad5cbc4999c8e896b8b8b01123f115b0/capsule_231x87.jpg
 5420850,SO-3: Caso 044,2026-10-30,new_release,1,Psychological Horror,Psychological Horror|Story Rich|Atmospheric|First-Person|Mystery|Adventure|Interactive Fiction,0,2026-12-07,5420850/ceb8f2967fe40dc21ba0a994ca32756c04dbb1a2/capsule_231x87.jpg
@@ -4068,12 +4079,13 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5423890,MYTHHUNT,2026-11-25,new_release,4,Horror,Extraction Shooter|Action|Adventure|Horror|Survival Horror|Open World Survival Craft|Co-op,0,2026-12-07,5423890/f6e90516f54297b29d68aac40317077d8425fb0d/capsule_231x87.jpg
 5424910,The Silence the Woods Keep,2026-11-14,new_release,4,Horror,Job Simulator|Simulation|Incremental|Horror|Resource Management|Adventure|Exploration,0,2026-12-07,5424910/8ca9e51cca3838f7cbcc2a1f49597b822f09cdf3/capsule_231x87.jpg
 5426280,CatSitter - Remastered,2026-12-01,new_release,2,Survival Horror,Singleplayer|Survival Horror|Horror|First-Person|Realistic|Adventure|Survival,0,2026-12-07,5426280/eaf2c4964400ca5c7a8862587facebccebfa1b78/capsule_231x87.jpg
-5427570,The Staring Man | 凝視男,2026-11-09,new_release,1,Horror,Horror|Psychological Horror|Walking Simulator|First-Person|Atmospheric|Mystery|Story Rich,1,2026-12-07,5427570/6397ffc0296a110802f47120677fbe3f6760af19/capsule_231x87.jpg
+5427570,The Staring Man | 凝視男,2026-11-09,new_release,1,Horror,Horror|Psychological Horror|Walking Simulator|First-Person|Atmospheric|Mystery|Story Rich,0,2026-12-07,5427570/6397ffc0296a110802f47120677fbe3f6760af19/capsule_231x87.jpg
 5430510,Abyssal Starfeast,2026-11-03,new_release,1,Horror,Horror|Cooking|Simulation|Time Management|Job Simulator|Adventure|Fishing,0,2026-12-07,5430510/5d9a0c7aee4623aaaf517c0e3cee130bfe0d0357/capsule_231x87.jpg
 5433240,Unknown Depths,2026-11-26,new_release,1,Horror,Horror|Online Co-Op|Survival Horror|Physics|Co-op|Indie|Action,0,2026-12-07,5433240/e87249479f04f205fdec0571b80b3a34e3ecc195/capsule_231x87.jpg
 5434000,A Bad Night,2026-11-13,new_release,5,Horror,Choose Your Own Adventure|Interactive Fiction|Visual Novel|2D|Horror|Choices Matter|Casual,0,2026-12-07,5434000/287be154e2f38ea7e819202529005cede977119d/capsule_231x87.jpg
 5437080,Demon Expulsion,2026-11-13,new_release,2,Horror,Action|Horror|First-Person|Demons|Pixel Graphics|Adventure|Survival Horror,0,2026-12-07,5437080/b726c5290bd552f3e5680c7b09f0a6ededda36b6/capsule_231x87.jpg
 5438370,PET HUMAN,2026-11-05,new_release,1,Horror,Horror|Psychological Horror|First-Person|Job Simulator|Simulation|Time Management|Adventure,0,2026-12-07,5438370/d4f22a8c364d1c3a5c3727b39ccc70e7a2970d0e/capsule_231x87.jpg
+5440770,Broken Contract,2026-12-10,new_release,1,Horror,Horror|Psychological Horror|Procedural Generation|Action|Stealth|Sci-fi|Dystopian ,0,2026-12-10,5440770/aebb030e0b54094f7728050162942120f27a0bc8/capsule_231x87.jpg
 5442010,Saturn 9,2026-11-13,new_release,2,Horror,First-Person|Horror|Psychological Horror|Sci-fi|Atmospheric|Adventure|Dark,0,2026-12-07,5442010/ad1f0d2a81317eb2c049696111cef1b670a2b71a/capsule_231x87.jpg
 5444230,Sealed Within,2026-11-30,new_release,4,Horror,Online Co-Op|Escape Room|Puzzle|Horror|Jump Scare|Sci-fi|Fantasy,0,2026-12-07,5444230/2e2b765d67917f059f85ba394c39c51f7f6f255c/capsule_231x87.jpg
 5446440,Villa Anzuelo: The Obituarist,2026-11-15,new_release,3,Psychological Horror,Adventure|Mystery|Psychological Horror|Story Rich|Point & Click|Puzzle|Exploration,0,2026-12-07,5446440/ad59c4365b08bfd7d7afc5076c820dd8aa51114e/capsule_231x87.jpg
@@ -4101,7 +4113,7 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5493430,Terminal Fall,2026-11-12,new_release,1,Horror,Horror|Psychological Horror|Atmospheric|Exploration|Flight|Driving|Walking Simulator,0,2026-12-07,5493430/0edbf6eb455ddd83aa3093d173d3ff49774b5d25/capsule_231x87.jpg
 5494950,Entre Sueños,2026-11-26,new_release,1,Horror,Horror|Exploration|Puzzle|Dark|Mystery|1980s|2D,0,2026-12-07,5494950/2810ed22e4025b433d915ab3b31865e5577c085d/capsule_231x87.jpg
 5496850,The Curse of Deadwood Heights,2026-11-16,new_release,5,Horror,Adventure|Point & Click|Exploration|2D|Horror|Story Rich|Singleplayer,0,2026-12-07,5496850/2fd356fa08d1c9df2e2305b1dff129644cefcde4/capsule_231x87.jpg
-5497060,Last Card,2026-12-03,new_release,4,Horror,Card Game|Roguelike Deckbuilder|Roguelike|Horror|Deckbuilding|Pixel Graphics|Atmospheric,0,2026-12-07,5497060/dafedd1f7a7534bc26d0980fbc49419fb0e66295/capsule_231x87.jpg
+5497060,Last Card,2026-12-03,new_release,4,Horror,Card Game|Roguelike Deckbuilder|Roguelike|Horror|Deckbuilding|Pixel Graphics|Atmospheric,1,2026-12-07,5497060/dafedd1f7a7534bc26d0980fbc49419fb0e66295/capsule_231x87.jpg
 5498700,GingerVitis,2026-11-12,new_release,2,Survival Horror,Action|Survival Horror|Horror|Stealth|Adventure|Survival|2.5D,0,2026-12-07,5498700/aaab39d39904f3d97c6214d9121c850f9963219d/capsule_231x87.jpg
 5499650,カサネメ様,2026-11-18,new_release,2,Horror,Action|Horror|Survival Horror|Psychological Horror|Singleplayer|3D Platformer|FPS,0,2026-12-07,5499650/c23d3f2b78d26c242f3ed9116cc861de64c29944/capsule_231x87.jpg
 5502460,Doomfield:The Maze,2026-11-13,new_release,3,Horror,First-Person|Singleplayer|Horror|Pixel Graphics|Strategy|Mystery|Action,0,2026-12-07,5502460/0d3008ec22a1d98bd601b394afa4a6cc2f896c81/capsule_231x87.jpg
@@ -4112,32 +4124,35 @@ appid,name,release_date,reason,horror_rank,horror_tag,top_tags,in_steamspy,first
 5512520,Fear Night Tales - Camp Story,2026-11-12,new_release,1,Psychological Horror,Psychological Horror|Mystery|Thriller|Horror|Story Rich|First-Person|Detective,0,2026-12-07,5512520/fa05ffb07a17a5eafbd8d4bc480c162e73aa2ccc/capsule_231x87.jpg
 5513980,Haishin,2026-11-24,established,4,Horror,Walking Simulator|3D|First-Person|Horror|Multiple Endings|Linear|Mystery,0,2026-12-07,5513980/8c2d785b060e3b6b4b8e77a886b47a5b789666c9/capsule_231x87.jpg
 5518680,Narrow,2026-11-30,new_release,2,Horror,First-Person|Horror|LGBTQ+|Linear|Narrative|Psychological Horror|Pixel Graphics,0,2026-12-07,5518680/78907ef862dc6a25375025c06d01152ccfb1ff36/capsule_231x87.jpg
-5523130,PURLOIN,2026-11-16,new_release,2,Horror,Cozy|Horror|Online Co-Op|Cute|Building|Voxel|Adventure,0,2026-12-07,5523130/6a0ce528b803b08801d1bead89f7109f6e3ae3ce/capsule_231x87.jpg
+5523130,PURLOIN,2026-11-16,new_release,2,Horror,Cozy|Horror|Online Co-Op|Cute|Building|Voxel|Adventure,0,2026-12-07,5523130/e61adba16cdbd90805c8c449124c313f2216653a/capsule_231x87.jpg
 5524120,The Further,2026-11-17,new_release,1,Horror,Horror|Online Co-Op|Psychological Horror|Survival Horror|Supernatural|Co-op|Investigation,0,2026-12-07,5524120/d1521546c04a4ff730b46d6202e3c12eae975e08/capsule_231x87.jpg
 5528170,The Rabbit's Apple,2026-12-03,new_release,2,Horror,Casual|Horror|Dark|Falling Blocks|Puzzle|Singleplayer|2D,0,2026-12-07,5528170/e74376def347c664e6e5cd78e29ad412d628ca14/capsule_231x87.jpg
 5529590,Entropic Signal,2026-11-21,new_release,5,Horror,Action Roguelike|Bullet Hell|Roguelite|Bullet Heaven|Horror|Roguelike|Dark,0,2026-12-07,5529590/bd29a80b63ea2712bb83f9bae7c50f2cb028fad7/capsule_231x87.jpg
 5533860,PUT IT BACK,2026-11-17,new_release,1,Horror,Horror|Online Co-Op|Psychological Horror|Co-op|Job Simulator|Survival Horror|Simulation,0,2026-12-07,5533860/d89ad3e576872bcdfac61b8638480cd9452a6a00/capsule_231x87.jpg
-5535640,The Last Delivery,2026-12-04,new_release,2,Horror,Adventure|Horror|Atmospheric|Cooking|Job Simulator|Psychological Horror|Walking Simulator,0,2026-12-07,5535640/a0803903049fc9a7e681716844e50c87fc4695dc/capsule_231x87.jpg
+5535640,The Last Delivery,2026-12-04,new_release,2,Horror,Adventure|Horror|Atmospheric|Cooking|Job Simulator|Psychological Horror|Walking Simulator,1,2026-12-07,5535640/a0803903049fc9a7e681716844e50c87fc4695dc/capsule_231x87.jpg
 5537960,Anomaly Bird,2026-11-30,new_release,2,Psychological Horror,Casual|Psychological Horror|Horror|Puzzle|Arcade|Action|Indie,0,2026-12-07,5537960/c01281e0ec2787352ae94baf03476e1b5317e45b/capsule_231x87.jpg
 5543250,Who's NULL?,2026-11-23,new_release,4,Horror,Strategy|3D|First-Person|Horror|Mystery|PvP|Indie,0,2026-12-07,5543250/42ff14a0c3ce5669dc593df111b5d11031063c36/capsule_231x87.jpg
 5543420,Clara Wraiths 3,2026-11-19,new_release,3,Horror,Adventure|Casual|Horror|Walking Simulator|Survival Horror|Female Protagonist|Exploration,0,2026-12-07,5543420/86d1914d1afaf3fd4734fc4cb980ca5232bf23e9/capsule_231x87.jpg
 5544560,Midnight Yakiniku | 深夜焼肉,2026-11-26,new_release,1,Psychological Horror,Psychological Horror|Horror|First-Person|Atmospheric|Walking Simulator|Exploration|Adventure,0,2026-12-07,5544560/1d154e01b6eef353b8ce6cc07b8f4b88be55d023/capsule_231x87.jpg
-5545050,CLT Supermarket,2026-11-28,new_release,1,Horror,Horror|Casual|Psychological Horror|Story Rich|Atmospheric|Action|Shooter,0,2026-12-07,5545050/7f20e43da2e541269dd6abd12d3b2ac2af231b84/capsule_231x87.jpg
+5545050,CLT Supermarket,2026-11-28,new_release,1,Horror,Horror|Casual|Psychological Horror|Story Rich|Atmospheric|Action|Shooter,1,2026-12-07,5545050/7f20e43da2e541269dd6abd12d3b2ac2af231b84/capsule_231x87.jpg
 5547050,Yoban,2026-11-30,new_release,1,Horror,Horror|Psychological Horror|Interactive Fiction|Story Rich|Adventure|Atmospheric|Multiple Endings,0,2026-12-07,5547050/30b9e4f470589aedf816e0e468da007157cbe91f/capsule_231x87.jpg
-5553140,Sweetie's Motel,2026-12-09,new_release,1,Horror,Horror|Online Co-Op|Exploration|Funny|Free to Play|First-Person|Psychological Horror,0,2026-12-09,5553140/ced3edba7ea1e93fad5cbd6ba15bf0a40849a89f/capsule_231x87.jpg
+5553140,Sweetie's Motel,2026-12-10,new_release,1,Horror,Horror|Online Co-Op|Exploration|Funny|Free to Play|First-Person|Psychological Horror,0,2026-12-09,5553140/ced3edba7ea1e93fad5cbd6ba15bf0a40849a89f/capsule_231x87.jpg
 5557210,Mandatory Overtime | 強制残業,2026-12-03,new_release,1,Psychological Horror,Psychological Horror|Simulation|Horror|Adventure|First-Person|Psychological|Walking Simulator,0,2026-12-07,5557210/29262dd66252b20e3f89fdd26c6a18c31136bdf7/capsule_231x87.jpg
 5559510,RATS,2026-12-08,new_release,1,Horror,Horror|Multiplayer|Online Co-Op|PvP|Survival Horror|Stealth|Action,0,2026-12-08,5559510/494818c18b86cb222e01b9496b563cf12067887f/capsule_231x87.jpg
 5559520,Fished Out,2026-11-27,new_release,2,Horror,Fishing|Horror|Adventure|Gambling|Roguelike|Multiplayer|Online Co-Op,0,2026-12-07,5559520/612cf822ca141fd623c8e44f0dc22e37ba6dd9be/capsule_231x87.jpg
 5561640,Last Lantern,2026-12-03,new_release,1,Horror,Horror|Online Co-Op|Simulation|Time Management|Adventure|Job Simulator|Shop Keeper,0,2026-12-07,5561640/4b03028ae76b5561b98429af2d288741be684109/capsule_231x87.jpg
-5568040,Deep Clean,2026-11-27,new_release,2,Horror,Online Co-Op|Horror|Co-op|Cleaning|Funny|Action|Job Simulator,0,2026-12-07,5568040/53fbe14b8ece379056274f721b921972506cfce8/capsule_231x87.jpg
+5568040,Deep Clean,2026-11-27,new_release,2,Horror,Online Co-Op|Horror|Co-op|Cleaning|Funny|Action|Job Simulator,1,2026-12-07,5568040/53fbe14b8ece379056274f721b921972506cfce8/capsule_231x87.jpg
 5568640,Tidy Up: Midnight Cleaner Simulator,2026-12-08,new_release,5,Horror,Casual|Simulation|Indie|First-Person|Horror|Singleplayer,0,2026-12-09,5568640/eb1d34c559bed0cfd2ad22f1374d8eb3b1af0c79/capsule_231x87.jpg
-5568830,Awake or Sleep: Anomaly,2026-11-27,new_release,5,Horror,Immersive Sim|Walking Simulator|3D|First-Person|Horror|Adventure|Psychological Horror,0,2026-12-07,5568830/43d71296499a70cd5c5e1039eb09ea7704c3204a/capsule_231x87.jpg
-5577930,Spooky House Maker,2026-11-29,new_release,3,Horror,Simulation|3D|Horror|PvP|Multiplayer|Singleplayer|Indie,0,2026-12-07,5577930/a17bd401c05cac098da06715bdfa572a1821b044/capsule_231x87.jpg
+5568830,Awake or Sleep: Anomaly,2026-11-27,new_release,5,Horror,Immersive Sim|Walking Simulator|3D|First-Person|Horror|Adventure|Psychological Horror,1,2026-12-07,5568830/43d71296499a70cd5c5e1039eb09ea7704c3204a/capsule_231x87.jpg
+5575750,TENANT PROTOCOL,2026-12-10,new_release,1,Horror,Horror|Psychological Horror|Mystery|Supernatural|Walking Simulator|Adventure|Jump Scare,0,2026-12-10,5575750/ccfd4ee105a6ccd32d47a52f3856c2ad482f844b/capsule_231x87.jpg
+5577930,Spooky House Maker,2026-11-29,new_release,3,Horror,Simulation|3D|Horror|PvP|Multiplayer|Singleplayer|Indie,1,2026-12-07,5577930/a17bd401c05cac098da06715bdfa572a1821b044/capsule_231x87.jpg
 5578420,FINAL CUT,2026-12-07,new_release,1,Psychological Horror,Psychological Horror|Horror|Interactive Fiction|Adventure|Choose Your Own Adventure|Text-Based|Atmospheric,0,2026-12-07,5578420/30f02c90c303dc40cef2d12426c1ee6b43451b0a/capsule_231x87.jpg
 5585460,Night Whisper Lane: Anniversary Edition,2026-12-04,new_release,2,Survival Horror,Point & Click|Survival Horror|Adventure|Turn-Based Combat|Puzzle|Horror|Boss Rush,0,2026-12-07,5585460/e2466ee2f79cc9fb33fb74ee4244937e5124cb98/capsule_231x87.jpg
 5585780,Five Nights with the Boys,2026-12-04,new_release,5,Horror,Strategy|Point & Click|2D|First-Person|Horror|Psychological Horror|Multiple Endings,0,2026-12-07,5585780/55be3132f7f3506af2ddd469782d674398e7a42e/capsule_231x87.jpg
 5586540,Harper's Hallways,2026-11-26,new_release,1,Horror,Horror|Minimalist|Psychological Horror|First-Person|Jump Scare|Indie,0,2026-12-07,5586540/e591fa49c0e4e3b97a56e1ab3498aaaeb0ec60e5/capsule_231x87.jpg
 5589050,PLEASE CHOOSE A DOOR : 24 HOURS BEHIND THE DOOR,2026-12-08,new_release,1,Horror,Horror|Choose Your Own Adventure|Psychological Horror|Jump Scare|Roguelite|Pixel Graphics|Dark,0,2026-12-09,5589050/ab1a8f970b22f7d5218a73233c27eed499ebd339/capsule_231x87.jpg
+5591340,Capsule Hotel | カプセルホテル,2026-12-10,new_release,1,Horror,Horror|Psychological Horror|Simulation|Walking Simulator|Indie|Mystery|Atmospheric,0,2026-12-10,5591340/db9fbd8258f971fe862cf2660bfa4cc770ae220b/capsule_231x87.jpg
 5591540,Hollow Galley,2026-12-03,new_release,3,Survival Horror,Strategy|Singleplayer|Survival Horror|Action|Third-Person Shooter|Action-Adventure|3D,0,2026-12-07,5591540/1606b31620adf758bdf284354775d8151509e5b6/capsule_231x87.jpg
 5594450,Still on Display,2026-12-08,new_release,1,Psychological Horror,Psychological Horror|Horror|First-Person|Simulation|Atmospheric|Adventure|Job Simulator,0,2026-12-09,5594450/59f80a8331b737a40790af8d6ba2b1f75c43d15d/capsule_231x87.jpg
+5629070,Last Rate,2026-12-08,new_release,5,Horror,Roguelike|Dice|Strategy|Singleplayer|Horror|Psychological Horror|Atmospheric,0,2026-12-10,5629070/5d322322052add2b5b132b8bc460743365a29b9a/capsule_231x87.jpg
 5629150,A Chat with Naila,2026-12-09,new_release,3,Psychological Horror,Visual Novel|Simulation|Psychological Horror|Anime|Mystery|Interactive Fiction|Atmospheric,0,2026-12-09,5629150/f0324bb67fe278050e6f8c4cd9c47e03d3281609/capsule_231x87.jpg

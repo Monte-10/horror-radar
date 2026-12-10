@@ -1,23 +1,23 @@
 {
-  "built_on": "2026-12-09",
-  "store_rows": 24644,
-  "store_unique_apps": 24613,
-  "store_duplicate_rows": 1,
-  "steamspy_rows": 582,
-  "steamspy_rows_included": 172,
-  "included": 4142,
+  "built_on": "2026-12-10",
+  "store_rows": 24686,
+  "store_unique_apps": 24652,
+  "store_duplicate_rows": 4,
+  "steamspy_rows": 625,
+  "steamspy_rows_included": 184,
+  "included": 4157,
   "included_by_reason": {
-    "established": 3487,
-    "new_release": 655
+    "established": 3490,
+    "new_release": 667
   },
   "excluded_by_reason": {
     "adult_content": 498,
-    "below_size_floor": 5131,
-    "horror_marginal": 9895,
+    "below_size_floor": 5132,
+    "horror_marginal": 9908,
     "non_game_name": 8,
     "not_a_single_game": 30,
-    "unreleased": 4939,
-    "steamspy_only": 260
+    "unreleased": 4949,
+    "steamspy_only": 264
   },
   "allowlist_missing_from_store": []
 }
