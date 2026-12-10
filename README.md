@@ -90,7 +90,9 @@ cd web && npm install && npm run dev
 | `data/runs.csv` | one line per run: expected, answered, no data, failed, seconds | every run |
 | `data/backfill/steamcharts.parquet` | `ts, appid, players, kind`: SteamCharts history before our first snapshot | once |
 
-The review files also carry `discount` (the store's % off that day) from 2026-12-10 on.
+From 2026-12-10 the review files also carry `discount` (the store's % off that day) and
+`steamspy_ccu` (SteamSpy's peak concurrent players the day before, for the few hundred games
+its horror tag lists include), a check on the peaks our 6-hourly snapshots miss.
 
 Query it with the built-in DuckDB views (`catalog`, `players`, `reviews`, `runs`, and
 `history`, which is `players` preceded by the SteamCharts backfill):

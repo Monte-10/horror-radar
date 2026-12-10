@@ -92,7 +92,8 @@ def cmd_catalog(args) -> int:
     storage.write_parquet(
         paths.reviews_file(started),
         "appid INTEGER, reviews_total INTEGER, reviews_pct_positive SMALLINT, "
-        "steamspy_positive INTEGER, steamspy_negative INTEGER, discount SMALLINT",
+        "steamspy_positive INTEGER, steamspy_negative INTEGER, discount SMALLINT, "
+        "steamspy_ccu INTEGER",
         [
             (
                 d.appid,
@@ -101,6 +102,8 @@ def cmd_catalog(args) -> int:
                 spy[d.appid].positive if d.appid in spy else None,
                 spy[d.appid].negative if d.appid in spy else None,
                 d.discount,
+                # SteamSpy's peak concurrent players the day before (no history kept there)
+                spy[d.appid].ccu if d.appid in spy else None,
             )
             for d in result.included
         ],
