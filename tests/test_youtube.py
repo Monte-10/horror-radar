@@ -116,3 +116,24 @@ def test_query_override_still_requires_the_name_in_the_title():
     videos = youtube.recent_videos(client, "k", "INSIDE", NOW, query="INSIDE Playdead")
     assert [v.id for v in videos] == ["a"]
     assert client.calls[0][1]["q"] == "INSIDE Playdead"
+
+
+def test_longer_names_finds_games_that_contain_this_one():
+    catalog = ["Subnautica", "Subnautica 2", "The Forest", "Sons Of The Forest", "Scorn"]
+    assert youtube.longer_names("Subnautica", catalog) == ["Subnautica 2"]
+    assert youtube.longer_names("The Forest", catalog) == ["Sons Of The Forest"]
+    assert youtube.longer_names("Subnautica 2", catalog) == []
+
+
+def test_titles_naming_a_longer_game_are_left_out():
+    client = FakeClient(
+        search={
+            "items": [
+                item("a", "Subnautica 2 early access first look"),
+                item("b", "Subnautica - 100% walkthrough"),
+            ]
+        },
+        videos={"items": [{"id": "b", "statistics": {"viewCount": "10"}}]},
+    )
+    videos = youtube.recent_videos(client, "k", "Subnautica", NOW, exclude=["Subnautica 2"])
+    assert [v.id for v in videos] == ["b"]

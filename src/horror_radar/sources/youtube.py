@@ -73,6 +73,20 @@ def mentions(title: str, game: str) -> bool:
     return bool(name) and f" {name} " in f" {normalize(title)} "
 
 
+def longer_names(game: str, catalog: list[str]) -> list[str]:
+    """Other catalog games whose name contains this one's ("Subnautica" -> "Subnautica 2",
+    "Subnautica: Below Zero"). A title naming one of them is about that game, not this one."""
+    name = normalize(search_name(game))
+    if not name:
+        return []
+    out = []
+    for other in catalog:
+        n = normalize(other)
+        if n != normalize(game) and n != name and f" {name} " in f" {n} ":
+            out.append(other)
+    return out
+
+
 def _check(data: object) -> dict:
     if not isinstance(data, dict):
         raise FetchError("YouTube answered with something that is not a JSON object")
@@ -86,12 +100,18 @@ def _check(data: object) -> dict:
 
 
 def recent_videos(
-    client: Client, key: str, game: str, now: datetime, query: str | None = None
+    client: Client,
+    key: str,
+    game: str,
+    now: datetime,
+    query: str | None = None,
+    exclude: list[str] = (),
 ) -> list[Video]:
     """Most-viewed videos of the last 7 days whose title names the game, most viewed first.
 
     `query` overrides the search text for names too common to search alone (see
-    config/youtube_queries.csv); the title must still name the game."""
+    config/youtube_queries.csv); the title must still name the game. Titles that name a game in
+    `exclude` (see longer_names) are left out: "Subnautica 2" videos are not Subnautica's."""
     headers = {"X-Goog-Api-Key": key}
     name = search_name(game)
     found = _check(
@@ -116,7 +136,13 @@ def recent_videos(
         sn = dict(item.get("snippet", {}))
         sn["title"] = html.unescape(sn.get("title", ""))  # search titles come HTML-escaped
         sn["channelTitle"] = html.unescape(sn.get("channelTitle", ""))
-        if vid and mentions(sn["title"], name):
+        if (
+            vid
+            and mentions(sn["title"], name)
+            and not any(
+                mentions(sn["title"], search_name(o)) or mentions(sn["title"], o) for o in exclude
+            )
+        ):
             snippets[vid] = sn
     if not snippets:
         return []

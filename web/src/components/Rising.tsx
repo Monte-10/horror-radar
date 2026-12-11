@@ -5,7 +5,7 @@ import { fmtCompact, fmtInt, useYouTube, type Game, type Series } from "../data"
 import { useLang } from "../i18n";
 import { evaluate, passes, type Params, type Result } from "../signal";
 import { Capsule } from "./ui";
-import { TopVideoLine } from "./YouTube";
+import { matchesCoverage, TopVideoLine, useCoverageParam } from "./YouTube";
 
 const WINDOWS = [1, 3, 7];
 const MIN_PLAYERS = [10, 25, 50, 100, 250, 500, 1000];
@@ -32,7 +32,11 @@ function useParamsFromUrl(defaults: Params) {
     else next.set(k, v);
     setUrl(next, { replace: true });
   };
-  const reset = () => setUrl(new URLSearchParams(), { replace: true });
+  const reset = () => {
+    const next = new URLSearchParams(url);
+    for (const k of ["w", "mp", "mr", "new"]) next.delete(k);
+    setUrl(next, { replace: true });
+  };
   const dirty = ["w", "mp", "mr", "new"].some((k) => url.has(k));
   return { p, onlyNew, set, reset, dirty };
 }
@@ -110,18 +114,20 @@ export function RisingPanel({ games, series, defaults }: { games: Game[]; series
   const { t, lang } = useLang();
   const { p, onlyNew, set, reset, dirty } = useParamsFromUrl(defaults);
   const yt = useYouTube();
+  const [coverage] = useCoverageParam();
 
   const ranked = useMemo(() => {
     const out: { g: Game; r: Result; days: (number | null)[] }[] = [];
     for (const g of games) {
       if (onlyNew && g.why !== "new_release") continue;
+      if (!matchesCoverage(yt.data, g.id, coverage)) continue;
       const days = series[String(g.id)];
       if (!days) continue;
       const r = evaluate(days, p);
       if (r && passes(r, p)) out.push({ g, r, days });
     }
     return out.sort((a, b) => b.r.ratio - a.r.ratio || b.r.recent - a.r.recent);
-  }, [games, series, p, onlyNew]);
+  }, [games, series, p, onlyNew, yt.data, coverage]);
 
   const ratio = (x: number) =>
     `×${x.toLocaleString(lang === "es" ? "es-ES" : "en-US", { maximumFractionDigits: x < 10 ? 2 : 0 })}`;

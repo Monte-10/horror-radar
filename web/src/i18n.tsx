@@ -24,6 +24,14 @@ const es = {
     source: (when: string) => `Datos de la API de YouTube, consultados el ${when}. Se renuevan cada día y no se guardan.`,
     terms: "Condiciones de servicio de YouTube",
     notSearched: "Solo se busca en YouTube a diario para los juegos que despegan y los estrenos más jugados.",
+    filter: {
+      label: "Cobertura en YouTube",
+      all: "Todos",
+      with: "Con vídeos esta semana",
+      without: "Sin vídeos esta semana",
+      empty: "Ningún juego de esta lista con ese filtro.",
+      hint: "Cada día se busca en YouTube a los juegos que despegan, los estrenos y los más jugados (hasta 80). «Sin vídeos» son los buscados que no tienen ningún vídeo de los últimos 7 días con su nombre en el título: lo que nadie ha cubierto. Los no buscados no entran en ninguno de los dos.",
+    },
   },
   radar: {
     title: "Qué se juega en el terror de Steam",
@@ -173,6 +181,14 @@ const en: Dict = {
     source: (when: string) => `Data from the YouTube API, fetched on ${when}. Refreshed daily and not kept.`,
     terms: "YouTube Terms of Service",
     notSearched: "YouTube is searched daily only for the games taking off and the most-played new releases.",
+    filter: {
+      label: "YouTube coverage",
+      all: "All",
+      with: "With videos this week",
+      without: "No videos this week",
+      empty: "No game in this list matches that filter.",
+      hint: "Each day YouTube is searched for the games taking off, the new releases and the most played (up to 80). \"No videos\" are those searched with no video from the last 7 days naming them in the title: what nobody has covered. Games not searched are in neither.",
+    },
   },
   radar: {
     title: "What Steam horror is playing",

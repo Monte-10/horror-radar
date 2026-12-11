@@ -1,5 +1,6 @@
 import { ExternalLink } from "lucide-react";
-import { fmtCompact, fmtInt, type YouTube } from "../data";
+import { useSearchParams } from "react-router-dom";
+import { fmtCompact, fmtInt, useYouTube, type YouTube } from "../data";
 import { useLang } from "../i18n";
 
 export const YT_TERMS = "https://www.youtube.com/t/terms";
@@ -63,6 +64,63 @@ export function VideoList({ yt, appid }: { yt: YouTube; appid: number }) {
           {t.yt.terms}
         </a>
       </p>
+    </div>
+  );
+}
+
+/** Coverage filter: "with" = YouTube returned videos naming the game this week; "without" = it
+ * was searched and returned none. Games not searched today match neither (unknown, not zero). */
+export type Coverage = "with" | "without";
+
+export function coverageOf(yt: YouTube | null | undefined, appid: number): Coverage | "unsearched" {
+  if (!yt || !yt.searched.includes(appid)) return "unsearched";
+  return yt.games[String(appid)]?.length ? "with" : "without";
+}
+
+export const matchesCoverage = (yt: YouTube | null | undefined, appid: number, want: Coverage | null) =>
+  !want || coverageOf(yt, appid) === want;
+
+/** The `yt` URL parameter, so a filtered view can be shared as a link. */
+export function useCoverageParam() {
+  const [url, setUrl] = useSearchParams();
+  const raw = url.get("yt");
+  const value: Coverage | null = raw === "with" || raw === "without" ? raw : null;
+  const set = (v: Coverage | null) => {
+    const next = new URLSearchParams(url);
+    if (v) next.set("yt", v);
+    else next.delete("yt");
+    next.delete("page");
+    setUrl(next, { replace: true });
+  };
+  return [value, set] as const;
+}
+
+export function CoverageFilter({ className = "" }: { className?: string }) {
+  const { t } = useLang();
+  const yt = useYouTube();
+  const [value, set] = useCoverageParam();
+  if (!yt.data) return null; // no YouTube results published yet: nothing to filter by
+  const opts: [Coverage | null, string][] = [
+    [null, t.yt.filter.all],
+    ["with", t.yt.filter.with],
+    ["without", t.yt.filter.without],
+  ];
+  return (
+    <div role="group" aria-label={t.yt.filter.label} className={`flex flex-wrap items-center gap-2 ${className}`}>
+      <span className="text-xs text-muted">{t.yt.filter.label}</span>
+      {opts.map(([v, label]) => (
+        <button
+          key={label}
+          onClick={() => set(v)}
+          aria-pressed={value === v}
+          className={`rounded-full border px-3 py-1 text-xs transition-colors ${
+            value === v ? "border-accent bg-accent-soft text-ink" : "border-line text-ink-2 hover:text-ink"
+          }`}
+        >
+          {label}
+        </button>
+      ))}
+      <span className="basis-full text-[11px] leading-relaxed text-muted">{t.yt.filter.hint}</span>
     </div>
   );
 }

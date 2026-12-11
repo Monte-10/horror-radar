@@ -2,7 +2,8 @@ import { ChevronDown, ChevronUp, Search } from "lucide-react";
 import { useMemo } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Capsule, Delta, LoadError, Loading } from "../components/ui";
-import { fmtCompact, fmtDate, fmtInt, useGames, useSummary, type Game } from "../data";
+import { CoverageFilter, matchesCoverage, useCoverageParam } from "../components/YouTube";
+import { fmtCompact, fmtDate, fmtInt, useGames, useSummary, useYouTube, type Game } from "../data";
 import { useLang } from "../i18n";
 
 type SortKey = "p" | "d24" | "pk7" | "rv" | "rvp" | "rd";
@@ -15,6 +16,8 @@ export function CatalogPage() {
   const { t, lang } = useLang();
   const games = useGames();
   const floor = useSummary().data?.mover_floor ?? { now: 50, before: 10 };
+  const yt = useYouTube();
+  const [coverage] = useCoverageParam();
   const [params, setParams] = useSearchParams();
   const q = params.get("q") ?? "";
   const kind = params.get("kind") ?? "all";
@@ -35,6 +38,7 @@ export function CatalogPage() {
     const filtered = games.data.filter(
       (g) =>
         (kind === "all" || g.why === kind) &&
+        matchesCoverage(yt.data, g.id, coverage) &&
         (!needle || normalize(g.n).includes(needle) || String(g.id) === needle) &&
         // Sorting by change: 1 -> 6 players is +500% and means nothing, so apply the radar's floor.
         (sort !== "d24" || ((g.p ?? 0) >= floor.now && (g.p24 ?? 0) >= floor.before)),
@@ -49,7 +53,7 @@ export function CatalogPage() {
       const c = va < vb ? -1 : va > vb ? 1 : 0;
       return desc ? -c : c;
     });
-  }, [games.data, q, kind, sort, desc, floor.now, floor.before]);
+  }, [games.data, q, kind, sort, desc, floor.now, floor.before, yt.data, coverage]);
 
   if (games.isPending) return <Loading />;
   if (games.error) return <LoadError error={games.error} />;
@@ -107,6 +111,7 @@ export function CatalogPage() {
         </div>
         <span className="text-xs text-muted sm:ml-auto">{t.catalog.results(fmtInt(rows.length, lang))}</span>
       </div>
+      <CoverageFilter />
       {sort === "d24" && <p className="-mt-2 text-xs text-muted">{t.catalog.floorNote(floor.now, floor.before)}</p>}
 
       <div className="card overflow-x-auto">

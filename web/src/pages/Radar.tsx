@@ -1,8 +1,9 @@
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { RisingPanel } from "../components/Rising";
+import { CoverageFilter, matchesCoverage, useCoverageParam } from "../components/YouTube";
 import { Delta, GameRow, LoadError, Loading, Section, StatTile } from "../components/ui";
-import { fmtCompact, fmtDay, fmtInt, useGames, useSeries, useSummary, type Game } from "../data";
+import { fmtCompact, fmtDay, fmtInt, useGames, useSeries, useSummary, useYouTube, type Game } from "../data";
 import { DEFAULTS } from "../signal";
 import { useLang, type Dict } from "../i18n";
 
@@ -18,6 +19,8 @@ export function RadarPage() {
   const summary = useSummary();
   const games = useGames();
   const series = useSeries();
+  const yt = useYouTube();
+  const [coverage] = useCoverageParam();
   if (summary.isPending || games.isPending || series.isPending) return <Loading />;
   if (summary.error || games.error || series.error)
     return <LoadError error={summary.error ?? games.error ?? series.error} />;
@@ -25,6 +28,13 @@ export function RadarPage() {
   const s = summary.data;
   const byId = new Map(games.data.map((g) => [g.id, g]));
   const pick = (ids: number[]) => ids.map((id) => byId.get(id)).filter((g): g is Game => !!g);
+  // With a coverage filter, rank every game client-side (the summary lists are only the top 20).
+  const byPlayers = (only?: Game["why"]) =>
+    games.data
+      .filter((g) => g.p != null && (!only || g.why === only) && matchesCoverage(yt.data, g.id, coverage))
+      .sort((a, b) => (b.p ?? 0) - (a.p ?? 0));
+  const mostPlayed = coverage ? byPlayers() : pick(s.lists.most_played);
+  const newReleases = coverage ? byPlayers("new_release") : pick(s.lists.new_releases);
   const totalDelta =
     s.players_before && s.players_before > 0 ? (s.players_now - s.players_before) / s.players_before : null;
 
@@ -56,14 +66,16 @@ export function RadarPage() {
         />
       </div>
 
+      <CoverageFilter className="card p-3" />
+
       <RisingPanel games={games.data} series={series.data} defaults={s.signal_defaults ?? DEFAULTS} />
 
       <div className="grid gap-4 lg:grid-cols-2">
         <Section title={t.radar.mostPlayed} hint={t.radar.mostPlayedHint}>
-          <List games={pick(s.lists.most_played)} metric="players" />
+          <List games={mostPlayed} metric="players" />
         </Section>
         <Section title={t.radar.newReleases} hint={t.radar.newReleasesHint}>
-          <List games={pick(s.lists.new_releases)} metric="players" />
+          <List games={newReleases} metric="players" />
         </Section>
       </div>
 
@@ -75,6 +87,8 @@ export function RadarPage() {
 }
 
 function List({ games, metric }: { games: Game[]; metric: "players" | "delta" }) {
+  const { t } = useLang();
+  if (!games.length) return <p className="py-6 text-center text-sm text-muted">{t.yt.filter.empty}</p>;
   return (
     <ol className="-mx-2">
       {games.slice(0, 10).map((g, i) => (
