@@ -1,0 +1,23 @@
+# Manual check that the API keys stored as repository secrets work. Prints only the HTTP
+# status and the API's error reason, never the key (GitHub also masks secrets in logs).
+name: check-keys
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  youtube:
+    runs-on: ubuntu-latest
+    steps:
+      - name: YouTube Data API key answers (videos.list, 1 quota unit)
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          test -n "$YOUTUBE_API_KEY" || { echo "YOUTUBE_API_KEY is not set"; exit 1; }
+          code=$(curl -s -o r.json -w '%{http_code}' \
+            "https://www.googleapis.com/youtube/v3/videos?part=id&id=dQw4w9WgXcQ&key=$YOUTUBE_API_KEY")
+          echo "HTTP $code"
+          jq -r 'if .error then "error: \(.error.errors[0].reason) - \(.error.message)" else "ok: \(.items | length) video found" end' r.json
+          test "$code" = 200
