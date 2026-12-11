@@ -50,4 +50,5 @@ def test_hours_since_last_players_run():
 def test_staleness():
     assert health.staleness(None) is None
     assert health.staleness(6.5) is None
-    assert "13.0 h" in health.staleness(13.0)
+    assert health.staleness(15.6) is None  # GitHub's usual scheduler gap: not an alarm
+    assert "25.0 h" in health.staleness(25.0)

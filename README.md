@@ -43,7 +43,8 @@ reasoning are in [docs/catalog-rules.md](docs/catalog-rules.md); the manual over
 **Players.** About every 6 hours, one call per catalog game to the Steam Web API. Each run
 writes one new Parquet file and never rewrites an old one, so git stores each snapshot once.
 GitHub's scheduler is best-effort: in the first two days it triggered 3 of the 8 expected
-6-hourly runs, hours late, and one of those never started. So the workflow fires every hour
+6-hourly runs, hours late, and one of those never started; even the hourly schedule only
+lands every 8 to 16 hours. So the workflow fires every hour
 and the collector skips unless the last snapshot is at least 5 hours old. Snapshot times are therefore irregular; use `ts`,
 not the file name, as the time of a count.
 
@@ -70,8 +71,10 @@ channel rankings). The key is a repository secret, sent in a request header.
 number of games answer (compared with the median of the previous 8 runs), or when a catalog
 rebuild would shrink the catalog by more than 30%. In that last case the old catalog is kept.
 Whatever was collected is committed before the run fails. Runs that never happen cannot fail,
-so a players run that follows a gap of more than 12 hours also raises an alert, and the daily
-catalog job checks the same thing (`horror-radar freshness`) from its own schedule.
+so a players run that follows a gap of more than 24 hours also raises an alert, and the daily
+catalog job checks the same thing (`horror-radar freshness`) from its own schedule. The limit
+was 12 hours at first, but GitHub fires the hourly schedule only every 8 to 16 hours in
+practice, so that only produced false alarms.
 
 ## Website
 

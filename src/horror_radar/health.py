@@ -45,8 +45,10 @@ def catalog_shrank(new_size: int, previous_size: int) -> str | None:
 # Snapshots are due every 6 hours; GitHub's scheduler is best-effort and can delay or drop
 # runs, so the workflow fires hourly and skips when the last snapshot is this recent.
 MIN_GAP_HOURS = 5.0
-# No snapshot for this long means the schedule is broken, even if no run failed.
-MAX_GAP_HOURS = 12.0
+# No snapshot for this long means the schedule is broken, even if no run failed. It was 12 h,
+# but in practice GitHub fires the hourly cron only every 8-16 hours (gaps of 14.4, 15.4 and
+# 15.6 h on 2026-12-10/11), so 12 h raised false alarms; a whole day without one is real.
+MAX_GAP_HOURS = 24.0
 
 
 def hours_since_last(runs: list[dict], kind: str, now: datetime) -> float | None:
