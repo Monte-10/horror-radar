@@ -1,0 +1,259 @@
+{
+ "facts": {
+  "week": "2026-W50",
+  "from": "2026-12-04",
+  "to": "2026-12-11",
+  "data_until": "2026-12-11T08:34Z",
+  "games_tracked": 4157,
+  "rising": {
+   "passing": 12,
+   "filter": {
+    "window_days": 7,
+    "min_players": 50,
+    "min_ratio": 1.5,
+    "only_new": false
+   },
+   "games": [
+    {
+     "rank": 1,
+     "name": "Menace from the Deep",
+     "appid": 2644610,
+     "ratio": 3.65,
+     "recent": 172,
+     "baseline": 40,
+     "young": false,
+     "discount_pct": 75
+    },
+    {
+     "rank": 2,
+     "name": "Scorn",
+     "appid": 698670,
+     "ratio": 3.3,
+     "recent": 186,
+     "baseline": 49,
+     "young": false,
+     "discount_pct": 90
+    },
+    {
+     "rank": 3,
+     "name": "Cronos: The New Dawn",
+     "appid": 2101960,
+     "ratio": 2.34,
+     "recent": 678,
+     "baseline": 284,
+     "young": false,
+     "discount_pct": 50
+    },
+    {
+     "rank": 4,
+     "name": "GONE Fishing",
+     "appid": 3645890,
+     "ratio": 2.26,
+     "recent": 532,
+     "baseline": 230,
+     "young": false,
+     "discount_pct": 50
+    },
+    {
+     "rank": 5,
+     "name": "Subnautica 2",
+     "appid": 1962700,
+     "ratio": 2.05,
+     "recent": 16829,
+     "baseline": 8209,
+     "young": false
+    },
+    {
+     "rank": 6,
+     "name": "Barotrauma",
+     "appid": 602960,
+     "ratio": 2.03,
+     "recent": 10074,
+     "baseline": 4957,
+     "young": false,
+     "discount_pct": 50
+    },
+    {
+     "rank": 7,
+     "name": "A Game About Digging A Hole™",
+     "appid": 3244220,
+     "ratio": 1.85,
+     "recent": 160,
+     "baseline": 82,
+     "young": false,
+     "discount_pct": 50
+    },
+    {
+     "rank": 8,
+     "name": "The Baby In Yellow",
+     "appid": 2291340,
+     "ratio": 1.81,
+     "recent": 82,
+     "baseline": 41,
+     "young": false,
+     "discount_pct": 30
+    },
+    {
+     "rank": 9,
+     "name": "Invokyr",
+     "appid": 3883570,
+     "ratio": 1.6,
+     "recent": 1684,
+     "baseline": 1050,
+     "young": false,
+     "discount_pct": 25
+    },
+    {
+     "rank": 10,
+     "name": "Horripilant",
+     "appid": 3525970,
+     "ratio": 1.53,
+     "recent": 181,
+     "baseline": 115,
+     "young": false,
+     "discount_pct": 35
+    }
+   ]
+  },
+  "new_releases": [
+   {
+    "rank": 1,
+    "name": "The Story of Mikagoyama",
+    "appid": 4113190,
+    "release_date": "2026-12-10",
+    "players_now": 44
+   },
+   {
+    "rank": 2,
+    "name": "Don't Fret",
+    "appid": 2716830,
+    "release_date": "2026-12-08",
+    "players_now": 23
+   },
+   {
+    "rank": 3,
+    "name": "ZONE L.O.S.T.",
+    "appid": 4420660,
+    "release_date": "2026-11-05",
+    "players_now": 19
+   },
+   {
+    "rank": 4,
+    "name": "Seven Nights Ghost 2",
+    "appid": 4426010,
+    "release_date": "2026-12-09",
+    "players_now": 13
+   },
+   {
+    "rank": 5,
+    "name": "Mermaids are Seafood",
+    "appid": 4163520,
+    "release_date": "2026-12-07",
+    "players_now": 6
+   },
+   {
+    "rank": 6,
+    "name": "履歴死ョ",
+    "appid": 5113930,
+    "release_date": "2026-12-09",
+    "players_now": 6
+   },
+   {
+    "rank": 7,
+    "name": "絶望ショッピング ZETSUBO SHOPPING",
+    "appid": 5214360,
+    "release_date": "2026-12-01",
+    "players_now": 6
+   },
+   {
+    "rank": 8,
+    "name": "Capsule Hotel | カプセルホテル",
+    "appid": 5591340,
+    "release_date": "2026-12-10",
+    "players_now": 6
+   },
+   {
+    "rank": 9,
+    "name": "That Which Remains",
+    "appid": 3166230,
+    "release_date": "2026-10-27",
+    "players_now": 5
+   },
+   {
+    "rank": 10,
+    "name": "Sombie",
+    "appid": 3651370,
+    "release_date": "2026-11-26",
+    "players_now": 4
+   }
+  ],
+  "most_played": [
+   {
+    "rank": 1,
+    "name": "Dead by Daylight",
+    "appid": 381210,
+    "players_now": 28972
+   },
+   {
+    "rank": 2,
+    "name": "R.E.P.O.",
+    "appid": 3241660,
+    "players_now": 8551
+   },
+   {
+    "rank": 3,
+    "name": "The Outlast Trials",
+    "appid": 1304930,
+    "players_now": 8515
+   },
+   {
+    "rank": 4,
+    "name": "Resident Evil 4",
+    "appid": 2050650,
+    "players_now": 7632
+   },
+   {
+    "rank": 5,
+    "name": "Abyssal Lapidary",
+    "appid": 3797790,
+    "players_now": 6660
+   },
+   {
+    "rank": 6,
+    "name": "Phasmophobia",
+    "appid": 739630,
+    "players_now": 5857
+   },
+   {
+    "rank": 7,
+    "name": "Subnautica 2",
+    "appid": 1962700,
+    "players_now": 4991
+   },
+   {
+    "rank": 8,
+    "name": "Dying Light",
+    "appid": 239140,
+    "players_now": 4412
+   },
+   {
+    "rank": 9,
+    "name": "Barotrauma",
+    "appid": 602960,
+    "players_now": 4346
+   },
+   {
+    "rank": 10,
+    "name": "Resident Evil Requiem",
+    "appid": 3764200,
+    "players_now": 3646
+   }
+  ]
+ },
+ "summary": {
+  "es": "\"Menace from the Deep\" ha subido un 3.65 veces su ratio normal, mientras que \"Scorn\" ha alcanzado un ratio de 3.3, casi el doble de su media. \"Cronos: The New Dawn\" y \"GONE Fishing\" han tenido un aumento significativo, con ratios de 2.34 y 2.26 respectivamente. \"Subnautica 2\" y \"Barotrauma\" también destacan con ratios de 2.05 y 2.03, superando su media habitual. Entre las nuevas lanzamientos, \"The Story of Mikagoyama\" ha conseguido 44 jugadores, mientras que \"Don't Fret\" y \"ZONE L.O.S.T.\" han logrado 23 y 19 respectivamente.",
+  "en": "\"Menace from the Deep\" surged with a ratio of x3.65, jumping from 40 to 172 players, likely boosted by a 75% discount. \"Scorn\" also rose sharply with a ratio of x3.3, climbing from 49 to 186 players, possibly due to a 90% discount. \"Cronos: The New Dawn\" had a strong jump from 284 to 678 players, driven by a 50% discount. \"GONE Fishing\" followed with a similar trend, increasing from 230 to 532 players on a 50% discount. \"Subnautica 2\" and \"Barotrauma\" both doubled their player counts, with \"Subnautica 2\" reaching 16,829 players. New releases like \"The Story of Mikagoyama\" and \"Don't Fret\" saw modest play, with 44 and 23 players respectively. \"ZONE L.O.S.T.\" and \"Seven Nights Ghost 2\" had 19 and 13 players, showing some interest. \"Mermaids are Seafood\" and \"履歴死ョ\" had only 6 players each, indicating low initial traction. \"Subnautica 2\" and \"Barotrauma\" remain the most played, with over 4,000 players each."
+ },
+ "model": "qwen3:8b",
+ "notes": []
+}
