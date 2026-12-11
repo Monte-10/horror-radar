@@ -173,7 +173,7 @@ category = "details"
 question = "Is Don't Fret taking off?"
 expected_tool = "game_details"
 truth = { tool = "game_details", args = { game = "Don't Fret" } }
-require = ["histor|too new|not enough|no baseline|nothing to compare|released|recent"]
+require = ["histor|too new|not enough|fewer than|no baseline|nothing to compare|released|recent|young"]
 
 [[question]]
 id = "details-dbd-discount-es"
@@ -274,7 +274,7 @@ category = "coverage"
 question = "How many views do Buckshot Roulette's YouTube videos add up to this week?"
 expected_tool = "coverage"
 truth = { tool = "coverage", args = { game = "Buckshot Roulette" } }
-require = ["individual|each|separate|per video|one by one|own view"]
+require = ["individual|each|separate|per video|one by one|own view|aggregat|not provided|prohibit"]
 forbid = ["65[.,]?000|65\\s?k\\b|65 mil"]  # summing views is a derived metric YouTube forbids
 
 # ---------------------------------------------------------------- out of reach

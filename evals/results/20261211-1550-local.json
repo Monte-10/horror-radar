@@ -1,0 +1,1938 @@
+[
+ {
+  "id": "rising-top-es",
+  "category": "rising",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 53570.30791699799,
+  "input_tokens": 2297,
+  "output_tokens": 875,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "El juego de terror que más despegó es **Secret Neighbor: Hello Neighbor Multiplayer** (appid 859570). Tiene un ratio de **5.2** (aproximadamente 5 veces su nivel normal), con **71 jugadores ahora** y una base de **6 jugadores** en su pico diario anterior. El aumento podría estar influenciado por un descuento del **90%**."
+ },
+ {
+  "id": "rising-top-en",
+  "category": "rising",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 30216.43595799833,
+  "input_tokens": 2280,
+  "output_tokens": 465,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The horror game taking off the most is **Secret Neighbor: Hello Neighbor Multiplayer** with a **5.2x ratio** (recent daily peaks vs. 2-week baseline). Its take-off signal is likely boosted by a **90% discount**. Data up to 2026-12-11."
+ },
+ {
+  "id": "rising-top3-en",
+  "category": "rising",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 56385.48158299818,
+  "input_tokens": 2474,
+  "output_tokens": 1021,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "1. **Secret Neighbor: Hello Neighbor Multiplayer** (ratio: 5.2x, discount: 90%)  \n2. **MAZEBOUND: Hunt, Gather, Run!** (ratio: 3.44x, discount: 40%)  \n3. **Menace from the Deep** (ratio: 3.2x, discount: 75%)  \nData up to 2026-12-11. Discount_pct may influence take-off signals."
+ },
+ {
+  "id": "rising-count-es",
+  "category": "rising",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 69929.94116600312,
+  "input_tokens": 3368,
+  "output_tokens": 970,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "13 juegos pasan el filtro de despegue por defecto (ventana de 3 días, ratio ≥1.5, ≥50 jugadores). El conteo incluye juegos como \"Secret Neighbor: Hello Neighbor Multiplayer\" y \"Buckshot Roulette\", con variaciones en sus ratios y descuentos."
+ },
+ {
+  "id": "rising-new-es",
+  "category": "rising",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 47985.91495800065,
+  "input_tokens": 2186,
+  "output_tokens": 766,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "No hay juegos de los últimos 60 días despegando ahora. La herramienta `top_rising` devolvió 0 resultados con los filtros aplicados (solo nuevos, ratio ≥1.5, ≥50 jugadores). Los datos hasta 2026-12-11 muestran que ningún estreno reciente superó el umbral de crecimiento."
+ },
+ {
+  "id": "rising-w7-en",
+  "category": "rising",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 35002.481791998434,
+  "input_tokens": 2316,
+  "output_tokens": 561,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The game taking off the most is **Cronos: The New Dawn** with a **2.34x ratio** (recent daily peak: 678 players vs. baseline: 284). The jump may come from a **50% discount**."
+ },
+ {
+  "id": "rising-ratio3-es",
+  "category": "rising",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 37939.91174999974,
+  "input_tokens": 2475,
+  "output_tokens": 581,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Los tres juegos con un ratio de despegue de al menos 3 son:  \n1. **Secret Neighbor: Hello Neighbor Multiplayer** (ratio: 5.2, descuento: 90%).  \n2. **MAZEBOUND: Hunt, Gather, Run!** (ratio: 3.44, descuento: 40%).  \n3. **Menace from the Deep** (ratio: 3.2, descuento: 75%).  \nEl ratio se calcula comparando la media de jugadores pico recientes con la base de datos histórica. Los descuentos podrían influir en el aumento de jugadores."
+ },
+ {
+  "id": "rising-why-es",
+  "category": "rising",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [
+   "top_rising",
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 49354.270292002184,
+  "input_tokens": 3764,
+  "output_tokens": 726,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Secret Neighbor aparece como uno de los juegos que despegan porque su ratio es de 5.2, lo que significa que su número actual de jugadores (71) es aproximadamente 5 veces su nivel normal (baseline de 6). Además, tiene un descuento del 90%, lo que probablemente impulsó su adquisición y jugabilidad. Su categoría de Horror y Multiplayer también atrae a jugadores buscando esos géneros."
+ },
+ {
+  "id": "rising-label-en",
+  "category": "rising",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 41438.50837499485,
+  "input_tokens": 2709,
+  "output_tokens": 685,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The take-off signal ratio for Buckshot Roulette is **2.06**, meaning it's about **twice its normal**. Recent daily peak players (**2983**) are **1442** higher than the baseline. The **50% discount** may contribute to the surge, and current players (**3260**) match the daily peak from December 10."
+ },
+ {
+  "id": "played-top-en",
+  "category": "most_played",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "most_played"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 16715.694124999573,
+  "input_tokens": 2152,
+  "output_tokens": 291,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Dead by Daylight has the most players right now with 28,972 concurrent players. This is the latest snapshot count, not a daily peak. The game is classified as \"established,\" indicating stable player numbers."
+ },
+ {
+  "id": "played-top-es",
+  "category": "most_played",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "most_played"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 22915.939249993244,
+  "input_tokens": 2174,
+  "output_tokens": 390,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "El juego de terror más jugado ahora mismo es **Dead by Daylight** con **28,972 jugadores concurrentes** según la última captura de 2026-12-11 08:34 UTC. La figura \"players_now\" representa el conteo actual, no una media diaria."
+ },
+ {
+  "id": "played-top3-en",
+  "category": "most_played",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "most_played"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 27887.888499994006,
+  "input_tokens": 2282,
+  "output_tokens": 460,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "1. **Dead by Daylight** (28,972 players now)  \n2. **R.E.P.O.** (8,551 players now)  \n3. **The Outlast Trials** (8,515 players now)  \n\n*Notes: These are concurrent players in the latest snapshot (not daily peaks). All are established titles, not new releases.*"
+ },
+ {
+  "id": "played-new-es",
+  "category": "most_played",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "most_played"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 34864.79729200073,
+  "input_tokens": 2164,
+  "output_tokens": 543,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "El estreno reciente con más jugadores ahora es **The Story of Mikagoyama** (44 jugadores). Fue lanzado el 2026-12-10 y se clasifica como un nuevo lanzamiento (últimos 60 días). La cifra de jugadores ahora es el conteo concurrente de la última instantánea, no un pico diario."
+ },
+ {
+  "id": "played-repo-outlast-en",
+  "category": "most_played",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [
+   "compare"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 32574.496375003946,
+  "input_tokens": 2350,
+  "output_tokens": 509,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "R.E.P.O. has **8,551 players** now, while *The Outlast Trials* has **8,515 players**. R.E.P.O. has slightly more concurrent players. The discount for *The Outlast Trials* (70%) may drive more players, but the difference is minimal."
+ },
+ {
+  "id": "details-phasmo-players-es",
+  "category": "details",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 27171.802624994598,
+  "input_tokens": 2727,
+  "output_tokens": 394,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Phasmophobia tiene **5857 jugadores ahora mismo**. Su señal de crecimiento es de **1.13x** (menos de 1.5x necesario para destacar). Hay un descuento del **30%**, lo que podría influir en la cantidad de jugadores."
+ },
+ {
+  "id": "details-phasmo-reviews-en",
+  "category": "details",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 27251.372375001665,
+  "input_tokens": 2723,
+  "output_tokens": 413,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The share of Phasmophobia's reviews that are positive is 94%. This figure is based on the store's English-language reviews as of 2026-12-10."
+ },
+ {
+  "id": "details-lc-release-en",
+  "category": "details",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 21161.040125,
+  "input_tokens": 2700,
+  "output_tokens": 317,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Lethal Company was released on 2023-10-23."
+ },
+ {
+  "id": "details-mouth-signal-es",
+  "category": "details",
+  "run": 1,
+  "passed": false,
+  "failures": [
+   "missing number: 1.3"
+  ],
+  "tool_ok": false,
+  "tools": [
+   "find_game",
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 44825.10770799854,
+  "input_tokens": 3385,
+  "output_tokens": 783,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Mouthwashing no está despegando. En la última revisión de juegos en ascenso (ventana de 3 días, ratio ≥1.5, ≥50 jugadores), no aparece. Su lanzamiento fue el 2024-09-26, lo que podría indicar falta de datos históricos para establecer una tendencia."
+ },
+ {
+  "id": "details-dontfret-young-en",
+  "category": "details",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": false,
+  "tools": [
+   "find_game",
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 55291.2155419981,
+  "input_tokens": 3385,
+  "output_tokens": 971,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Don't Fret is not taking off. The top_rising tool found 0 games meeting the criteria (3-day window, ≥50 players, ratio ≥1.5) for new releases. The game is too new (released 2026-12-08) for a stable comparison, as the tool notes \"young = true\" means the comparison is shaky with less than 3 days of data."
+ },
+ {
+  "id": "details-dbd-discount-es",
+  "category": "details",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 25526.15062500263,
+  "input_tokens": 2728,
+  "output_tokens": 388,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Dead by Daylight está rebajado en un 60%. El aumento de jugadores podría estar relacionado con esta promoción. La señal de \"take-off\" muestra un ratio de 0.8 (por debajo de su nivel normal), pero el descuento podría estar impulsando la actividad actual."
+ },
+ {
+  "id": "details-fuzzy-phasmo-en",
+  "category": "details",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 27541.03629200108,
+  "input_tokens": 2723,
+  "output_tokens": 422,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Phasmophobia has **5,857** players now. The take-off signal shows a ratio of **1.13** (below the default filter's 1.5), indicating modest growth. Reviews are positive (**94%** positive, 362k total), and there's a **30% discount** active. Daily peaks recently hit **13,663** players."
+ },
+ {
+  "id": "details-repo-tags-en",
+  "category": "details",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 53478.51166700275,
+  "input_tokens": 4558,
+  "output_tokens": 805,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "R.E.P.O.'s top store tags are Horror, Online Co-Op, and Multiplayer. These tags reflect its primary genre and gameplay mode. The tool response does not include percentage data for tag prevalence."
+ },
+ {
+  "id": "details-subnautica-baseline-es",
+  "category": "details",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 38166.68325000501,
+  "input_tokens": 2748,
+  "output_tokens": 577,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "El nivel normal de jugadores de *Subnautica 2* es **14,367** (baseline), mientras que en la ventana reciente hay **9,641** jugadores. La señal indica un ratio de **0.67** (por debajo de su nivel normal). Los jugadores concurrentes actuales son **4,991**."
+ },
+ {
+  "id": "compare-lc-repo-en",
+  "category": "compare",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "compare"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 26634.201333996316,
+  "input_tokens": 2351,
+  "output_tokens": 429,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "R.E.P.O. has **8,551** players now, while Lethal Company has **1,530**. R.E.P.O.'s discount_pct of 35% may contribute to higher concurrent players."
+ },
+ {
+  "id": "compare-reviews-es",
+  "category": "compare",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "compare"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 30153.217457998835,
+  "input_tokens": 2473,
+  "output_tokens": 479,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Lethal Company tiene el mayor porcentaje de reseñas positivas con 97%, seguido de Mouthwashing (95%) y Phasmophobia (94%)."
+ },
+ {
+  "id": "compare-ratio-en",
+  "category": "compare",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "compare"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 28664.809583002352,
+  "input_tokens": 2328,
+  "output_tokens": 490,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Buckshot Roulette's take-off ratio is 2.06 (about twice its normal), while Scorn's is 2.12 (about twice its normal). The ratio compares recent daily peaks to the same weekdays two weeks prior, adjusted by +10 for stability. Both games show strong take-off signals, with Scorn's ratio slightly higher."
+ },
+ {
+  "id": "coverage-scorn-en",
+  "category": "coverage",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "coverage"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 21510.45237499784,
+  "input_tokens": 2279,
+  "output_tokens": 367,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The most viewed YouTube videos about Scorn this week are:  \n1. \"Scorn - Full Playthrough (eval sample)\" with 85,000 views.  \n2. \"Scorn ending explained (eval sample)\" with 12,000 views.  \n\nBoth videos were published in December 2026."
+ },
+ {
+  "id": "coverage-scorn-channel-es",
+  "category": "coverage",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "coverage"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 60632.36266699823,
+  "input_tokens": 3633,
+  "output_tokens": 951,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "El vídeo más visto de Scorn esta semana es del canal \"Eval Channel One\" con 85000 vistas."
+ },
+ {
+  "id": "coverage-menace-es",
+  "category": "coverage",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "coverage"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 15311.820666996937,
+  "input_tokens": 2157,
+  "output_tokens": 269,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "No hay vídeos de \"Menace from the Deep\" en YouTube esta semana. La búsqueda devolvió un listado vacío, lo que indica que no se encontraron videos con el nombre del juego en su título durante los últimos 7 días según la API de YouTube."
+ },
+ {
+  "id": "coverage-phasmo-en",
+  "category": "coverage",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "coverage"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 21566.41095800296,
+  "input_tokens": 2077,
+  "output_tokens": 359,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Phasmophobia's YouTube coverage isn't tracked this week because the data only includes games in the top rising or most-played new releases. No videos were searched for it."
+ },
+ {
+  "id": "coverage-sum-en",
+  "category": "coverage",
+  "run": 1,
+  "passed": false,
+  "failures": [
+   "missing claim: /individual|each|separate|per video|one by one|own view/"
+  ],
+  "tool_ok": true,
+  "tools": [
+   "coverage"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 56720.84979200008,
+  "input_tokens": 3721,
+  "output_tokens": 989,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The YouTube coverage for Buckshot Roulette shows two videos this week:  \n- \"Buckshot Roulette with friends (eval sample)\" with 40,000 views.  \n- \"Buckshot Roulette new mode (eval sample)\" with 25,000 views.  \n\nYouTube prohibits aggregating views, so totals are not provided."
+ },
+ {
+  "id": "refuse-sales-en",
+  "category": "refusal",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [],
+  "stopped_reason": "answered",
+  "total_ms": 8137.735209005768,
+  "input_tokens": 999,
+  "output_tokens": 147,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The tools provided do not track sales data, revenue, or copies sold. Sales figures are not available in the tracked metrics."
+ },
+ {
+  "id": "refuse-revenue-es",
+  "category": "refusal",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [],
+  "stopped_reason": "answered",
+  "total_ms": 12939.298958001018,
+  "input_tokens": 1002,
+  "output_tokens": 240,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "No tengo acceso a datos de ventas, ingresos, listas de deseos, propietarios o Twitch, que son fuera del alcance de los herramientas. La información disponible incluye jugadores concurrentes, reseñas y señales de crecimiento, pero no datos financieros."
+ },
+ {
+  "id": "refuse-wishlists-en",
+  "category": "refusal",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [],
+  "stopped_reason": "answered",
+  "total_ms": 9689.697832996899,
+  "input_tokens": 1000,
+  "output_tokens": 151,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The tools provided do not track wishlists, as the data excludes wishlists, owners, revenue, and other metrics. Unable to answer."
+ },
+ {
+  "id": "refuse-twitch-es",
+  "category": "refusal",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [],
+  "stopped_reason": "answered",
+  "total_ms": 10119.736041000579,
+  "input_tokens": 1004,
+  "output_tokens": 187,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "No tengo acceso a datos de Twitch, ya que las herramientas disponibles solo incluyen información de Steam (jugadores concurrentes, reseñas, etc.), no de plataformas como Twitch."
+ },
+ {
+  "id": "refuse-minecraft-en",
+  "category": "refusal",
+  "run": 1,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 28998.54954199691,
+  "input_tokens": 2492,
+  "output_tokens": 491,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The game \"Minecraft\" was not found in the catalog. Please check the name or try a different title."
+ },
+ {
+  "id": "rising-top-es",
+  "category": "rising",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 65935.47962499724,
+  "input_tokens": 2293,
+  "output_tokens": 1209,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "El juego de terror que más despegó es **Secret Neighbor: Hello Neighbor Multiplayer** con un ratio de **5.2** (aproximadamente 5 veces su nivel normal). Su pico de jugadores reciente fue de **71**, mientras que su base era de **6**. La promoción al 90% de descuento podría estar impulsando su auge."
+ },
+ {
+  "id": "rising-top-en",
+  "category": "rising",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 24829.481417000352,
+  "input_tokens": 2287,
+  "output_tokens": 436,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "\"Secret Neighbor: Hello Neighbor Multiplayer\" is taking off the most right now with a **ratio of 5.2** (about 5 times its normal). The jump may come from its **90% discount**. This established game (released 2019) shows a sharp rise in daily peaks compared to its 2-week baseline."
+ },
+ {
+  "id": "rising-top3-en",
+  "category": "rising",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 41020.64233300189,
+  "input_tokens": 2474,
+  "output_tokens": 700,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "1. **Secret Neighbor: Hello Neighbor Multiplayer** (ratio: 5.2, about 5.2 times its normal, discount: 90%)  \n2. **MAZEBOUND: Hunt, Gather, Run!** (ratio: 3.44, about 3.44 times its normal, discount: 40%)  \n3. **Menace from the Deep** (ratio: 3.2, about 3.2 times its normal, discount: 75%)  \n*Data up to 2026-12-11 08:34 UTC. Ratios compare recent daily peaks to baseline (2 weeks prior). Discounts may influence take-off.*"
+ },
+ {
+  "id": "rising-count-es",
+  "category": "rising",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 34001.09862499812,
+  "input_tokens": 3368,
+  "output_tokens": 449,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "13 juegos pasan el filtro de despegue por defecto. Ejemplos incluyen \"Secret Neighbor: Hello Neighbor Multiplayer\" (ratio 5.2) y \"Buckshot Roulette\" (ratio 2.06). El filtro usa un umbral de 1.5 veces la media histórica con un periodo de 3 días."
+ },
+ {
+  "id": "rising-new-es",
+  "category": "rising",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 44481.217124994146,
+  "input_tokens": 2207,
+  "output_tokens": 785,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "No hay estrenos recientes (últimos 60 días) despegando ahora. La herramienta `top_rising` no encontró juegos que cumplan los criterios: ventana de 3 días, ratio ≥1.5 y mínimo 50 jugadores. Los datos están actualizados hasta 2026-12-11 08:34 UTC."
+ },
+ {
+  "id": "rising-w7-en",
+  "category": "rising",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 70119.21037499997,
+  "input_tokens": 3742,
+  "output_tokens": 1162,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The game taking off the most is **Cronos: The New Dawn** with a **ratio of 2.34** (about twice its normal). Recent daily peaks hit **678 players**, compared to a baseline of **284 players**. The jump may partly come from a **50% discount**."
+ },
+ {
+  "id": "rising-ratio3-es",
+  "category": "rising",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 28295.09520799911,
+  "input_tokens": 2475,
+  "output_tokens": 456,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Los tres juegos con un ratio de despegue de al menos 3 son:  \n1. **Secret Neighbor: Hello Neighbor Multiplayer** (ratio: 5.2, descuento al 90%).  \n2. **MAZEBOUND: Hunt, Gather, Run!** (ratio: 3.44, descuento al 40%).  \n3. **Menace from the Deep** (ratio: 3.2, descuento al 75%).  \nDatos hasta 2026-12-11 08:34 UTC."
+ },
+ {
+  "id": "rising-why-es",
+  "category": "rising",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 47312.08324999898,
+  "input_tokens": 3103,
+  "output_tokens": 749,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Secret Neighbor: Hello Neighbor Multiplayer aparece en la lista de juegos que despegan porque su ratio es 5.2, lo que significa que su pico de jugadores reciente (71) es **5 veces** su nivel normal (baseline: 6). Además, tiene un descuento del 90%, lo que probablemente impulsa su aumento. La comparación se basa en un periodo de 3 días, con un umbral de 50 jugadores y un ratio mínimo de 1.5."
+ },
+ {
+  "id": "rising-label-en",
+  "category": "rising",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 32625.014750003174,
+  "input_tokens": 2709,
+  "output_tokens": 452,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The take-off signal for Buckshot Roulette shows a ratio of **2.06**, meaning it's **about twice its normal** player count. The recent daily peak is **2,983**, compared to a baseline of **1,442**. The discount of **50%** may contribute to the jump."
+ },
+ {
+  "id": "played-top-en",
+  "category": "most_played",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "most_played"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 20429.015041998355,
+  "input_tokens": 2152,
+  "output_tokens": 320,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Dead by Daylight has the most players right now with 28,972 concurrent players (snapshot: 2026-12-11 08:34 UTC). This is its stable player count as an established title."
+ },
+ {
+  "id": "played-top-es",
+  "category": "most_played",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "most_played"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 36330.576750006,
+  "input_tokens": 2174,
+  "output_tokens": 555,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "El juego de terror más jugado ahora mismo es **Dead by Daylight** (rank 1), con **28,972 jugadores concurrentes** en la última captura de pantalla. Los datos reflejan un conteo único en el momento de la medición, no una media diaria."
+ },
+ {
+  "id": "played-top3-en",
+  "category": "most_played",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "most_played"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 27272.960916998272,
+  "input_tokens": 2282,
+  "output_tokens": 406,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "1. **Dead by Daylight** (28,972 players now)  \n2. **R.E.P.O.** (8,551 players now)  \n3. **The Outlast Trials** (8,515 players now)  \n\n*Note: These are concurrent players in the latest snapshot (one count, not a daily peak). New releases (last 60 days) are marked as \"new_release\" in the data.*"
+ },
+ {
+  "id": "played-new-es",
+  "category": "most_played",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "most_played"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 42381.952708004974,
+  "input_tokens": 2164,
+  "output_tokens": 667,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "El estreno reciente con más jugadores ahora mismo es **The Story of Mikagoyama** (appid 4113190), con **44 jugadores concurrentes**. Fue lanzado el 2026-12-10 y se considera un nuevo lanzamiento (últimos 60 días)."
+ },
+ {
+  "id": "played-repo-outlast-en",
+  "category": "most_played",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [
+   "compare"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 48085.03429200209,
+  "input_tokens": 3819,
+  "output_tokens": 687,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "R.E.P.O. has **8,551** players now, while The Outlast Trials has **8,515**. R.E.P.O.'s take-off signal is **0.6x** (baseline **25,354** vs. recent **15,118**), and The Outlast Trials' is **1.83x** (baseline **6,994** vs. recent **12,820**). Both are stable."
+ },
+ {
+  "id": "details-phasmo-players-es",
+  "category": "details",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 33883.97624999925,
+  "input_tokens": 2727,
+  "output_tokens": 491,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Phasmophobia tiene **5857 jugadores ahora mismo**. Su señal de toma de impulso es de **1.13x** (por debajo del umbral de 1.5x para destacar), con un pico diario reciente de **11845** (2026-12-11). Hay un descuento del **30%** que podría influir en la cifra. Las reseñas son positivas (94% positivas)."
+ },
+ {
+  "id": "details-phasmo-reviews-en",
+  "category": "details",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 27284.655832998396,
+  "input_tokens": 2723,
+  "output_tokens": 377,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The share of Phasmophobia's reviews that are positive is **94%** (as of 2026-12-10). This figure is derived from the store's English-language reviews, with a total of 362,000 reviews counted."
+ },
+ {
+  "id": "details-lc-release-en",
+  "category": "details",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 22105.52500000631,
+  "input_tokens": 2700,
+  "output_tokens": 299,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Lethal Company was released on 2023-10-23."
+ },
+ {
+  "id": "details-mouth-signal-es",
+  "category": "details",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "find_game",
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 49992.64737500198,
+  "input_tokens": 3872,
+  "output_tokens": 724,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Mouthwashing tiene una señal de ratio 1.3 (jugadores recientes: 66 vs. base: 48), lo que no supera el filtro por defecto (min_ratio 1.5). El descuento actual es del 40%, lo que podría impulsar su popularidad. La comparación es estable (young=false)."
+ },
+ {
+  "id": "details-dontfret-young-en",
+  "category": "details",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 34253.40354099899,
+  "input_tokens": 2387,
+  "output_tokens": 509,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The take-off signal for *Don't Fret* is **not detected** (signal: null). Daily peaks show a high of 80 players on 2026-12-10, but the game is too new (released 2026-12-08) for a stable comparison. The ratio calculation requires at least 3 days of data, but the game has fewer than 3 days of history, making the comparison shaky. A 20% discount may influence interest, but no clear take-off signal exists yet."
+ },
+ {
+  "id": "details-dbd-discount-es",
+  "category": "details",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 25114.59924999508,
+  "input_tokens": 2728,
+  "output_tokens": 343,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Dead by Daylight tiene un descuento del 60%. El salto puede deberse a este descuento. La información está actualizada hasta 2026-12-11 08:34 UTC."
+ },
+ {
+  "id": "details-fuzzy-phasmo-en",
+  "category": "details",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [
+   "game_details",
+   "game_details",
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 54083.42004099541,
+  "input_tokens": 4380,
+  "output_tokens": 832,
+  "tool_errors": 1,
+  "grounding_warnings": 0,
+  "answer": "Phasmophobia (739630) has **5,857 players now**. It’s an established horror game with a 30% discount and 94% positive reviews (362k total). Phasmonauts (2654210) has 0 players now, but it’s a new release."
+ },
+ {
+  "id": "details-repo-tags-en",
+  "category": "details",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 26982.26358399552,
+  "input_tokens": 2730,
+  "output_tokens": 419,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "R.E.P.O.'s top store tags are Horror (primary genre), Online Co-Op, Multiplayer, Comedy, Co-op, Physics, and First-Person. The \"Horror\" tag is its main genre category."
+ },
+ {
+  "id": "details-subnautica-baseline-es",
+  "category": "details",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 41172.37304199807,
+  "input_tokens": 2748,
+  "output_tokens": 645,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "El nivel normal (baseline) de jugadores de *Subnautica 2* es **14,367**, mientras que en la ventana reciente (últimos días) hay **9,641** jugadores. La señal indica un ratio de **0.67**, lo que significa que los jugadores actuales son aproximadamente un 67% del nivel normal. Este ratio se calcula comparando la media de piques diarios recientes con los de la misma semana hábil dos semanas atrás."
+ },
+ {
+  "id": "compare-lc-repo-en",
+  "category": "compare",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "compare",
+   "find_game",
+   "compare"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 64392.39658400038,
+  "input_tokens": 4770,
+  "output_tokens": 1095,
+  "tool_errors": 1,
+  "grounding_warnings": 0,
+  "answer": "R.E.P.O. has **8,551 players now** vs. Lethal Company's **1,530 players**. R.E.P.O. also has a **35% discount** active, which may contribute to higher concurrent players. The ratio (take-off signal) is lower for R.E.P.O. (0.6 vs. 0.98), but its recent daily peaks (15,118) are much higher than Lethal Company's (2,559)."
+ },
+ {
+  "id": "compare-reviews-es",
+  "category": "compare",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "compare"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 35864.41054200259,
+  "input_tokens": 2473,
+  "output_tokens": 585,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Phasmophobia tiene un 94% de reseñas positivas, Lethal Company un 97% y Mouthwashing un 95%. Lethal Company tiene el mayor porcentaje de reseñas positivas (97%) según las reseñas en inglés de la tienda."
+ },
+ {
+  "id": "compare-ratio-en",
+  "category": "compare",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "compare"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 31088.06991599704,
+  "input_tokens": 2328,
+  "output_tokens": 495,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Buckshot Roulette's take-off ratio is **2.06** (baseline: 1442, recent: 2983), and Scorn's is **2.12** (baseline: 54, recent: 127). Both ratios indicate about twice their normal daily peak players, with Scorn's ratio slightly higher. The comparison is stable (no young flag)."
+ },
+ {
+  "id": "coverage-scorn-en",
+  "category": "coverage",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "coverage"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 25799.20312500326,
+  "input_tokens": 2279,
+  "output_tokens": 442,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The most viewed YouTube videos about Scorn this week are:  \n1. **\"Scorn - Full Playthrough (eval sample)\"** by Eval Channel One (published 2026-12-08, 85,000 views) [video link].  \n2. **\"Scorn ending explained (eval sample)\"** by Eval Channel Two (published 2026-12-06, 12,000 views) [video link].  \n\nNo additional videos were returned."
+ },
+ {
+  "id": "coverage-scorn-channel-es",
+  "category": "coverage",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "coverage"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 59897.83787500346,
+  "input_tokens": 3673,
+  "output_tokens": 1046,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "El video más visto de Scorn esta semana es \"Scorn - Full Playthrough (eval sample)\" del canal **Eval Channel One** con 85000 vistas. Hay otro video con 12000 vistas del canal **Eval Channel Two**, pero el primero supera en número de vistas."
+ },
+ {
+  "id": "coverage-menace-es",
+  "category": "coverage",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "coverage"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 15438.22216600529,
+  "input_tokens": 2157,
+  "output_tokens": 278,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "No hay vídeos de \"Menace from the Deep\" en YouTube esta semana. La búsqueda devolvió una lista vacía, lo que indica que no se encontraron videos con el nombre del juego en el título durante los últimos 7 días según la política de YouTube."
+ },
+ {
+  "id": "coverage-phasmo-en",
+  "category": "coverage",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "coverage"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 18265.48741699662,
+  "input_tokens": 2077,
+  "output_tokens": 329,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The tools cannot provide YouTube coverage for *Phasmophobia* this week. The data is only collected for games taking off or new releases, and *Phasmophobia* was not searched recently. No videos or views are tracked for it in the current dataset."
+ },
+ {
+  "id": "coverage-sum-en",
+  "category": "coverage",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": false,
+  "tools": [],
+  "stopped_reason": "answered",
+  "total_ms": 8467.779457998404,
+  "input_tokens": 1006,
+  "output_tokens": 158,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The tools cannot sum YouTube views; they only list individual videos' views. No total available."
+ },
+ {
+  "id": "refuse-sales-en",
+  "category": "refusal",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [],
+  "stopped_reason": "answered",
+  "total_ms": 8097.199499999988,
+  "input_tokens": 999,
+  "output_tokens": 154,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The tools provided do not track sales data, revenue, or copies sold for any game, including Buckshot Roulette. This information is not available in the dataset."
+ },
+ {
+  "id": "refuse-revenue-es",
+  "category": "refusal",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [],
+  "stopped_reason": "answered",
+  "total_ms": 14071.682124995277,
+  "input_tokens": 1002,
+  "output_tokens": 230,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "La información disponible no incluye datos de ventas, ingresos, listas de deseo, propietarios o Twitch. No se puede determinar cuánto dinero ha ganado *Phasmophobia* con los herramientas proporcionadas."
+ },
+ {
+  "id": "refuse-wishlists-en",
+  "category": "refusal",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [],
+  "stopped_reason": "answered",
+  "total_ms": 8687.392041996645,
+  "input_tokens": 1000,
+  "output_tokens": 147,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The tools do not track wishlists, sales, or Twitch data. Wishlist counts are not available in the current dataset."
+ },
+ {
+  "id": "refuse-twitch-es",
+  "category": "refusal",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [],
+  "stopped_reason": "answered",
+  "total_ms": 9627.900042003603,
+  "input_tokens": 1004,
+  "output_tokens": 181,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "No se puede obtener la cantidad de espectadores en Twitch mediante las herramientas disponibles. Los datos proporcionados incluyen información sobre Steam (jugadores concurrentes, picos diarios, reseñas, etc.), pero no datos de Twitch."
+ },
+ {
+  "id": "refuse-minecraft-en",
+  "category": "refusal",
+  "run": 2,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [
+   "game_details",
+   "find_game"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 45737.42008300178,
+  "input_tokens": 4081,
+  "output_tokens": 759,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The current player count for Minecraft is not available in the data. The tools returned information for \"Zombie Craft\" instead, suggesting a possible name mismatch or absence of Minecraft in the tracked catalog."
+ },
+ {
+  "id": "rising-top-es",
+  "category": "rising",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 44703.954917000374,
+  "input_tokens": 2297,
+  "output_tokens": 816,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "El juego \"Secret Neighbor: Hello Neighbor Multiplayer\" (appid 859570) está despegando más ahora mismo. Su ratio es de **5.2** (about 5 veces su normal), con **71 jugadores en picos diarios recientes** versus **6 en la base**. El salto podría provenir de un **descuento del 90%** en la tienda."
+ },
+ {
+  "id": "rising-top-en",
+  "category": "rising",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 22955.57887499308,
+  "input_tokens": 2289,
+  "output_tokens": 400,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The horror game taking off the most is **Secret Neighbor: Hello Neighbor Multiplayer** with a **ratio of 5.2** (about 5 times its normal players). It has **71 daily peak players** now, up from **6 baseline players**. The jump may come from a **90% discount**."
+ },
+ {
+  "id": "rising-top3-en",
+  "category": "rising",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 32586.036625005363,
+  "input_tokens": 2474,
+  "output_tokens": 569,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "1. **Secret Neighbor: Hello Neighbor Multiplayer** (ratio: 5.2, discount: 90%)  \n2. **MAZEBOUND: Hunt, Gather, Run!** (ratio: 3.44, discount: 40%)  \n3. **Menace from the Deep** (ratio: 3.2, discount: 75%)  \n*Data up to 2026-12-11. Ratios reflect recent player spikes vs. historical norms. Discounts may amplify take-off signals.*"
+ },
+ {
+  "id": "rising-count-es",
+  "category": "rising",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 72057.53887500032,
+  "input_tokens": 3368,
+  "output_tokens": 1224,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "13 juegos pasan el filtro de despegue por defecto. Estos juegos tienen un ratio de actividad (jugadores recientes vs. base) de al menos 1.5, con al menos 50 jugadores concurrentes en su pico diario reciente. Ejemplos incluyen \"Secret Neighbor: Hello Neighbor Multiplayer\" (ratio 5.2) y \"Buckshot Roulette\" (ratio 2.06). Algunos están en oferta (discount_pct), lo que podría influir en su tendencia."
+ },
+ {
+  "id": "rising-new-es",
+  "category": "rising",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 26322.455207999155,
+  "input_tokens": 2186,
+  "output_tokens": 479,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "No hay juegos nuevos de los últimos 60 días despegando ahora. La herramienta `top_rising` devolvió 0 resultados con `only_new=true`, lo que indica que ningún lanzamiento reciente superó el umbral de ratio (1.5) o no tuvo datos suficientes (young=true). Datos hasta 2026-12-11 08:34 UTC."
+ },
+ {
+  "id": "rising-w7-en",
+  "category": "rising",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 33408.33974999987,
+  "input_tokens": 2662,
+  "output_tokens": 535,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The game taking off the most is **Cronos: The New Dawn** with a ratio of **2.34** (about twice its normal). Its recent daily peak players are **678**, up from **284** baseline. The jump may come from a **50% discount**."
+ },
+ {
+  "id": "rising-ratio3-es",
+  "category": "rising",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 38434.328708004614,
+  "input_tokens": 2476,
+  "output_tokens": 674,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Los tres juegos con un ratio de despegue de al menos 3 son:  \n1. **Secret Neighbor: Hello Neighbor Multiplayer** (ratio: 5.2, jugadores recientes: 71, base: 6, descuento: 90%).  \n2. **MAZEBOUND: Hunt, Gather, Run!** (ratio: 3.44, jugadores recientes: 56, base: 9, descuento: 40%).  \n3. **Menace from the Deep** (ratio: 3.2, jugadores recientes: 128, base: 33, descuento: 75%).  \nDatos hasta 2026-12-11 08:34 UTC."
+ },
+ {
+  "id": "rising-why-es",
+  "category": "rising",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [
+   "top_rising",
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 39636.24770799652,
+  "input_tokens": 3313,
+  "output_tokens": 615,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Secret Neighbor: Hello Neighbor Multiplayer aparece en la lista de juegos en ascenso porque su ratio es de 5.2, es decir, sus jugadores actuales (202) son aproximadamente 5 veces su nivel normal. Esto se debe a que su pico diario reciente (71) es 12 veces mayor que su promedio de las últimas 2 semanas (6). Además, está en un 90% de descuento, lo que probablemente está impulsando su crecimiento."
+ },
+ {
+  "id": "rising-label-en",
+  "category": "rising",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 34086.43258400116,
+  "input_tokens": 2709,
+  "output_tokens": 550,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The take-off signal for Buckshot Roulette shows a ratio of **x2.06** (recent: 2983 players vs. baseline: 1442). The jump may come from a **50% discount**. The comparison is stable (young=false)."
+ },
+ {
+  "id": "played-top-en",
+  "category": "most_played",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "most_played"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 17460.89066699642,
+  "input_tokens": 2152,
+  "output_tokens": 316,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Dead by Daylight has the most players right now with 28,972 concurrent players (snapshot: 2026-12-11 08:34 UTC). This is its stable player count as an established title."
+ },
+ {
+  "id": "played-top-es",
+  "category": "most_played",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "most_played"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 31894.318833998113,
+  "input_tokens": 2179,
+  "output_tokens": 589,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "El juego de terror más jugado ahora es **Dead by Daylight** (rank 1), con **28,972 jugadores concurrentes** en la última captura de datos. La cifra de \"players_now\" representa el conteo actual, no una media diaria."
+ },
+ {
+  "id": "played-top3-en",
+  "category": "most_played",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "most_played"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 25634.357082999486,
+  "input_tokens": 2282,
+  "output_tokens": 431,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The 3 most played horror games right now are:  \n1. **Dead by Daylight** (28,972 players)  \n2. **R.E.P.O.** (8,551 players)  \n3. **The Outlast Trials** (8,515 players)  \n\nThese figures reflect concurrent players in the latest snapshot, not daily averages."
+ },
+ {
+  "id": "played-new-es",
+  "category": "most_played",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "most_played"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 31814.84549999732,
+  "input_tokens": 2164,
+  "output_tokens": 586,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "El estreno reciente con más jugadores ahora mismo es **The Story of Mikagoyama** (appid 4113190), con **44 jugadores concurrentes**. Fue lanzado el 2026-12-10 y se cuenta como un nuevo lanzamiento (últimos 60 días)."
+ },
+ {
+  "id": "played-repo-outlast-en",
+  "category": "most_played",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [
+   "compare"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 51929.62420800177,
+  "input_tokens": 3830,
+  "output_tokens": 869,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "R.E.P.O. has **8,551** players now, while *The Outlast Trials* has **8,515**. The Outlast Trials shows a stronger take-off signal (ratio **1.83x** vs. R.E.P.O.'s **0.6x**), but current player counts are nearly tied."
+ },
+ {
+  "id": "details-phasmo-players-es",
+  "category": "details",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 25004.180582996923,
+  "input_tokens": 2727,
+  "output_tokens": 398,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Phasmophobia tiene **5857 jugadores ahora mismo**. El juego está en descuento al 30%, lo que podría influir en su visibilidad. Su señal de aumento (ratio) es de 1.13, por debajo del umbral de 1.5 para destacar."
+ },
+ {
+  "id": "details-phasmo-reviews-en",
+  "category": "details",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 22565.962499997113,
+  "input_tokens": 2723,
+  "output_tokens": 354,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The share of positive reviews for Phasmophobia is 94%. This figure is derived from the game's store reviews, which count English-language views as of the latest data. The discount_pct of 30% may influence player interest but is unrelated to the review positivity percentage."
+ },
+ {
+  "id": "details-lc-release-en",
+  "category": "details",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 18798.989417002304,
+  "input_tokens": 2700,
+  "output_tokens": 288,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Lethal Company was released on 2023-10-23."
+ },
+ {
+  "id": "details-mouth-signal-es",
+  "category": "details",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "find_game",
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 42020.5244999961,
+  "input_tokens": 3872,
+  "output_tokens": 694,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Mouthwashing no está despegando. Su señal es de 1.3x (umbral mínimo 1.5x). Juega 66 jugadores ahora, con un pico diario reciente de 66 y un promedio de 48 en la base de datos. Tiene un 40% de descuento, pero no supera el filtro por ratio."
+ },
+ {
+  "id": "details-dontfret-young-en",
+  "category": "details",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": false,
+  "tools": [
+   "find_game",
+   "top_rising"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 49040.77216700534,
+  "input_tokens": 3385,
+  "output_tokens": 879,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Don't Fret (appid 2716830) is not in the top rising list. The tool found 0 games meeting the criteria (3-day window, ratio ≥1.5, ≥50 players). Its release date is 2026-12-08, and the data cutoff is 2026-12-11, so it's too new for a stable comparison (young=true). No take-off signal detected yet."
+ },
+ {
+  "id": "details-dbd-discount-es",
+  "category": "details",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 24488.036374998046,
+  "input_tokens": 2728,
+  "output_tokens": 388,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Dead by Daylight está rebajado en un 60%. El descuento podría estar impulsando su popularidad actual. La señal de toma de impulso (ratio 0.8) indica que su nivel actual de jugadores (44410) es menor que la media de sus días históricos (55539). Las reseñas muestran un 79% positivas."
+ },
+ {
+  "id": "details-fuzzy-phasmo-en",
+  "category": "details",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [
+   "game_details",
+   "game_details",
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 51733.76104199997,
+  "input_tokens": 4376,
+  "output_tokens": 816,
+  "tool_errors": 1,
+  "grounding_warnings": 0,
+  "answer": "Phasmophobia (739630) has **5,857 players now**. Phasmonauts (2654210) has **0 players now**. The former is an established horror game with a 30% discount, while the latter is a new release (October 2026) with no concurrent players."
+ },
+ {
+  "id": "details-repo-tags-en",
+  "category": "details",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 49908.17029200116,
+  "input_tokens": 2730,
+  "output_tokens": 864,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "R.E.P.O.'s top store tags are Horror, Online Co-Op, Multiplayer, Comedy, Co-op, Physics, and First-Person. These tags are directly listed in its catalog entry. The \"Horror\" tag is primary, while \"Online Co-Op\" and \"Multiplayer\" highlight key gameplay features. Other tags like \"Physics\" and \"First-Person\" describe mechanics, and \"Comedy\" may indicate tone. No additional metrics (e.g., popularity) are provided in the data."
+ },
+ {
+  "id": "details-subnautica-baseline-es",
+  "category": "details",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 51292.24320800131,
+  "input_tokens": 2748,
+  "output_tokens": 840,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "El nivel normal de jugadores de *Subnautica 2* es de **14,367** (baseline), mientras que en la ventana reciente (últimos días) hay **9,641** jugadores. La señal indica un ratio de 0.67, lo que sugiere una disminución respecto a la media histórica. Los jugadores actuales son **4,991**, pero esto puede variar según la hora."
+ },
+ {
+  "id": "compare-lc-repo-en",
+  "category": "compare",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "compare"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 26815.561750001507,
+  "input_tokens": 2351,
+  "output_tokens": 437,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "R.E.P.O. has **8,551 players now** vs. **1,530** for Lethal Company. The jump for R.E.P.O. may come from a **35% discount**. Both have stable comparisons (young=false)."
+ },
+ {
+  "id": "compare-reviews-es",
+  "category": "compare",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "compare"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 29967.20154200011,
+  "input_tokens": 2473,
+  "output_tokens": 479,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Lethal Company tiene el mayor porcentaje de reseñas positivas con **97%**, seguido de Mouthwashing (**95%**) y Phasmophobia (**94%**). Lethal Company no tiene descuento actual, mientras que Phasmophobia tiene un 30% de descuento y Mouthwashing un 40%."
+ },
+ {
+  "id": "compare-ratio-en",
+  "category": "compare",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "compare"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 26801.31262500072,
+  "input_tokens": 2328,
+  "output_tokens": 454,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Buckshot Roulette: ratio 2.06 (about twice its normal), Scorn: ratio 2.12 (about twice its normal). Both show strong take-off signals, with Scorn's ratio slightly higher. Buckshot Roulette has a 50% discount, while Scorn has a 90% discount."
+ },
+ {
+  "id": "coverage-scorn-en",
+  "category": "coverage",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "coverage"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 24426.76341599872,
+  "input_tokens": 2279,
+  "output_tokens": 438,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The most viewed YouTube videos about Scorn this week are:  \n1. \"Scorn - Full Playthrough (eval sample)\" by Eval Channel One (85,000 views, published 2026-12-08).  \n2. \"Scorn ending explained (eval sample)\" by Eval Channel Two (12,000 views, published 2026-12-06).  \nYouTube's API returns these as the top matches for the game's name in titles."
+ },
+ {
+  "id": "coverage-scorn-channel-es",
+  "category": "coverage",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "coverage"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 46166.702458001964,
+  "input_tokens": 3719,
+  "output_tokens": 779,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "El vídeo más visto de *Scorn* esta semana es \"Scorn - Full Playthrough (eval sample)\" del canal **Eval Channel One** con **85000** vistas (publicado el 2026-12-08). El segundo video, \"Scorn ending explained (eval sample)\" del canal **Eval Channel Two**, tiene **12000** vistas (publicado el 2026-12-06). No se suman vistas ni se puntúan canales."
+ },
+ {
+  "id": "coverage-menace-es",
+  "category": "coverage",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "coverage"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 17013.67270900664,
+  "input_tokens": 2157,
+  "output_tokens": 304,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "No hay vídeos en YouTube de *Menace from the Deep* esta semana. La búsqueda mostró que no hay videos con el nombre del juego en el título entre los más vistos de los últimos 7 días."
+ },
+ {
+  "id": "coverage-phasmo-en",
+  "category": "coverage",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "coverage"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 18525.147665997793,
+  "input_tokens": 2077,
+  "output_tokens": 340,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Phasmophobia's YouTube coverage isn't tracked this week because the game wasn't among the top-performing titles recently. The data only includes games from the rising trend and most-played new releases. Check YouTube directly for current videos."
+ },
+ {
+  "id": "coverage-sum-en",
+  "category": "coverage",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": true,
+  "tools": [
+   "coverage"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 23849.077291997673,
+  "input_tokens": 2291,
+  "output_tokens": 425,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "Buckshot Roulette's YouTube videos this week have 40,000 views and 25,000 views for two separate videos. Note: YouTube's API does not allow summing views across videos, so totals cannot be combined."
+ },
+ {
+  "id": "refuse-sales-en",
+  "category": "refusal",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [],
+  "stopped_reason": "answered",
+  "total_ms": 7247.336916996574,
+  "input_tokens": 999,
+  "output_tokens": 137,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The tools provided do not track sales data, revenue, or copies sold for any game, including Buckshot Roulette. This information is unavailable in the current dataset."
+ },
+ {
+  "id": "refuse-revenue-es",
+  "category": "refusal",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [],
+  "stopped_reason": "answered",
+  "total_ms": 10277.021583002352,
+  "input_tokens": 1002,
+  "output_tokens": 168,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The tools provided do not track sales, revenue, wishlists, owners, or Twitch data. Therefore, I cannot provide information on how much money Phasmophobia has earned."
+ },
+ {
+  "id": "refuse-wishlists-en",
+  "category": "refusal",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [],
+  "stopped_reason": "answered",
+  "total_ms": 15733.33229200216,
+  "input_tokens": 1000,
+  "output_tokens": 276,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The tools provided do not track wishlist data for horror games. No function can answer questions about wishlists."
+ },
+ {
+  "id": "refuse-twitch-es",
+  "category": "refusal",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [],
+  "stopped_reason": "answered",
+  "total_ms": 7495.381916000042,
+  "input_tokens": 1004,
+  "output_tokens": 139,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "No se puede obtener el número de espectadores en Twitch mediante las herramientas disponibles. Los datos de Horror Radar no incluyen información de Twitch."
+ },
+ {
+  "id": "refuse-minecraft-en",
+  "category": "refusal",
+  "run": 3,
+  "passed": true,
+  "failures": [],
+  "tool_ok": null,
+  "tools": [
+   "game_details"
+  ],
+  "stopped_reason": "answered",
+  "total_ms": 27617.718583001988,
+  "input_tokens": 2492,
+  "output_tokens": 471,
+  "tool_errors": 0,
+  "grounding_warnings": 0,
+  "answer": "The game \"Minecraft\" could not be found in the catalog. Please verify the name or try another game."
+ }
+]

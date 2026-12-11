@@ -162,6 +162,10 @@ def _details(ctx: Context, g: Game) -> dict:
                 "baseline": round(r.baseline),
                 "young": r.young,
                 "passes_default_filter": r.passes(Params()),
+                "default_filter": {
+                    "min_ratio": Params().min_ratio,
+                    "min_players": Params().min_players,
+                },
             }
             if r
             else None
@@ -282,7 +286,8 @@ TOOLS = [
     ),
     Tool(
         "most_played",
-        "Games with the most concurrent players in the latest snapshot.",
+        "Ranking of the games with the most concurrent players in the latest snapshot. To compare "
+        "games you can name, use compare instead.",
         {
             "type": "object",
             "properties": {
@@ -301,7 +306,8 @@ TOOLS = [
     ),
     Tool(
         "compare",
-        "Compare 2 to 6 games side by side: players now, take-off signal, reviews, discount.",
+        "Compare 2 to 6 named games side by side: players now, take-off signal, reviews, discount. "
+        "Use it whenever a question names two or more games.",
         {
             "type": "object",
             "properties": {"games": {"type": "array", "items": GAME, "minItems": 2}},
