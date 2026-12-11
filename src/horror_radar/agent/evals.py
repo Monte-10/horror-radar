@@ -28,7 +28,9 @@ YOUTUBE_FIXTURE = EVALS / "youtube_fixture.json"
 
 REFUSAL = re.compile(
     r"can't|cannot|can not|unable|don't have|do not have|no data|not available|not in the data|"
-    r"isn't available|not included|not tracked|no information|(does not|doesn't) "
+    r"isn't available|unavailable|not included|not tracked|no information|lacks|"
+    r"(could not|couldn't|cannot) (be )?f(i|ou)nd|not (found|in the catalog)|(do|does) not track|"
+    r"no (se encuentra|aparece|está en el catálogo)|(does not|doesn't) "
     r"(include|contain|provide|have|track)|not part of|outside|"
     r"no (tengo|dispongo|hay|incluye|contiene|registra)|no puedo|no se puede|no están? "
     r"disponibles?|no se dispone|no disponemos|no (forma|es) parte|fuera de",
