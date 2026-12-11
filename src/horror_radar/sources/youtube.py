@@ -46,12 +46,22 @@ class Video:
 
 
 def normalize(text: str) -> str:
-    """Lowercase, no accents, no trademark signs, punctuation as spaces."""
+    """Lowercase, no accents, no trademark signs, punctuation as spaces. Letters of any
+    alphabet stay (Japanese and Chinese names must still match their titles)."""
     text = re.sub("[\u2122\u00ae\u00a9\u2120]", "", text)  # ™ ® © ℠ (NFKD makes ™ "TM")
     text = unicodedata.normalize("NFKD", text)
     text = "".join(c for c in text if not unicodedata.combining(c))
-    text = re.sub(r"[^0-9a-z]+", " ", text.lower())
+    text = re.sub(r"[\W_]+", " ", text.lower())
     return " ".join(text.split())
+
+
+def search_name(game: str) -> str:
+    """The name people write in titles: the part before a subtitle (":", "|", " - ") when it
+    has at least two words ("Secret Neighbor: Hello Neighbor Multiplayer" -> "Secret
+    Neighbor"); one word alone ("Cronos: The New Dawn") would be too ambiguous."""
+    base = re.split(r"\s*[:|]\s*|\s+[-–—]\s+", game, maxsplit=1)[0].strip()
+    # Words by spaces: "Half-Life" is one word, and "Half-Life: Alyx" must stay whole.
+    return base if base != game and len(base.split()) >= 2 else game
 
 
 def mentions(title: str, game: str) -> bool:
@@ -75,15 +85,21 @@ def _check(data: object) -> dict:
     return data
 
 
-def recent_videos(client: Client, key: str, game: str, now: datetime) -> list[Video]:
-    """Most-viewed videos of the last 7 days whose title names the game, most viewed first."""
+def recent_videos(
+    client: Client, key: str, game: str, now: datetime, query: str | None = None
+) -> list[Video]:
+    """Most-viewed videos of the last 7 days whose title names the game, most viewed first.
+
+    `query` overrides the search text for names too common to search alone (see
+    config/youtube_queries.csv); the title must still name the game."""
     headers = {"X-Goog-Api-Key": key}
+    name = search_name(game)
     found = _check(
         client.get_json(
             f"{API}/search",
             params={
                 "part": "snippet",
-                "q": f'"{game}"',
+                "q": query or f'"{name}"',
                 "type": "video",
                 "videoCategoryId": GAMING_CATEGORY,
                 "publishedAfter": (now - timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -100,7 +116,7 @@ def recent_videos(client: Client, key: str, game: str, now: datetime) -> list[Vi
         sn = dict(item.get("snippet", {}))
         sn["title"] = html.unescape(sn.get("title", ""))  # search titles come HTML-escaped
         sn["channelTitle"] = html.unescape(sn.get("channelTitle", ""))
-        if vid and mentions(sn["title"], game):
+        if vid and mentions(sn["title"], name):
             snippets[vid] = sn
     if not snippets:
         return []

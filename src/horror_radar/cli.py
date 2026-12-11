@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import sys
 import time
@@ -380,6 +381,11 @@ def cmd_youtube(args) -> int:
     per_game = youtube.SEARCH_COST + youtube.VIDEOS_COST
     limit = min(args.limit, budget // per_game)
     games = youtube_candidates(connect(root), limit)
+    queries = {
+        int(r["appid"]): r["query"]
+        for r in csv.DictReader((root / "config" / "youtube_queries.csv").open())
+        if r.get("query")
+    }
     now = _now().replace(microsecond=0)
     out: dict = {
         "fetched": now.isoformat(),
@@ -392,7 +398,7 @@ def cmd_youtube(args) -> int:
     with Client() as client:
         for appid, name in games:
             try:
-                videos = youtube.recent_videos(client, key, name, now)
+                videos = youtube.recent_videos(client, key, name, now, queries.get(appid))
             except youtube.QuotaExceeded as e:
                 log(f"youtube: quota exceeded after {len(out['searched'])} games ({e})")
                 out["partial"] = True

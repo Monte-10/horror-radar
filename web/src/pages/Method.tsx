@@ -130,8 +130,9 @@ function Es() {
           renuevan cada día y nunca entran en el repositorio, como piden las normas de la API de YouTube.
         </p>
         <p>
-          La búsqueda es por nombre, así que un juego con un nombre muy común puede tener pocos resultados aunque se hable
-          de él, y un vídeo que no nombra el juego en el título no aparece.
+          La búsqueda es por nombre: un vídeo que no nombra el juego en el título no aparece, y un juego con un nombre
+          muy común (INSIDE, Capsule Hotel) puede traer vídeos de otra cosa. Para esos hay búsquedas a mano en{" "}
+          <A href={`${REPO}/blob/main/config/youtube_queries.csv`}>config/youtube_queries.csv</A>.
         </p>
       </Block>
       <Block title="Privacidad" id="privacy">
@@ -244,8 +245,9 @@ function En() {
           is refreshed daily and never enters the repository, as YouTube's API policies require.
         </p>
         <p>
-          The search is by name, so a game with a very common name may show few results even if people talk about it, and
-          a video that does not name the game in its title does not appear.
+          The search is by name: a video that does not name the game in its title does not appear, and a game with a very
+          common name (INSIDE, Capsule Hotel) may bring videos about something else. Those get a hand-written search in{" "}
+          <A href={`${REPO}/blob/main/config/youtube_queries.csv`}>config/youtube_queries.csv</A>.
         </p>
       </Block>
       <Block title="Privacy" id="privacy">

@@ -41,6 +41,8 @@ def item(vid, title, channel="Some Channel"):
         ("A Game About Digging A Hole - all endings", "A Game About Digging A Hole™", True),
         ("Pokémon horror mod", "Pokemon", True),
         ("anything", "™", False),
+        ("【ホラー】履歴死ョ 実況 #1", "履歴死ョ", True),
+        ("Капсульный отель", "Capsule Hotel", False),
     ],
 )
 def test_mentions_matches_whole_names(title, game, expected):
@@ -88,3 +90,29 @@ def test_quota_and_other_errors():
     bad_key = {"error": {"code": 400, "message": "bad", "errors": [{"reason": "keyInvalid"}]}}
     with pytest.raises(FetchError, match="keyInvalid"):
         youtube.recent_videos(FakeClient(search=bad_key), "k", "Scorn", NOW)
+
+
+@pytest.mark.parametrize(
+    ("game", "expected"),
+    [
+        ("Secret Neighbor: Hello Neighbor Multiplayer", "Secret Neighbor"),
+        ("Lobotomy Corporation | Monster Management Simulation", "Lobotomy Corporation"),
+        ("Capsule Hotel | カプセルホテル", "Capsule Hotel"),
+        ("Cronos: The New Dawn", "Cronos: The New Dawn"),  # one word alone is too vague
+        ("Into the Dead: Our Darkest Days", "Into the Dead"),
+        ("Half-Life: Alyx", "Half-Life: Alyx"),  # "Half-Life" alone is another game
+        ("Buckshot Roulette", "Buckshot Roulette"),
+    ],
+)
+def test_search_name_drops_subtitles(game, expected):
+    assert youtube.search_name(game) == expected
+
+
+def test_query_override_still_requires_the_name_in_the_title():
+    client = FakeClient(
+        search={"items": [item("a", "INSIDE - full playthrough"), item("b", "Playdead's Limbo")]},
+        videos={"items": [{"id": "a", "statistics": {"viewCount": "10"}}]},
+    )
+    videos = youtube.recent_videos(client, "k", "INSIDE", NOW, query="INSIDE Playdead")
+    assert [v.id for v in videos] == ["a"]
+    assert client.calls[0][1]["q"] == "INSIDE Playdead"
