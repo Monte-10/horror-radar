@@ -328,6 +328,102 @@ def cmd_backtest(args) -> int:
     return 0
 
 
+def _env_key(name: str, root: Path) -> str:
+    """A secret from the environment, or from a local .env file (never printed)."""
+    import os
+
+    if os.environ.get(name):
+        return os.environ[name]
+    env = root / ".env"
+    if env.exists():
+        for line in env.read_text().splitlines():
+            k, _, v = line.partition("=")
+            if k.strip() == name:
+                return v.strip().strip('"').strip("'")
+    return ""
+
+
+def youtube_candidates(con, limit: int) -> list[tuple[int, str]]:
+    """Games worth a YouTube search: those taking off first, then the most-played recent
+    releases, then the most-played games overall."""
+    from horror_radar.signal import Params, rank
+    from horror_radar.site_export import daily_series
+
+    latest = con.sql("SELECT max(ts) FROM players").fetchall()[0][0]
+    names = dict(con.sql("SELECT appid, name FROM catalog").fetchall())
+    rising = rank({a: d for a, d in daily_series(con, latest).items() if a in names}, Params())
+    by_players = con.execute(
+        "SELECT c.appid, c.reason FROM catalog c JOIN players p USING (appid) "
+        "WHERE p.ts = ? AND p.players IS NOT NULL ORDER BY p.players DESC",
+        [latest],
+    ).fetchall()
+    new = [a for a, reason in by_players if reason == "new_release"]
+    played = [a for a, _ in by_players]
+    order: list[int] = []
+    for a in rising + new[:30] + played:
+        if a not in order:
+            order.append(a)
+    return [(a, names[a]) for a in order[:limit]]
+
+
+def cmd_youtube(args) -> int:
+    """Most-viewed recent YouTube videos for the games worth watching. The result is a JSON
+    file for the website, never committed (YouTube data may be kept 30 days at most)."""
+    from horror_radar.sources import youtube
+
+    root = Path(args.root)
+    key = _env_key("YOUTUBE_API_KEY", root)
+    if not key:
+        log("YOUTUBE_API_KEY is not set (environment or .env)")
+        return 1
+    budget = youtube.DAILY_QUOTA - args.reserve
+    per_game = youtube.SEARCH_COST + youtube.VIDEOS_COST
+    limit = min(args.limit, budget // per_game)
+    games = youtube_candidates(connect(root), limit)
+    now = _now().replace(microsecond=0)
+    out: dict = {
+        "fetched": now.isoformat(),
+        "days": 7,
+        "searched": [],
+        "games": {},
+        "partial": False,
+    }
+    failed = 0
+    with Client() as client:
+        for appid, name in games:
+            try:
+                videos = youtube.recent_videos(client, key, name, now)
+            except youtube.QuotaExceeded as e:
+                log(f"youtube: quota exceeded after {len(out['searched'])} games ({e})")
+                out["partial"] = True
+                break
+            except Exception as e:  # one bad answer should not lose the rest
+                log(f"  youtube {appid} {name}: {e}")
+                failed += 1
+                continue
+            out["searched"].append(appid)
+            if videos:
+                out["games"][str(appid)] = [
+                    {
+                        "id": v.id,
+                        "t": v.title,
+                        "ch": v.channel,
+                        "cid": v.channel_id,
+                        "pub": v.published,
+                        "v": v.views,
+                    }
+                    for v in videos
+                ]
+    dest = Path(args.out)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
+    log(
+        f"youtube: searched {len(out['searched'])} of {len(games)} games, "
+        f"{len(out['games'])} with recent videos, {failed} failed -> {dest}"
+    )
+    return 1 if out["partial"] or failed > len(games) // 10 else 0
+
+
 def cmd_query(args) -> int:
     con = connect(Path(args.root))
     con.sql(args.sql).show(max_rows=args.max_rows, max_width=200)
@@ -391,6 +487,12 @@ def main(argv: list[str] | None = None) -> int:
     bt.add_argument("--follow", type=int, default=7, help="days after a flag to check")
     bt.add_argument("--held", type=float, default=1.25, help="held if still >= this x baseline")
     bt.set_defaults(func=cmd_backtest)
+
+    yt = sub.add_parser("youtube", help="recent YouTube videos for the games worth watching")
+    yt.add_argument("--out", default="web/public/data/youtube.json")
+    yt.add_argument("--limit", type=int, default=80, help="games to search (100 units each)")
+    yt.add_argument("--reserve", type=int, default=1000, help="quota units left unused")
+    yt.set_defaults(func=cmd_youtube)
 
     q = sub.add_parser("query", help="run SQL over catalog, players, reviews and runs")
     q.add_argument("sql")

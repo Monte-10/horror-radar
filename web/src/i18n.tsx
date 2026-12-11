@@ -9,10 +9,22 @@ const es = {
   theme: { toLight: "Cambiar a modo claro", toDark: "Cambiar a modo oscuro" },
   lang: { switchTo: "English", label: "Switch to English" },
   footer:
-    "Datos: Steam (Valve) y SteamSpy. Proyecto personal sin relación con Valve. Los nombres de los juegos son marcas de sus dueños.",
+    "Datos: Steam (Valve), SteamSpy, SteamCharts y YouTube. Proyecto personal sin relación con Valve ni con YouTube. Los nombres de los juegos son marcas de sus dueños.",
   sourceCode: "Código y datos en GitHub",
+  privacy: "Privacidad",
   loading: "Cargando…",
   loadError: "No se han podido cargar los datos.",
+  yt: {
+    title: "En YouTube esta semana",
+    hint: "Los vídeos más vistos de los últimos 7 días cuyo título nombra el juego, con las visitas que da YouTube.",
+    topLine: (views: string, ch: string) => `YouTube: el más visto de la semana, ${views} visitas (${ch})`,
+    noneLine: "YouTube: ningún vídeo esta semana",
+    none: "YouTube no devuelve vídeos de los últimos 7 días con el nombre del juego en el título.",
+    views: (n: string) => `${n} visitas`,
+    source: (when: string) => `Datos de la API de YouTube, consultados el ${when}. Se renuevan cada día y no se guardan.`,
+    terms: "Condiciones de servicio de YouTube",
+    notSearched: "Solo se busca en YouTube a diario para los juegos que despegan y los estrenos más jugados.",
+  },
   radar: {
     title: "Qué se juega en el terror de Steam",
     lead: (games: string) =>
@@ -126,10 +138,22 @@ const en: Dict = {
   theme: { toLight: "Switch to light mode", toDark: "Switch to dark mode" },
   lang: { switchTo: "Español", label: "Cambiar a español" },
   footer:
-    "Data: Steam (Valve) and SteamSpy. A personal project, not affiliated with Valve. Game names are trademarks of their owners.",
+    "Data: Steam (Valve), SteamSpy, SteamCharts and YouTube. A personal project, not affiliated with Valve or YouTube. Game names are trademarks of their owners.",
   sourceCode: "Code and data on GitHub",
+  privacy: "Privacy",
   loading: "Loading…",
   loadError: "The data could not be loaded.",
+  yt: {
+    title: "On YouTube this week",
+    hint: "The most-viewed videos of the last 7 days whose title names the game, with YouTube's view counts.",
+    topLine: (views: string, ch: string) => `YouTube: week's most viewed, ${views} views (${ch})`,
+    noneLine: "YouTube: no videos this week",
+    none: "YouTube returns no videos from the last 7 days with the game's name in the title.",
+    views: (n: string) => `${n} views`,
+    source: (when: string) => `Data from the YouTube API, fetched on ${when}. Refreshed daily and not kept.`,
+    terms: "YouTube Terms of Service",
+    notSearched: "YouTube is searched daily only for the games taking off and the most-played new releases.",
+  },
   radar: {
     title: "What Steam horror is playing",
     lead: (games: string) =>

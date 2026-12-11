@@ -1,10 +1,11 @@
 import { RotateCcw } from "lucide-react";
 import { useMemo } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { fmtCompact, fmtInt, type Game, type Series } from "../data";
+import { fmtCompact, fmtInt, useYouTube, type Game, type Series } from "../data";
 import { useLang } from "../i18n";
 import { evaluate, passes, type Params, type Result } from "../signal";
 import { Capsule } from "./ui";
+import { TopVideoLine } from "./YouTube";
 
 const WINDOWS = [1, 3, 7];
 const MIN_PLAYERS = [10, 25, 50, 100, 250, 500, 1000];
@@ -108,6 +109,7 @@ function Sparkline({ days, window }: { days: (number | null)[]; window: number }
 export function RisingPanel({ games, series, defaults }: { games: Game[]; series: Series; defaults: Params }) {
   const { t, lang } = useLang();
   const { p, onlyNew, set, reset, dirty } = useParamsFromUrl(defaults);
+  const yt = useYouTube();
 
   const ranked = useMemo(() => {
     const out: { g: Game; r: Result; days: (number | null)[] }[] = [];
@@ -203,6 +205,7 @@ export function RisingPanel({ games, series, defaults }: { games: Game[]; series
                         </span>
                       )}
                     </span>
+                    <TopVideoLine yt={yt.data} appid={g.id} />
                   </span>
                   <Sparkline days={days} window={p.window} />
                   <span className="w-14 text-right text-sm font-semibold tabular">{ratio(r.ratio)}</span>

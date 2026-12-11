@@ -57,6 +57,19 @@ export const useGames = () => useQuery({ queryKey: ["games"], queryFn: () => get
 export type Series = Record<string, (number | null)[]>;
 export const useSeries = () => useQuery({ queryKey: ["series"], queryFn: () => getJson<Series>("series.json") });
 
+/** YouTube's own values for each video, from the newest daily search (never stored for long). */
+export type YtVideo = { id: string; t: string; ch: string; cid: string; pub: string; v: number | null };
+export type YouTube = { fetched: string; days: number; searched: number[]; games: Record<string, YtVideo[]>; partial: boolean };
+/** Optional: the site goes out without it until the first YouTube run. */
+export const useYouTube = () =>
+  useQuery({
+    queryKey: ["youtube"],
+    queryFn: async () => {
+      const res = await fetch(`${DATA}/youtube.json`);
+      return res.ok ? ((await res.json()) as YouTube) : null;
+    },
+  });
+
 export const useDetail = (id: number) =>
   useQuery({ queryKey: ["game", id], queryFn: () => getJson<Detail>(`games/${id}.json`), enabled: id > 0 });
 

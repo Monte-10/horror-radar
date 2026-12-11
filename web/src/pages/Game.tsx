@@ -1,8 +1,9 @@
 import { ArrowLeft, ExternalLink } from "lucide-react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { TimeChart } from "../components/TimeChart";
+import { VideoList } from "../components/YouTube";
 import { Delta, FallbackImg, LoadError, Loading, StatTile } from "../components/ui";
-import { fmtCompact, fmtDate, fmtInt, headerUrls, steamUrl, useDetail } from "../data";
+import { fmtCompact, fmtDate, fmtInt, headerUrls, steamUrl, useDetail, useYouTube } from "../data";
 import { useLang } from "../i18n";
 
 export function GamePage() {
@@ -10,6 +11,7 @@ export function GamePage() {
   const id = Number(useParams().id);
   const navigate = useNavigate();
   const game = useDetail(id);
+  const yt = useYouTube();
 
   if (game.isPending) return <Loading />;
   if (game.error) return <LoadError error={t.game.notFound} />;
@@ -116,6 +118,22 @@ export function GamePage() {
           <TimeChart points={reviews} valueLabel={t.cols.reviews} dayOnly cumulative height={200} />
         </div>
       </section>
+
+      {yt.data && (
+        <section className="card p-4">
+          <h2 className="display text-2xl font-semibold">{t.yt.title}</h2>
+          {yt.data.searched.includes(g.id) ? (
+            <>
+              <p className="mt-1 text-xs text-muted">{t.yt.hint}</p>
+              <div className="mt-2">
+                <VideoList yt={yt.data} appid={g.id} />
+              </div>
+            </>
+          ) : (
+            <p className="mt-1 text-sm text-muted">{t.yt.notSearched}</p>
+          )}
+        </section>
+      )}
 
       <Link to="/catalog" className="inline-block text-sm text-ink-2 hover:text-ink">
         ← {t.nav.catalog}

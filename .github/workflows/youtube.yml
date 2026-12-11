@@ -1,0 +1,57 @@
+name: youtube
+
+# Once a day, the most-viewed YouTube videos of the last 7 days for the games worth watching
+# (those taking off, then the most-played recent releases). YouTube's API policies allow
+# keeping its data for at most 30 days, so the result is never committed: it is stored as a
+# workflow artifact that expires after 7 days, and the site workflow picks up the newest one.
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  actions: write # to start the site workflow
+
+concurrency:
+  group: youtube
+  cancel-in-progress: false
+
+jobs:
+  videos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked --no-dev
+      - name: Search YouTube
+        id: fetch
+        continue-on-error: true
+        shell: bash
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: uv run horror-radar youtube --out youtube.json 2>&1 | tee run.log
+      # A partial result (quota ran out) is still the freshest there is: keep it.
+      - name: Store the result for the site (expires, never committed)
+        id: store
+        if: hashFiles('youtube.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: youtube
+          path: youtube.json
+          retention-days: 7
+      - name: Redeploy the site
+        if: steps.store.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run site.yml --ref main
+      - name: Fail when the search failed
+        if: steps.fetch.outcome == 'failure'
+        run: exit 1
+      - name: Open an alert issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: scripts/alert.sh youtube run.log

@@ -7,14 +7,15 @@ horror catalog and commits the numbers to this repository (the
 [git-scraping](https://simonwillison.net/2020/Oct/9/git-scraping/) pattern). The history is
 plain Parquet and CSV, queryable with DuckDB, and costs nothing to run.
 
-Four phases; the first two are done:
+Four phases; the first three are done:
 
 1. **Catalog and collection**: which games count as horror, players every 6 h, review
    counts daily, alerts when a run breaks.
 2. **Take-off signal**: each game against its own recent normal, with a minimum-players
    floor, backtested on the last 30 days ([docs/signal.md](docs/signal.md)). The website
    lets you move the thresholds.
-3. Cross-check YouTube coverage, to rank games that are rising and barely covered.
+3. **YouTube**: each day, the most-viewed videos of the last 7 days for the games taking off
+   and the most-played new releases, shown next to each game so coverage gaps are visible.
 4. A local agent with tools over this data, evals, and a weekly report.
 
 ## How it works
@@ -54,6 +55,15 @@ the mean of the last few days against the same weekdays in the two weeks before 
 lift almost every game), with a floor of players so that 2 → 8 is not a take-off. `horror-radar rising` lists the games that pass,
 `horror-radar backtest` replays the signal over the stored history. The formula, the
 defaults and what the backtest showed are in [docs/signal.md](docs/signal.md).
+
+**YouTube.** Once a day (`youtube` workflow), up to 80 searches with the YouTube Data API
+(100 quota units each, out of 10,000 free a day): for the games taking off, then the
+most-played new releases, the most-viewed videos of the last 7 days whose title names the
+game. YouTube's [API policies](https://developers.google.com/youtube/terms/developer-policies)
+allow keeping its data for at most 30 days and forbid derived metrics, so the result is never
+committed: it is a workflow artifact that expires after 7 days, the site build picks up the
+newest one, and the site shows YouTube's own values per video (no summed views, no counts, no
+channel rankings). The key is a repository secret, sent in a request header.
 
 **Alerts.** A run fails, and opens (or comments on) a GitHub issue labelled
 `collector-alert`, when more than 10% of the requests fail, when fewer than 70% of the usual
@@ -127,6 +137,7 @@ uv run horror-radar players                 # every catalog game, a few minutes
 uv run horror-radar rising                  # games taking off now, with the numbers
 uv run horror-radar rising --window 1 --min-players 200 --new
 uv run horror-radar backtest                # replay the signal over the last 30 days
+uv run horror-radar youtube                 # needs YOUTUBE_API_KEY (environment or .env)
 ```
 
 ## Sources and attribution
@@ -138,6 +149,10 @@ uv run horror-radar backtest                # replay the signal over the last 30
   trademarks of their owners.
 - **SteamSpy** ([steamspy.com](https://steamspy.com/), by Sergey Galyonkin): the lists for
   the four horror tags, owners estimates and all-language review counts. Data from SteamSpy.
+- **YouTube** (YouTube Data API v3, through YouTube API Services): see above. Using the site's
+  YouTube data means agreeing to the [YouTube Terms of Service](https://www.youtube.com/t/terms);
+  the [Google Privacy Policy](https://policies.google.com/privacy) applies. The site itself
+  collects nothing from visitors.
 - **SteamCharts** ([steamcharts.com](https://steamcharts.com/)): player history for the
   days before our first snapshot (about 30), downloaded once (`horror-radar backfill`, one request every
   2 seconds, answers cached so nothing is fetched twice) so the take-off signal had a

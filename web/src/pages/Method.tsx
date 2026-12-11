@@ -1,11 +1,15 @@
-import type { ReactNode } from "react";
+import { useEffect, type ReactNode } from "react";
+import { useLocation } from "react-router-dom";
+import { YT_TERMS } from "../components/YouTube";
 import { useLang } from "../i18n";
 
 const REPO = "https://github.com/Monte-10/horror-radar";
 
-function Block({ title, children }: { title: string; children: ReactNode }) {
+const GOOGLE_PRIVACY = "https://policies.google.com/privacy";
+
+function Block({ title, id, children }: { title: string; id?: string; children: ReactNode }) {
   return (
-    <section className="card p-5">
+    <section id={id} className="card scroll-mt-24 p-5">
       <h2 className="display text-2xl font-semibold">{title}</h2>
       <div className="mt-2 space-y-2 text-sm leading-relaxed text-ink-2">{children}</div>
     </section>
@@ -20,6 +24,11 @@ const A = ({ href, children }: { href: string; children: ReactNode }) => (
 
 export function MethodPage() {
   const { t, lang } = useLang();
+  // HashRouter: "#/method#privacy" arrives as location.hash "#privacy".
+  const { hash } = useLocation();
+  useEffect(() => {
+    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
+  }, [hash, lang]);
   return (
     <div className="mx-auto max-w-3xl space-y-4">
       <h1 className="display text-4xl font-bold">{t.method.title}</h1>
@@ -113,6 +122,31 @@ function Es() {
           </li>
         </ul>
       </Block>
+      <Block title="YouTube">
+        <p>
+          Cada día se buscan en YouTube los juegos que despegan y los estrenos más jugados: los vídeos más vistos de los
+          últimos 7 días cuyo título nombra el juego. Se muestran tal cual los da YouTube (título, canal, fecha y
+          visitas), con enlace a cada vídeo. No se suman visitas ni se puntúan canales, y los datos no se guardan: se
+          renuevan cada día y nunca entran en el repositorio, como piden las normas de la API de YouTube.
+        </p>
+        <p>
+          La búsqueda es por nombre, así que un juego con un nombre muy común puede tener pocos resultados aunque se hable
+          de él, y un vídeo que no nombra el juego en el título no aparece.
+        </p>
+      </Block>
+      <Block title="Privacidad" id="privacy">
+        <p>
+          Esta web no recoge ningún dato de quien la visita: no hay cookies, ni analítica, ni formularios, ni cuentas.
+          Es una página estática en GitHub Pages; GitHub registra las visitas como cualquier servidor web. Las fuentes se
+          cargan de Google Fonts y las imágenes de los juegos del servidor de Steam, así que esos servicios ven tu
+          dirección IP al cargarlas.
+        </p>
+        <p>
+          Usa los servicios de la API de YouTube. Al usar las partes con datos de YouTube aceptas las{" "}
+          <A href={YT_TERMS}>Condiciones de servicio de YouTube</A>, y se aplica la{" "}
+          <A href={GOOGLE_PRIVACY}>Política de privacidad de Google</A>.
+        </p>
+      </Block>
       <Block title="Código y datos">
         <p>
           Todo es abierto: <A href={REPO}>github.com/Monte-10/horror-radar</A>. Los datos son ficheros Parquet que se
@@ -201,6 +235,30 @@ function En() {
             Anything older than 30 days only exists there as a monthly average and is not used.
           </li>
         </ul>
+      </Block>
+      <Block title="YouTube">
+        <p>
+          Every day, YouTube is searched for the games taking off and the most-played new releases: the most-viewed videos
+          of the last 7 days whose title names the game. They are shown as YouTube gives them (title, channel, date and
+          views), linking to each video. Views are not added up and channels are not scored, and the data is not kept: it
+          is refreshed daily and never enters the repository, as YouTube's API policies require.
+        </p>
+        <p>
+          The search is by name, so a game with a very common name may show few results even if people talk about it, and
+          a video that does not name the game in its title does not appear.
+        </p>
+      </Block>
+      <Block title="Privacy" id="privacy">
+        <p>
+          This site collects no data about its visitors: no cookies, no analytics, no forms, no accounts. It is a static
+          page on GitHub Pages; GitHub logs visits like any web server. Fonts load from Google Fonts and game images from
+          Steam's servers, so those services see your IP address when they load.
+        </p>
+        <p>
+          It uses YouTube API Services. By using the parts with YouTube data you agree to the{" "}
+          <A href={YT_TERMS}>YouTube Terms of Service</A>, and the <A href={GOOGLE_PRIVACY}>Google Privacy Policy</A>{" "}
+          applies.
+        </p>
       </Block>
       <Block title="Code and data">
         <p>

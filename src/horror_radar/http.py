@@ -18,6 +18,7 @@ MIN_INTERVAL = {
     "steamcharts.com": 2.0,
     "store.steampowered.com": 1.5,
     "api.steampowered.com": 0.05,
+    "www.googleapis.com": 0.2,
 }
 
 RETRY_STATUS = {429, 500, 502, 503, 504}
@@ -57,15 +58,18 @@ class Client:
         if slot > now:
             time.sleep(slot - now)
 
-    def get_json(self, url: str, params: dict | None = None, accept=(200,)) -> object:
+    def get_json(
+        self, url: str, params: dict | None = None, accept=(200,), headers: dict | None = None
+    ) -> object:
         """GET and decode JSON. `accept` lists statuses whose body is a real answer (the
-        players endpoint says "no data" with a 404 and a JSON body)."""
+        players endpoint says "no data" with a 404 and a JSON body). Secrets go in `headers`,
+        never in `params`, so they can't end up in a URL or an error message."""
         host = urlsplit(url).hostname or ""
         last: Exception | None = None
         for attempt in range(self._retries + 1):
             self._wait_turn(host)
             try:
-                resp = self._http.get(url, params=params)
+                resp = self._http.get(url, params=params, headers=headers)
             except httpx.TransportError as e:
                 last = e
             else:

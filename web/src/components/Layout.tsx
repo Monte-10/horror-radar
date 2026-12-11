@@ -1,8 +1,9 @@
 import { Languages, Moon, Sun } from "lucide-react";
 import { useState } from "react";
-import { NavLink, Outlet } from "react-router-dom";
+import { Link, NavLink, Outlet } from "react-router-dom";
 import { useLang } from "../i18n";
 import { currentTheme, setTheme, type Theme } from "../theme";
+import { YT_TERMS } from "./YouTube";
 
 const REPO = "https://github.com/Monte-10/horror-radar";
 
@@ -79,9 +80,17 @@ export function Layout() {
       <footer className="border-t border-line">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-6 text-xs text-muted sm:flex-row sm:justify-between">
           <p className="max-w-2xl">{t.footer}</p>
-          <a href={REPO} className="text-ink-2 underline-offset-4 hover:underline">
-            {t.sourceCode}
-          </a>
+          <span className="flex flex-wrap gap-x-4 gap-y-1">
+            <Link to="/method#privacy" className="text-ink-2 underline-offset-4 hover:underline">
+              {t.privacy}
+            </Link>
+            <a href={YT_TERMS} target="_blank" rel="noopener noreferrer" className="text-ink-2 underline-offset-4 hover:underline">
+              {t.yt.terms}
+            </a>
+            <a href={REPO} className="text-ink-2 underline-offset-4 hover:underline">
+              {t.sourceCode}
+            </a>
+          </span>
         </div>
       </footer>
     </div>
