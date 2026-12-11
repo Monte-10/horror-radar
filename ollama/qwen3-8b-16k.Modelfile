@@ -1,0 +1,3 @@
+# Ollama defaults to 4K tokens and silently cuts the rest. Create: ollama create qwen3-8b-16k -f <this file>
+FROM qwen3:8b
+PARAMETER num_ctx 16384

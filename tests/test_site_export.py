@@ -77,3 +77,15 @@ def test_export_site_end_to_end(tmp_path):
     assert detail["tags"] == ["Horror", "Co-op"]
     assert [p for _, p in detail["players"]] == [40, 70, 200]
     assert detail["reviews"] == [["2026-12-08", 10, 90], ["2026-12-09", 12, 90]]
+
+
+def test_export_reports_writes_newest_first(tmp_path):
+    from horror_radar.site_export import export_reports
+
+    src = tmp_path / "reports"
+    src.mkdir()
+    for week in ("2026-W49", "2026-W50"):
+        (src / f"{week}.json").write_text(json.dumps({"facts": {"week": week}}))
+    assert export_reports(src, tmp_path / "out") == ["2026-W50", "2026-W49"]
+    assert (tmp_path / "out" / "2026-W49.json").exists()
+    assert export_reports(tmp_path / "missing", tmp_path / "out2") == []

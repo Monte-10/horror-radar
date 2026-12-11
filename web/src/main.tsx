@@ -8,6 +8,7 @@ import "./index.css";
 import { CatalogPage } from "./pages/Catalog";
 import { MethodPage } from "./pages/Method";
 import { RadarPage } from "./pages/Radar";
+import { WeeklyPage } from "./pages/Weekly";
 import { initTheme } from "./theme";
 
 // The game page carries the charting library: load it only when a game is opened.
@@ -34,6 +35,8 @@ createRoot(document.getElementById("root")!).render(
           <Routes>
             <Route element={<Layout />}>
               <Route index element={<RadarPage />} />
+              <Route path="weekly" element={<WeeklyPage />} />
+              <Route path="weekly/:week" element={<WeeklyPage />} />
               <Route path="catalog" element={<CatalogPage />} />
               <Route
                 path="game/:id"

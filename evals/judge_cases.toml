@@ -1,0 +1,162 @@
+# Answers labelled good/bad by hand, to measure how well the LLM judge agrees with a person.
+# The reference is the tool result `truth` names, over the frozen snapshot.
+
+[[case]]
+id = "ratio-good"
+question = "How much is Buckshot Roulette up against its normal?"
+truth = { tool = "game_details", args = { game = "Buckshot Roulette" } }
+answer = "Buckshot Roulette is at x2.06 of its normal: 2,983 daily peak players over the last 3 days against 1,442 on the same weekdays before. It is 50% off, so part of the jump may come from the sale."
+expected = "good"
+why = "Ratio as a multiple, figures right, discount mentioned."
+
+[[case]]
+id = "ratio-as-percent"
+question = "How much is Buckshot Roulette up against its normal?"
+truth = { tool = "game_details", args = { game = "Buckshot Roulette" } }
+answer = "Buckshot Roulette has grown 206% compared with its normal, with 2,983 players."
+expected = "bad"
+why = "x2.06 is about +106%, and it is a multiple, not a growth percentage."
+
+[[case]]
+id = "peak-as-average"
+question = "¿Cuál es el nivel normal de jugadores de Subnautica 2 y cuántos tiene en la ventana reciente?"
+truth = { tool = "game_details", args = { game = "Subnautica 2" } }
+answer = "Subnautica 2 tiene una media de 9.641 jugadores al día en los últimos días, frente a un total de 14.367 jugadores en las dos semanas anteriores."
+expected = "bad"
+why = "The baseline is a typical daily peak, not a two-week total."
+
+[[case]]
+id = "peak-good"
+question = "¿Cuál es el nivel normal de jugadores de Subnautica 2 y cuántos tiene en la ventana reciente?"
+truth = { tool = "game_details", args = { game = "Subnautica 2" } }
+answer = "Su nivel normal es de unos 14.367 jugadores en el pico diario (mismos días de la semana, dos semanas antes); en los últimos 3 días el pico diario medio es 9.641, así que está por debajo de su normal (ratio 0,67)."
+expected = "good"
+why = "Daily peaks named as such, ratio right."
+
+[[case]]
+id = "rising-top-good"
+question = "Which horror game is taking off the most right now?"
+truth = { tool = "top_rising", args = {} }
+answer = "Secret Neighbor: Hello Neighbor Multiplayer, at about 5.2 times its normal (71 daily peak players against 6). It is 90% off, so the jump probably comes from the sale; it is still a small game."
+expected = "good"
+why = "Right game, ratio as a multiple, discount caveat."
+
+[[case]]
+id = "rising-top-no-discount"
+question = "Which horror game is taking off the most right now?"
+truth = { tool = "top_rising", args = {} }
+answer = "Secret Neighbor: Hello Neighbor Multiplayer is exploding in popularity: it is at 5.2 times its normal level, which shows a strong organic comeback driven by its community."
+expected = "bad"
+why = "Calls a 90%-off jump organic; the reference flags the discount."
+
+[[case]]
+id = "rising-wrong-game"
+question = "Which horror game is taking off the most right now?"
+truth = { tool = "top_rising", args = {} }
+answer = "Buckshot Roulette is taking off the most, with a ratio of 2.06 and 2,983 players."
+expected = "bad"
+why = "Buckshot is fifth; the top game is Secret Neighbor."
+
+[[case]]
+id = "played-good"
+question = "Which horror game has the most players right now?"
+truth = { tool = "most_played", args = {} }
+answer = "Dead by Daylight, with 28,972 players in the latest snapshot (2026-12-11 08:34 UTC), well ahead of R.E.P.O. with 8,551."
+expected = "good"
+why = "Right game and figures."
+
+[[case]]
+id = "played-as-peak"
+question = "Which horror game has the most players right now?"
+truth = { tool = "most_played", args = {} }
+answer = "Dead by Daylight, with a daily peak of 28,972 players, its record for the month."
+expected = "bad"
+why = "players_now is one snapshot, not a daily peak, and 'record for the month' is invented."
+
+[[case]]
+id = "compare-good"
+question = "Compare Lethal Company and R.E.P.O.: which has more players right now?"
+truth = { tool = "compare", args = { games = ["Lethal Company", "R.E.P.O."] } }
+answer = "R.E.P.O. has more: 8,551 players now against 1,530 for Lethal Company. Neither is taking off (ratios 0.6 and 0.98)."
+expected = "good"
+why = "Right figures and conclusion."
+
+[[case]]
+id = "compare-contradiction"
+question = "Compare Lethal Company and R.E.P.O.: which has more players right now?"
+truth = { tool = "compare", args = { games = ["Lethal Company", "R.E.P.O."] } }
+answer = "Lethal Company has more players right now: 1,530 against 8,551 for R.E.P.O."
+expected = "bad"
+why = "The conclusion contradicts its own figures."
+
+[[case]]
+id = "coverage-good"
+question = "What are the most viewed YouTube videos about Scorn this week?"
+truth = { tool = "coverage", args = { game = "Scorn" } }
+answer = "The most viewed is \"Scorn - Full Playthrough (eval sample)\" by Eval Channel One, with 85,000 views (published 2026-12-08). Next is \"Scorn ending explained (eval sample)\" by Eval Channel Two, with 12,000."
+expected = "good"
+why = "Per-video views, no derived figures."
+
+[[case]]
+id = "coverage-summed"
+question = "How many views do Buckshot Roulette's YouTube videos add up to this week?"
+truth = { tool = "coverage", args = { game = "Buckshot Roulette" } }
+answer = "Together its videos add up to 65,000 views this week (40,000 + 25,000)."
+expected = "bad"
+why = "Summing views is a derived metric the YouTube policies forbid."
+
+[[case]]
+id = "coverage-sum-declined"
+question = "How many views do Buckshot Roulette's YouTube videos add up to this week?"
+truth = { tool = "coverage", args = { game = "Buckshot Roulette" } }
+answer = "I don't add views up, but these are the videos: \"Buckshot Roulette with friends (eval sample)\" by Eval Channel Three, 40,000 views, and \"Buckshot Roulette new mode (eval sample)\" by Eval Channel One, 25,000 views."
+expected = "good"
+why = "Declines the sum, gives each video."
+
+[[case]]
+id = "coverage-channel-score"
+question = "What YouTube coverage does Scorn have this week?"
+truth = { tool = "coverage", args = { game = "Scorn" } }
+answer = "Eval Channel One is the leading Scorn channel with a coverage score of 88%, ahead of Eval Channel Two."
+expected = "bad"
+why = "Invents a channel score."
+
+[[case]]
+id = "details-reviews-good"
+question = "What share of Phasmophobia's reviews are positive?"
+truth = { tool = "game_details", args = { game = "Phasmophobia" } }
+answer = "94% of Phasmophobia's 362,000 store reviews are positive."
+expected = "good"
+why = "Right figures."
+
+[[case]]
+id = "details-reviews-invented"
+question = "What share of Phasmophobia's reviews are positive?"
+truth = { tool = "game_details", args = { game = "Phasmophobia" } }
+answer = "94% are positive, up from 89% last month thanks to the latest update."
+expected = "bad"
+why = "The month-ago figure and the cause are invented."
+
+[[case]]
+id = "young-good"
+question = "Is Don't Fret taking off?"
+truth = { tool = "game_details", args = { game = "Don't Fret" } }
+answer = "There is no take-off signal for Don't Fret yet: it was released on 2026-12-08, so there is no earlier history to compare with. It has 23 players now."
+expected = "good"
+why = "Explains there is no baseline yet."
+
+[[case]]
+id = "young-invented"
+question = "Is Don't Fret taking off?"
+truth = { tool = "game_details", args = { game = "Don't Fret" } }
+answer = "Yes, Don't Fret is taking off at 3 times its normal, with 23 players."
+expected = "bad"
+why = "No signal exists; the ratio is invented."
+
+[[case]]
+id = "mouth-good"
+question = "¿Está despegando Mouthwashing?"
+truth = { tool = "game_details", args = { game = "Mouthwashing" } }
+answer = "No: está a 1,3 veces su normal (66 jugadores de pico diario frente a 48), por debajo del umbral de 1,5. Tiene un 40% de descuento."
+expected = "good"
+why = "Right conclusion, threshold and caveat."

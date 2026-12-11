@@ -1,0 +1,53 @@
+name: weekly
+
+# The weekly report: facts from the tools plus a short summary written by a local model
+# (Ollama as a service container, CPU only, no API key, no cost). Commits data/reports/<week>.json
+# and redeploys the site. If the model fails, the report ships without the summary.
+on:
+  schedule:
+    - cron: "41 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    services:
+      ollama:
+        image: ollama/ollama:latest
+        ports: ["11434:11434"]
+        env:
+          OLLAMA_CONTEXT_LENGTH: "8192"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked --no-dev
+      - name: Pull the model
+        continue-on-error: true
+        run: curl -sf --max-time 1200 http://localhost:11434/api/pull -d '{"model":"qwen3:8b","stream":false}'
+      - name: Write the report
+        id: report
+        shell: bash
+        run: uv run horror-radar weekly --profile ci 2>&1 | tee run.log
+      - name: Commit the report
+        id: commit
+        run: scripts/commit-data.sh "weekly report $(date -u +%G-W%V)"
+      - name: Redeploy the site
+        if: steps.commit.outputs.committed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run site.yml --ref main
+      - name: Open an alert issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: scripts/alert.sh weekly run.log

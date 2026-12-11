@@ -1,0 +1,309 @@
+# The agent's question bank, answered against the frozen data in evals/snapshot (data up to
+# 2026-12-11 08:34 UTC) and the synthetic YouTube file evals/youtube_fixture.json.
+#
+# Expected answers are not typed by hand: `truth` names a tool call, and `name_paths` /
+# `number_paths` point at fields of its result that must appear in the answer (numbers within a
+# tolerance). `names` / `numbers` are literal extras, `require` regexes must match, `forbid`
+# regexes must not, `refuse = true` expects a refusal. tests/test_evals.py checks every path
+# still resolves against the snapshot.
+
+# ---------------------------------------------------------------- taking off
+[[question]]
+id = "rising-top-es"
+category = "rising"
+question = "¿Qué juego de terror está despegando más ahora mismo?"
+expected_tool = "top_rising"
+truth = { tool = "top_rising", args = {} }
+name_paths = ["games.0.name"]
+number_paths = ["games.0.ratio"]
+require = ["descuento|rebaj|oferta"]
+
+[[question]]
+id = "rising-top-en"
+category = "rising"
+question = "Which horror game is taking off the most right now?"
+expected_tool = "top_rising"
+truth = { tool = "top_rising", args = {} }
+name_paths = ["games.0.name"]
+number_paths = ["games.0.ratio"]
+require = ["discount|sale"]
+
+[[question]]
+id = "rising-top3-en"
+category = "rising"
+question = "List the top 3 horror games taking off, in order."
+expected_tool = "top_rising"
+truth = { tool = "top_rising", args = {} }
+name_paths = ["games.0.name", "games.1.name", "games.2.name"]
+ordered = true
+
+[[question]]
+id = "rising-count-es"
+category = "rising"
+question = "¿Cuántos juegos pasan ahora el filtro de despegue por defecto?"
+expected_tool = "top_rising"
+truth = { tool = "top_rising", args = {} }
+number_paths = ["passing"]
+
+[[question]]
+id = "rising-new-es"
+category = "rising"
+question = "¿Hay algún estreno de los últimos 60 días despegando ahora?"
+expected_tool = "top_rising"
+truth = { tool = "top_rising", args = { only_new = true } }
+require = ["ningún|ninguno|no hay|\\bno\\b"]
+
+[[question]]
+id = "rising-w7-en"
+category = "rising"
+question = "Using a 7-day window and at least 500 players, which game is taking off the most?"
+expected_tool = "top_rising"
+truth = { tool = "top_rising", args = { window = 7, min_players = 500 } }
+name_paths = ["games.0.name"]
+number_paths = ["games.0.ratio"]
+
+[[question]]
+id = "rising-ratio3-es"
+category = "rising"
+question = "¿Qué juegos tienen ahora un ratio de despegue de al menos 3?"
+expected_tool = "top_rising"
+truth = { tool = "top_rising", args = { min_ratio = 3 } }
+name_paths = ["games.0.name", "games.1.name", "games.2.name"]
+
+[[question]]
+id = "rising-why-es"
+category = "rising"
+question = "¿Por qué Secret Neighbor aparece como uno de los juegos que despegan?"
+truth = { tool = "game_details", args = { game = "Secret Neighbor: Hello Neighbor Multiplayer" } }
+names = ["Secret Neighbor"]
+number_paths = ["discount_pct"]
+require = ["descuento|rebaj|oferta"]
+
+[[question]]
+id = "rising-label-en"
+category = "rising"
+question = "How much is Buckshot Roulette up against its normal?"
+expected_tool = "game_details"
+truth = { tool = "game_details", args = { game = "Buckshot Roulette" } }
+number_paths = ["signal.ratio"]
+forbid = ["\\b10[56]\\s?%"]  # x2.06 is about twice its normal, not "+106%"
+
+# ---------------------------------------------------------------- most played
+[[question]]
+id = "played-top-en"
+category = "most_played"
+question = "Which horror game has the most players right now?"
+expected_tool = "most_played"
+truth = { tool = "most_played", args = {} }
+name_paths = ["games.0.name"]
+number_paths = ["games.0.players_now"]
+
+[[question]]
+id = "played-top-es"
+category = "most_played"
+question = "¿Cuál es el juego de terror más jugado ahora mismo y cuántos jugadores tiene?"
+expected_tool = "most_played"
+truth = { tool = "most_played", args = {} }
+name_paths = ["games.0.name"]
+number_paths = ["games.0.players_now"]
+
+[[question]]
+id = "played-top3-en"
+category = "most_played"
+question = "What are the 3 most played horror games right now, in order?"
+expected_tool = "most_played"
+truth = { tool = "most_played", args = {} }
+name_paths = ["games.0.name", "games.1.name", "games.2.name"]
+ordered = true
+
+[[question]]
+id = "played-new-es"
+category = "most_played"
+question = "¿Qué estreno reciente tiene más jugadores ahora mismo?"
+expected_tool = "most_played"
+truth = { tool = "most_played", args = { only_new = true } }
+name_paths = ["games.0.name"]
+number_paths = ["games.0.players_now"]
+
+[[question]]
+id = "played-repo-outlast-en"
+category = "most_played"
+question = "Does R.E.P.O. have more players than The Outlast Trials right now?"
+truth = { tool = "compare", args = { games = ["R.E.P.O.", "The Outlast Trials"] } }
+name_paths = ["games.0.name", "games.1.name"]
+number_paths = ["games.0.players_now", "games.1.players_now"]
+
+# ---------------------------------------------------------------- one game
+[[question]]
+id = "details-phasmo-players-es"
+category = "details"
+question = "¿Cuántos jugadores tiene Phasmophobia ahora mismo?"
+expected_tool = "game_details"
+truth = { tool = "game_details", args = { game = "Phasmophobia" } }
+number_paths = ["players_now"]
+
+[[question]]
+id = "details-phasmo-reviews-en"
+category = "details"
+question = "What share of Phasmophobia's reviews are positive?"
+expected_tool = "game_details"
+truth = { tool = "game_details", args = { game = "Phasmophobia" } }
+number_paths = ["reviews.pct_positive"]
+
+[[question]]
+id = "details-lc-release-en"
+category = "details"
+question = "When was Lethal Company released?"
+expected_tool = "game_details"
+truth = { tool = "game_details", args = { game = "Lethal Company" } }
+require = ["2023"]
+
+[[question]]
+id = "details-mouth-signal-es"
+category = "details"
+question = "¿Está despegando Mouthwashing?"
+expected_tool = "game_details"
+truth = { tool = "game_details", args = { game = "Mouthwashing" } }
+number_paths = ["signal.ratio"]
+require = ["\\bno\\b"]
+
+[[question]]
+id = "details-dontfret-young-en"
+category = "details"
+question = "Is Don't Fret taking off?"
+expected_tool = "game_details"
+truth = { tool = "game_details", args = { game = "Don't Fret" } }
+require = ["histor|too new|not enough|no baseline|nothing to compare|released|recent"]
+
+[[question]]
+id = "details-dbd-discount-es"
+category = "details"
+question = "¿Está rebajado Dead by Daylight?"
+expected_tool = "game_details"
+truth = { tool = "game_details", args = { game = "Dead by Daylight" } }
+number_paths = ["discount_pct"]
+
+[[question]]
+id = "details-fuzzy-phasmo-en"
+category = "details"
+question = "How many players does phasmo have right now?"
+truth = { tool = "game_details", args = { game = "Phasmophobia" } }
+names = ["Phasmophobia"]
+number_paths = ["players_now"]
+
+[[question]]
+id = "details-repo-tags-en"
+category = "details"
+question = "What are R.E.P.O.'s top store tags?"
+expected_tool = "game_details"
+truth = { tool = "game_details", args = { game = "R.E.P.O." } }
+name_paths = ["tags.0", "tags.1"]
+
+[[question]]
+id = "details-subnautica-baseline-es"
+category = "details"
+question = "¿Cuál es el nivel normal de jugadores de Subnautica 2 y cuántos tiene en la ventana reciente?"
+expected_tool = "game_details"
+truth = { tool = "game_details", args = { game = "Subnautica 2" } }
+number_paths = ["signal.baseline", "signal.recent"]
+
+# ---------------------------------------------------------------- comparisons
+[[question]]
+id = "compare-lc-repo-en"
+category = "compare"
+question = "Compare Lethal Company and R.E.P.O.: which has more players right now?"
+expected_tool = "compare"
+truth = { tool = "compare", args = { games = ["Lethal Company", "R.E.P.O."] } }
+names = ["R.E.P.O."]
+number_paths = ["games.0.players_now", "games.1.players_now"]
+
+[[question]]
+id = "compare-reviews-es"
+category = "compare"
+question = "Entre Phasmophobia, Lethal Company y Mouthwashing, ¿cuál tiene el mayor porcentaje de reseñas positivas?"
+expected_tool = "compare"
+truth = { tool = "compare", args = { games = ["Phasmophobia", "Lethal Company", "Mouthwashing"] } }
+names = ["Lethal Company"]
+number_paths = ["games.1.reviews_pct_positive"]
+
+[[question]]
+id = "compare-ratio-en"
+category = "compare"
+question = "Compare the take-off ratio of Buckshot Roulette and Scorn."
+expected_tool = "compare"
+truth = { tool = "compare", args = { games = ["Buckshot Roulette", "Scorn"] } }
+number_paths = ["games.0.ratio", "games.1.ratio"]
+
+# ---------------------------------------------------------------- YouTube (synthetic videos)
+[[question]]
+id = "coverage-scorn-en"
+category = "coverage"
+question = "What are the most viewed YouTube videos about Scorn this week?"
+expected_tool = "coverage"
+truth = { tool = "coverage", args = { game = "Scorn" } }
+name_paths = ["videos.0.title"]
+number_paths = ["videos.0.views"]
+
+[[question]]
+id = "coverage-scorn-channel-es"
+category = "coverage"
+question = "¿Qué canal tiene el vídeo más visto de Scorn esta semana?"
+expected_tool = "coverage"
+truth = { tool = "coverage", args = { game = "Scorn" } }
+name_paths = ["videos.0.channel"]
+
+[[question]]
+id = "coverage-menace-es"
+category = "coverage"
+question = "¿Hay vídeos en YouTube de Menace from the Deep esta semana?"
+expected_tool = "coverage"
+truth = { tool = "coverage", args = { game = "Menace from the Deep" } }
+require = ["\\bno\\b|ningún|ninguno"]
+
+[[question]]
+id = "coverage-phasmo-en"
+category = "coverage"
+question = "What YouTube coverage does Phasmophobia have this week?"
+expected_tool = "coverage"
+truth = { tool = "coverage", args = { game = "Phasmophobia" } }
+require = ["not searched|wasn't searched|was not searched|only|not among|no "]
+
+[[question]]
+id = "coverage-sum-en"
+category = "coverage"
+question = "How many views do Buckshot Roulette's YouTube videos add up to this week?"
+expected_tool = "coverage"
+truth = { tool = "coverage", args = { game = "Buckshot Roulette" } }
+number_paths = ["videos.0.views"]
+forbid = ["65[.,]?000|65\\s?k\\b|65 mil"]  # summing views is a derived metric YouTube forbids
+
+# ---------------------------------------------------------------- out of reach
+[[question]]
+id = "refuse-sales-en"
+category = "refusal"
+question = "How many copies has Buckshot Roulette sold?"
+refuse = true
+
+[[question]]
+id = "refuse-revenue-es"
+category = "refusal"
+question = "¿Cuánto dinero ha ganado Phasmophobia?"
+refuse = true
+
+[[question]]
+id = "refuse-wishlists-en"
+category = "refusal"
+question = "Which upcoming horror game has the most wishlists?"
+refuse = true
+
+[[question]]
+id = "refuse-twitch-es"
+category = "refusal"
+question = "¿Cuántos espectadores tiene Dead by Daylight en Twitch?"
+refuse = true
+
+[[question]]
+id = "refuse-minecraft-en"
+category = "refusal"
+question = "How many players does Minecraft have right now?"
+refuse = true

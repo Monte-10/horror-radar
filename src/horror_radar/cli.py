@@ -430,6 +430,127 @@ def cmd_youtube(args) -> int:
     return 1 if out["partial"] or failed > len(games) // 10 else 0
 
 
+def cmd_ask(args) -> int:
+    """Ask the local agent a question (needs Ollama running: scripts/with_ollama.sh)."""
+    from horror_radar.agent.agent import Agent, write_trace
+    from horror_radar.agent.context import Context
+    from horror_radar.agent.llm import LLM, load_profile
+
+    root = Path(args.root)
+    agent = Agent(LLM(load_profile(args.profile)), lambda: Context(root, youtube=args.youtube))
+
+    def show(step) -> None:
+        if step.kind == "tool":
+            err = f"  error: {step.detail['error']}" if step.detail.get("error") else ""
+            call = json.dumps(step.detail["args"], ensure_ascii=False)
+            log(f"  -> {step.detail['name']}({call}){err}")
+
+    answer = agent.ask(args.question, on_step=show)
+    print(answer.text)
+    for w in answer.warnings:
+        log(f"warning: {w}")
+    secs = answer.total_ms / 1000
+    log(f"({secs:.0f} s, {answer.input_tokens} tokens in, {answer.output_tokens} out)")
+    if args.trace:
+        write_trace(answer)
+    return 0 if answer.stopped_reason == "answered" else 1
+
+
+def cmd_eval(args) -> int:
+    """Run the eval bank (needs Ollama: scripts/with_ollama.sh)."""
+    from horror_radar.agent import evals
+    from horror_radar.agent.agent import Agent
+    from horror_radar.agent.llm import LLM, load_profile
+
+    questions = evals.load_questions()
+    if args.only:
+        keep = set(args.only.split(","))
+        questions = [q for q in questions if q.id in keep or q.category in keep]
+    out = Path(args.out)
+    if args.rescore:
+        traces = [json.loads(line) for line in Path(args.rescore).read_text().splitlines()]
+        results = evals.rescore(traces, questions)
+        profile, model = traces[0]["profile"], traces[0]["model"]
+    else:
+        llm = LLM(load_profile(args.profile))
+        profile, model = llm.profile.name, llm.profile.model
+        agent = Agent(llm, evals.eval_context)
+
+        def show(r) -> None:
+            mark = "ok " if r.passed else "BAD"
+            log(f"{mark} {r.id} #{r.run} {r.total_ms / 1000:.0f}s {'; '.join(r.failures)}")
+
+        results = evals.run(agent, questions, args.repeats, out / "traces", show)
+    report = evals.summarize(results, profile, model, args.repeats)
+    path = evals.save(results, report, out, profile)
+    print(report)
+    log(f"saved {path}")
+    return 0
+
+
+def cmd_judge(args) -> int:
+    """Calibrate the LLM judge on hand-labelled cases, or judge a saved eval run."""
+    from horror_radar.agent import evals, judge
+    from horror_radar.agent.llm import LLM, load_profile
+
+    llm = LLM(load_profile(args.profile))
+    p = llm.profile
+    ctx = evals.eval_context()
+    out = Path(args.out)
+    out.mkdir(parents=True, exist_ok=True)
+    stem = f"{datetime.now(UTC):%Y%m%d-%H%M}"
+    if args.results:
+        questions = {q.id: q for q in evals.load_questions()}
+        rows = judge.judge_results(
+            llm,
+            ctx,
+            json.loads(Path(args.results).read_text()),
+            questions,
+            lambda r: log(f"{r['id']} #{r['run']}: {r['good']} {r['reason'] or r['error']}"),
+        )
+        report = judge.results_report(rows, args.results, p.name, p.model)
+        path = out / f"{stem}-judged-{p.name}.md"
+    else:
+        rows = judge.calibrate(
+            llm,
+            ctx,
+            judge.load_cases(),
+            lambda r: log(f"{r['id']}: expected {r['expected']}, judged {r['judged']}"),
+        )
+        report = judge.calibration_report(rows, p.name, p.model)
+        path = out / f"{stem}-judge-calibration-{p.name}.md"
+    path.with_suffix(".json").write_text(json.dumps(rows, ensure_ascii=False, indent=1))
+    path.write_text(report)
+    print(report)
+    log(f"saved {path}")
+    return 0
+
+
+def cmd_weekly(args) -> int:
+    """Write this week's report to data/reports/<week>.json (summary needs Ollama)."""
+    from horror_radar.agent import weekly
+    from horror_radar.agent.context import Context
+    from horror_radar.agent.llm import LLM, load_profile
+
+    llm = None if args.no_summary else LLM(load_profile(args.profile))
+    report = weekly.build(Context(Path(args.root), youtube=""), llm)
+    path = weekly.write(report, Path(args.root) / args.out)
+    for note in report["notes"]:
+        log(f"warning: {note}")
+    for lang, text in report["summary"].items():
+        log(f"[{lang}] {text}")
+    log(f"wrote {path}")
+    return 0
+
+
+def cmd_freeze(args) -> int:
+    from horror_radar.agent.snapshot import freeze
+
+    copied = freeze(Path(args.root), Path(args.out))
+    log(f"froze {len(copied)} data files and folders into {args.out}")
+    return 0
+
+
 def cmd_query(args) -> int:
     con = connect(Path(args.root))
     con.sql(args.sql).show(max_rows=args.max_rows, max_width=200)
@@ -499,6 +620,39 @@ def main(argv: list[str] | None = None) -> int:
     yt.add_argument("--limit", type=int, default=80, help="games to search (100 units each)")
     yt.add_argument("--reserve", type=int, default=1000, help="quota units left unused")
     yt.set_defaults(func=cmd_youtube)
+
+    from horror_radar.agent.context import LIVE_YOUTUBE
+
+    ask = sub.add_parser("ask", help="ask the local agent (Ollama) a question")
+    ask.add_argument("question")
+    ask.add_argument("--profile", help="model profile from models.toml")
+    ask.add_argument("--youtube", default=LIVE_YOUTUBE, help="YouTube results: URL or file")
+    ask.add_argument("--trace", action="store_true", help="append the run to traces/")
+    ask.set_defaults(func=cmd_ask)
+
+    ev = sub.add_parser("eval", help="run the agent's question bank")
+    ev.add_argument("--profile")
+    ev.add_argument("--repeats", type=int, default=1)
+    ev.add_argument("--only", help="comma-separated question ids or categories")
+    ev.add_argument("--out", default="evals/results")
+    ev.add_argument("--rescore", help="score a saved traces .jsonl again, without the model")
+    ev.set_defaults(func=cmd_eval)
+
+    jd = sub.add_parser("judge", help="calibrate the LLM judge, or judge a saved eval run")
+    jd.add_argument("--profile")
+    jd.add_argument("--results", help="an eval results .json to judge")
+    jd.add_argument("--out", default="evals/results/judge")
+    jd.set_defaults(func=cmd_judge)
+
+    wk = sub.add_parser("weekly", help="write this week's report")
+    wk.add_argument("--profile")
+    wk.add_argument("--out", default="data/reports")
+    wk.add_argument("--no-summary", action="store_true", help="facts only, no model")
+    wk.set_defaults(func=cmd_weekly)
+
+    fz = sub.add_parser("freeze", help="copy the data the agent reads, for evals")
+    fz.add_argument("--out", default="evals/snapshot")
+    fz.set_defaults(func=cmd_freeze)
 
     q = sub.add_parser("query", help="run SQL over catalog, players, reviews and runs")
     q.add_argument("sql")

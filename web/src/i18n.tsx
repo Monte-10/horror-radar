@@ -5,7 +5,7 @@ export type Lang = "es" | "en";
 const es = {
   appName: "Horror Radar",
   tagline: "El terror de Steam, vigilado cada 6 horas",
-  nav: { radar: "Radar", catalog: "Catálogo", method: "Cómo funciona" },
+  nav: { radar: "Radar", weekly: "Semanal", catalog: "Catálogo", method: "Cómo funciona" },
   theme: { toLight: "Cambiar a modo claro", toDark: "Cambiar a modo oscuro" },
   lang: { switchTo: "English", label: "Switch to English" },
   footer:
@@ -119,6 +119,26 @@ const es = {
     when: "Cuándo",
     notFound: "Este juego no está en el catálogo.",
   },
+  weekly: {
+    title: "Informe semanal",
+    none: "Todavía no hay informes semanales: el primero sale el lunes.",
+    range: (from: string, to: string, n: string) => `Del ${from} al ${to}, sobre ${n} juegos de terror de Steam.`,
+    archive: "Semanas anteriores",
+    otherLang: "Resumen solo disponible en inglés esta semana.",
+    byModel: (m: string) =>
+      `Resumen escrito por un modelo local (${m}) a partir de las listas de abajo; sus cifras se comprueban automáticamente contra los datos.`,
+    rising: "Despegando esta semana",
+    risingHint: (w: number, p: number, r: number, n: number) =>
+      `Pico diario medio de los últimos ${w} días frente a los mismos días de la semana antes (mínimo ${p} jugadores, ratio ${r}). ${n} juegos pasaban el filtro.`,
+    peaks: (recent: string, base: string) => `${recent} frente a ${base} de pico diario`,
+    newReleases: "Estrenos más jugados",
+    newReleasesHint: "Lanzados en los últimos 60 días, por jugadores en la última foto.",
+    mostPlayed: "Más jugados",
+    mostPlayedHint: "Jugadores simultáneos en la última foto.",
+    playing: (n: string) => `${n} jugando`,
+    footnote:
+      "El informe guarda solo datos de Steam. Los vídeos de YouTube de cada juego están en su página, con los datos del día (sus normas no permiten archivarlos).",
+  },
   method: {
     title: "Cómo funciona",
   },
@@ -134,7 +154,7 @@ export type Dict = typeof es;
 const en: Dict = {
   appName: "Horror Radar",
   tagline: "Steam horror, watched every 6 hours",
-  nav: { radar: "Radar", catalog: "Catalog", method: "How it works" },
+  nav: { radar: "Radar", weekly: "Weekly", catalog: "Catalog", method: "How it works" },
   theme: { toLight: "Switch to light mode", toDark: "Switch to dark mode" },
   lang: { switchTo: "Español", label: "Cambiar a español" },
   footer:
@@ -247,6 +267,26 @@ const en: Dict = {
     asChart: "Show as chart",
     when: "When",
     notFound: "This game is not in the catalog.",
+  },
+  weekly: {
+    title: "Weekly report",
+    none: "No weekly reports yet: the first comes out on Monday.",
+    range: (from: string, to: string, n: string) => `${from} to ${to}, across ${n} Steam horror games.`,
+    archive: "Earlier weeks",
+    otherLang: "Summary only available in Spanish this week.",
+    byModel: (m: string) =>
+      `Summary written by a local model (${m}) from the lists below; its figures are checked automatically against the data.`,
+    rising: "Taking off this week",
+    risingHint: (w: number, p: number, r: number, n: number) =>
+      `Mean daily peak over the last ${w} days against the same weekdays before (at least ${p} players, ratio ${r}). ${n} games passed the filter.`,
+    peaks: (recent: string, base: string) => `${recent} vs ${base} daily peak`,
+    newReleases: "Most played new releases",
+    newReleasesHint: "Released in the last 60 days, by players in the latest snapshot.",
+    mostPlayed: "Most played",
+    mostPlayedHint: "Concurrent players in the latest snapshot.",
+    playing: (n: string) => `${n} playing`,
+    footnote:
+      "The report keeps Steam data only. Each game's YouTube videos are on its page, with that day's data (YouTube's rules do not allow archiving them).",
   },
   method: {
     title: "How it works",

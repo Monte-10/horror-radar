@@ -7,7 +7,7 @@ horror catalog and commits the numbers to this repository (the
 [git-scraping](https://simonwillison.net/2020/Oct/9/git-scraping/) pattern). The history is
 plain Parquet and CSV, queryable with DuckDB, and costs nothing to run.
 
-Four phases; the first three are done:
+Four phases:
 
 1. **Catalog and collection**: which games count as horror, players every 6 h, review
    counts daily, alerts when a run breaks.
@@ -16,7 +16,9 @@ Four phases; the first three are done:
    lets you move the thresholds.
 3. **YouTube**: each day, the most-viewed videos of the last 7 days for the games taking off
    and the most-played new releases, shown next to each game so coverage gaps are visible.
-4. A local agent with tools over this data, evals, and a weekly report.
+4. **Agent**: a local model (Ollama, no API key, no cost) that answers questions with tools
+   over this data, measured with a question bank and an LLM judge, and a weekly report written
+   by the same model in GitHub Actions.
 
 ## How it works
 
@@ -66,6 +68,27 @@ committed: it is a workflow artifact that expires after 7 days, the site build p
 newest one, and the site shows YouTube's own values per video (no summed views, no counts, no
 channel rankings). The key is a repository secret, sent in a request header.
 
+**Agent.** `horror-radar ask "..."` sends a question to a local model (qwen3 8B through
+Ollama's OpenAI-compatible API) with six tools: `top_rising`, `most_played`, `game_details`,
+`compare`, `coverage` (YouTube) and `find_game`. Each tool result carries notes on what its
+figures mean, so the model calls a ratio a ratio and not a growth percentage. After the model
+answers, a grounding check looks for figures that appear in no tool result; the model gets one
+chance to fix them, and any left are flagged. The design comes from
+[football-analyst](https://github.com/Monte-10/football-analyst).
+
+**Evals.** A bank of questions answered against a frozen copy of the data
+([evals/](evals/README.md)). Expected names and figures are read from the snapshot through the
+tools, never typed by hand; regexes require caveats (a discount behind a jump) and forbid known
+mistakes (a ratio as a percentage, YouTube views added up). An LLM judge, calibrated on
+hand-labelled answers, grades what the exact checks cannot see.
+
+**Weekly report.** Every Monday (`weekly` workflow) the tools compute the week's lists: games
+taking off over 7 days, most-played new releases, most played. A model running on the Actions
+runner itself (Ollama as a service container, CPU only) writes a short summary in Spanish and
+English. The grounding check runs on it, and a summary with figures that are not in the lists
+is dropped (the report still ships, without it). Reports are committed to `data/reports/` and
+shown on the site; they hold Steam data only.
+
 **Alerts.** A run fails, and opens (or comments on) a GitHub issue labelled
 `collector-alert`, when more than 10% of the requests fail, when fewer than 70% of the usual
 number of games answer (compared with the median of the previous 8 runs), or when a catalog
@@ -102,6 +125,7 @@ cd web && npm install && npm run dev
 | `data/players/dt=YYYY-MM-DD/HHMM.parquet` | `ts, appid, players` (`players` is null when Steam has no count) | every 6 h |
 | `data/runs.csv` | one line per run: expected, answered, no data, failed, seconds | every run |
 | `data/backfill/steamcharts.parquet` | `ts, appid, players, kind`: SteamCharts history before our first snapshot | once |
+| `data/reports/YYYY-Www.json` | the weekly report: lists of the week and the model's summary (Steam data only) | weekly |
 
 From 2026-12-10 the review files also carry `discount` (the store's % off that day) and
 `steamspy_ccu` (SteamSpy's peak concurrent players the day before, for the few hundred games
@@ -141,7 +165,18 @@ uv run horror-radar rising                  # games taking off now, with the num
 uv run horror-radar rising --window 1 --min-players 200 --new
 uv run horror-radar backtest                # replay the signal over the last 30 days
 uv run horror-radar youtube                 # needs YOUTUBE_API_KEY (environment or .env)
+uv run horror-radar weekly --no-summary     # this week's report, lists only
 ```
+
+The agent needs [Ollama](https://ollama.com) and a model:
+
+```bash
+ollama pull qwen3:8b && ollama create qwen3-8b-16k -f ollama/qwen3-8b-16k.Modelfile
+scripts/with_ollama.sh uv run horror-radar ask "¿Qué juegos de terror están despegando?"
+scripts/with_ollama.sh uv run horror-radar eval            # the question bank, ~40 min
+```
+
+`scripts/with_ollama.sh` starts Ollama only for that command and stops it afterwards.
 
 ## Sources and attribution
 

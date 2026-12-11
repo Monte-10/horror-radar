@@ -47,7 +47,10 @@ export function Layout() {
             <NavLink to="/" end className={link}>
               {t.nav.radar}
             </NavLink>
-            <NavLink to="/catalog" className={link}>
+            <NavLink to="/weekly" className={link}>
+            {t.nav.weekly}
+          </NavLink>
+          <NavLink to="/catalog" className={link}>
               {t.nav.catalog}
             </NavLink>
             <NavLink to="/method" className={link}>

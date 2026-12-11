@@ -16,3 +16,5 @@ web/node_modules/
 web/dist/
 web/public/data/
 *.tsbuildinfo
+traces/
+evals/results/traces/

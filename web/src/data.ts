@@ -123,3 +123,37 @@ export const fmtDateTime = (epoch: number, lang: Lang) =>
 
 export const fmtDay = (epoch: number, lang: Lang) =>
   new Date(epoch * 1000).toLocaleDateString(locale(lang), { day: "numeric", month: "short" });
+
+/** A weekly report, as written by `horror-radar weekly` (Steam data only, never YouTube). */
+export type WeeklyGame = { rank: number; name: string; appid: number };
+export type Weekly = {
+  facts: {
+    week: string;
+    from: string;
+    to: string;
+    games_tracked: number;
+    rising: {
+      passing: number;
+      filter: { window_days: number; min_players: number; min_ratio: number };
+      games: (WeeklyGame & { ratio: number; recent: number; baseline: number; young: boolean; discount_pct?: number })[];
+    };
+    new_releases: (WeeklyGame & { release_date: string | null; players_now: number })[];
+    most_played: (WeeklyGame & { players_now: number })[];
+  };
+  summary: Partial<Record<Lang, string>>;
+  model: string | null;
+};
+export const useWeeklyIndex = () =>
+  useQuery({
+    queryKey: ["reports"],
+    queryFn: async () => {
+      const res = await fetch(`${DATA}/reports/index.json`);
+      return res.ok ? ((await res.json()) as string[]) : [];
+    },
+  });
+export const useWeekly = (week: string | undefined) =>
+  useQuery({
+    queryKey: ["report", week],
+    queryFn: () => getJson<Weekly>(`reports/${week}.json`),
+    enabled: !!week,
+  });

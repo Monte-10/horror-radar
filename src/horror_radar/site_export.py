@@ -232,4 +232,15 @@ def export_site(root: Path, out: Path) -> dict:
     for appid, data in per_game.items():
         _write(out / "games" / f"{appid}.json", data)
 
+    export_reports(root / "data" / "reports", out / "reports")
     return summary
+
+
+def export_reports(src: Path, out: Path) -> list[str]:
+    """Copy the weekly reports and write reports/index.json (newest week first)."""
+    weeks = sorted((p.stem for p in src.glob("*.json")), reverse=True) if src.exists() else []
+    out.mkdir(parents=True, exist_ok=True)
+    for week in weeks:
+        _write(out / f"{week}.json", json.loads((src / f"{week}.json").read_text()))
+    _write(out / "index.json", weeks)
+    return weeks
