@@ -1,0 +1,256 @@
+{
+ "facts": {
+  "week": "2026-W51",
+  "from": "2026-12-07",
+  "to": "2026-12-14",
+  "data_until": "2026-12-14T14:27Z",
+  "games_tracked": 4174,
+  "rising": {
+   "passing": 14,
+   "filter": {
+    "window_days": 7,
+    "min_players": 50,
+    "min_ratio": 1.5,
+    "only_new": false
+   },
+   "games": [
+    {
+     "rank": 1,
+     "name": "Secret Neighbor: Hello Neighbor Multiplayer",
+     "appid": 859570,
+     "ratio": 20.03,
+     "recent": 289,
+     "baseline": 5,
+     "young": false,
+     "discount_pct": 90
+    },
+    {
+     "rank": 2,
+     "name": "BioShock: Legacy Edition",
+     "appid": 409710,
+     "ratio": 7.86,
+     "recent": 2838,
+     "baseline": 352,
+     "young": false,
+     "discount_pct": 80
+    },
+    {
+     "rank": 3,
+     "name": "MAZEBOUND: Hunt, Gather, Run!",
+     "appid": 3616260,
+     "ratio": 3.51,
+     "recent": 67,
+     "baseline": 12,
+     "young": false,
+     "discount_pct": 40
+    },
+    {
+     "rank": 4,
+     "name": "Fat Chance",
+     "appid": 4891550,
+     "ratio": 3.46,
+     "recent": 80,
+     "baseline": 16,
+     "young": true
+    },
+    {
+     "rank": 5,
+     "name": "IAFT Fear Diagnosis",
+     "appid": 5349710,
+     "ratio": 2.6,
+     "recent": 58,
+     "baseline": 16,
+     "young": true
+    },
+    {
+     "rank": 6,
+     "name": "Inscryption",
+     "appid": 1092790,
+     "ratio": 2.2,
+     "recent": 2402,
+     "baseline": 1088,
+     "young": false,
+     "discount_pct": 75
+    },
+    {
+     "rank": 7,
+     "name": "Buckshot Roulette",
+     "appid": 2835570,
+     "ratio": 1.94,
+     "recent": 3246,
+     "baseline": 1668,
+     "young": false,
+     "discount_pct": 50
+    },
+    {
+     "rank": 8,
+     "name": "Into the Dead: Our Darkest Days",
+     "appid": 2239710,
+     "ratio": 1.83,
+     "recent": 1159,
+     "baseline": 629,
+     "young": false,
+     "discount_pct": 20
+    },
+    {
+     "rank": 9,
+     "name": "Pacify",
+     "appid": 967050,
+     "ratio": 1.83,
+     "recent": 205,
+     "baseline": 108,
+     "young": false
+    },
+    {
+     "rank": 10,
+     "name": "INSIDE",
+     "appid": 304430,
+     "ratio": 1.71,
+     "recent": 182,
+     "baseline": 102,
+     "young": false
+    }
+   ]
+  },
+  "new_releases": [
+   {
+    "rank": 1,
+    "name": "The Poker Saint",
+    "appid": 4413290,
+    "release_date": "2026-12-11",
+    "players_now": 407
+   },
+   {
+    "rank": 2,
+    "name": "The Story of Mikagoyama",
+    "appid": 4113190,
+    "release_date": "2026-12-10",
+    "players_now": 77
+   },
+   {
+    "rank": 3,
+    "name": "ZONE L.O.S.T.",
+    "appid": 4420660,
+    "release_date": "2026-11-05",
+    "players_now": 57
+   },
+   {
+    "rank": 4,
+    "name": "Rest in Order: Cozy Tomb Tidy Up",
+    "appid": 5433010,
+    "release_date": "2026-12-11",
+    "players_now": 34
+   },
+   {
+    "rank": 5,
+    "name": "履歴死ョ",
+    "appid": 5113930,
+    "release_date": "2026-12-09",
+    "players_now": 15
+   },
+   {
+    "rank": 6,
+    "name": "Seven Nights Ghost 2",
+    "appid": 4426010,
+    "release_date": "2026-12-09",
+    "players_now": 14
+   },
+   {
+    "rank": 7,
+    "name": "Sweetie's Motel",
+    "appid": 5553140,
+    "release_date": "2026-12-10",
+    "players_now": 13
+   },
+   {
+    "rank": 8,
+    "name": "MECCHA HORROR",
+    "appid": 5006850,
+    "release_date": "2026-11-14",
+    "players_now": 12
+   },
+   {
+    "rank": 9,
+    "name": "絶望ショッピング ZETSUBO SHOPPING",
+    "appid": 5214360,
+    "release_date": "2026-12-01",
+    "players_now": 11
+   },
+   {
+    "rank": 10,
+    "name": "Capsule Hotel | カプセルホテル",
+    "appid": 5591340,
+    "release_date": "2026-12-10",
+    "players_now": 10
+   }
+  ],
+  "most_played": [
+   {
+    "rank": 1,
+    "name": "Dead by Daylight",
+    "appid": 381210,
+    "players_now": 51129
+   },
+   {
+    "rank": 2,
+    "name": "R.E.P.O.",
+    "appid": 3241660,
+    "players_now": 26407
+   },
+   {
+    "rank": 3,
+    "name": "The Outlast Trials",
+    "appid": 1304930,
+    "players_now": 15796
+   },
+   {
+    "rank": 4,
+    "name": "Resident Evil 4",
+    "appid": 2050650,
+    "players_now": 13629
+   },
+   {
+    "rank": 5,
+    "name": "Phasmophobia",
+    "appid": 739630,
+    "players_now": 12313
+   },
+   {
+    "rank": 6,
+    "name": "Dying Light",
+    "appid": 239140,
+    "players_now": 11950
+   },
+   {
+    "rank": 7,
+    "name": "Abyssal Lapidary",
+    "appid": 3797790,
+    "players_now": 11283
+   },
+   {
+    "rank": 8,
+    "name": "Escape the Backrooms",
+    "appid": 1943950,
+    "players_now": 10864
+   },
+   {
+    "rank": 9,
+    "name": "Barotrauma",
+    "appid": 602960,
+    "players_now": 8732
+   },
+   {
+    "rank": 10,
+    "name": "Subnautica 2",
+    "appid": 1962700,
+    "players_now": 7061
+   }
+  ]
+ },
+ "summary": {
+  "es": "Secret Neighbor: Hello Neighbor Multiplayer lidera con unas 20 veces su nivel normal, seguido de BioShock: Legacy Edition con unas 7,9 veces su nivel normal y MAZEBOUND: Hunt, Gather, Run! con unas 3,5 veces su nivel normal, todos rebajados significativamente. Los estrenos más jugados incluyen The Poker Saint con 407 jugadores, The Story of Mikagoyama con 77 y ZONE L.O.S.T. con 57. Los más jugados en general son Dead by Daylight con 51.129 jugadores, R.E.P.O. con 26.407 y The Outlast Trials con 15.796.",
+  "en": "Secret Neighbor: Hello Neighbor Multiplayer saw a massive surge, reaching about 20 times its normal peak with 289 players, while BioShock: Legacy Edition spiked to about 7.9 times its normal with 2,838 players, both on sale. The most played new releases include The Poker Saint with 407 players, The Story of Mikagoyama with 77 players, and ZONE L.O.S.T. with 57 players. Dead by Daylight leads overall with 51,129 players, followed by R.E.P.O. at 26,407 and The Outlast Trials at 15,796."
+ },
+ "model": "qwen3:8b",
+ "notes": []
+}
