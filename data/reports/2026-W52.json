@@ -1,0 +1,259 @@
+{
+ "facts": {
+  "week": "2026-W52",
+  "from": "2026-12-14",
+  "to": "2026-12-21",
+  "data_until": "2026-12-21T10:50Z",
+  "games_tracked": 4198,
+  "rising": {
+   "passing": 49,
+   "filter": {
+    "window_days": 7,
+    "min_players": 50,
+    "min_ratio": 1.5,
+    "only_new": false
+   },
+   "games": [
+    {
+     "rank": 1,
+     "name": "Secret Neighbor: Hello Neighbor Multiplayer",
+     "appid": 859570,
+     "ratio": 5.9,
+     "recent": 769,
+     "baseline": 122,
+     "young": false,
+     "discount_pct": 90
+    },
+    {
+     "rank": 2,
+     "name": "Shadow Corridor 2 雨ノ四葩",
+     "appid": 2310700,
+     "ratio": 5.69,
+     "recent": 225,
+     "baseline": 31,
+     "young": false,
+     "discount_pct": 20
+    },
+    {
+     "rank": 3,
+     "name": "Remothered: Tormented Fathers",
+     "appid": 633360,
+     "ratio": 4.27,
+     "recent": 99,
+     "baseline": 15,
+     "young": false
+    },
+    {
+     "rank": 4,
+     "name": "Escape the Backrooms",
+     "appid": 1943950,
+     "ratio": 3.61,
+     "recent": 14561,
+     "baseline": 4024,
+     "young": false,
+     "discount_pct": 30
+    },
+    {
+     "rank": 5,
+     "name": "BioShock: Legacy Edition",
+     "appid": 409710,
+     "ratio": 3.08,
+     "recent": 4944,
+     "baseline": 1598,
+     "young": false,
+     "discount_pct": 80
+    },
+    {
+     "rank": 6,
+     "name": "REANIMAL",
+     "appid": 2129530,
+     "ratio": 3.07,
+     "recent": 1232,
+     "baseline": 395,
+     "young": false,
+     "discount_pct": 30
+    },
+    {
+     "rank": 7,
+     "name": "Inscryption",
+     "appid": 1092790,
+     "ratio": 2.87,
+     "recent": 4362,
+     "baseline": 1514,
+     "young": false,
+     "discount_pct": 75
+    },
+    {
+     "rank": 8,
+     "name": "Money for Girls: Amortized",
+     "appid": 4833450,
+     "ratio": 2.8,
+     "recent": 117,
+     "baseline": 35,
+     "young": false,
+     "discount_pct": 20
+    },
+    {
+     "rank": 9,
+     "name": "Paper Dolls: Original / 纸人",
+     "appid": 1051310,
+     "ratio": 2.79,
+     "recent": 64,
+     "baseline": 16,
+     "young": false,
+     "discount_pct": 93
+    },
+    {
+     "rank": 10,
+     "name": "CRYO",
+     "appid": 2564910,
+     "ratio": 2.79,
+     "recent": 198,
+     "baseline": 65,
+     "young": false,
+     "discount_pct": 45
+    }
+   ]
+  },
+  "new_releases": [
+   {
+    "rank": 1,
+    "name": "The Poker Saint",
+    "appid": 4413290,
+    "release_date": "2026-12-11",
+    "players_now": 41
+   },
+   {
+    "rank": 2,
+    "name": "Sweetie's Motel",
+    "appid": 5553140,
+    "release_date": "2026-12-10",
+    "players_now": 20
+   },
+   {
+    "rank": 3,
+    "name": "The Story of Mikagoyama",
+    "appid": 4113190,
+    "release_date": "2026-12-10",
+    "players_now": 16
+   },
+   {
+    "rank": 4,
+    "name": "Sanitarium Enhanced",
+    "appid": 4980620,
+    "release_date": "2026-12-15",
+    "players_now": 13
+   },
+   {
+    "rank": 5,
+    "name": "Rest in Order: Cozy Tomb Tidy Up",
+    "appid": 5433010,
+    "release_date": "2026-12-11",
+    "players_now": 13
+   },
+   {
+    "rank": 6,
+    "name": "ZONE L.O.S.T.",
+    "appid": 4420660,
+    "release_date": "2026-11-05",
+    "players_now": 12
+   },
+   {
+    "rank": 7,
+    "name": "Sombie",
+    "appid": 3651370,
+    "release_date": "2026-11-26",
+    "players_now": 8
+   },
+   {
+    "rank": 8,
+    "name": "履歴死ョ",
+    "appid": 5113930,
+    "release_date": "2026-12-09",
+    "players_now": 7
+   },
+   {
+    "rank": 9,
+    "name": "絶望ショッピング ZETSUBO SHOPPING",
+    "appid": 5214360,
+    "release_date": "2026-12-01",
+    "players_now": 7
+   },
+   {
+    "rank": 10,
+    "name": "That Which Remains",
+    "appid": 3166230,
+    "release_date": "2026-10-27",
+    "players_now": 4
+   }
+  ],
+  "most_played": [
+   {
+    "rank": 1,
+    "name": "Dead by Daylight",
+    "appid": 381210,
+    "players_now": 28655
+   },
+   {
+    "rank": 2,
+    "name": "Sons Of The Forest",
+    "appid": 1326470,
+    "players_now": 11744
+   },
+   {
+    "rank": 3,
+    "name": "R.E.P.O.",
+    "appid": 3241660,
+    "players_now": 10998
+   },
+   {
+    "rank": 4,
+    "name": "Resident Evil 4",
+    "appid": 2050650,
+    "players_now": 9144
+   },
+   {
+    "rank": 5,
+    "name": "Dying Light",
+    "appid": 239140,
+    "players_now": 7305
+   },
+   {
+    "rank": 6,
+    "name": "The Outlast Trials",
+    "appid": 1304930,
+    "players_now": 6236
+   },
+   {
+    "rank": 7,
+    "name": "Abyssal Lapidary",
+    "appid": 3797790,
+    "players_now": 5981
+   },
+   {
+    "rank": 8,
+    "name": "Phasmophobia",
+    "appid": 739630,
+    "players_now": 5832
+   },
+   {
+    "rank": 9,
+    "name": "Escape the Backrooms",
+    "appid": 1943950,
+    "players_now": 5809
+   },
+   {
+    "rank": 10,
+    "name": "The Forest",
+    "appid": 242760,
+    "players_now": 4966
+   }
+  ]
+ },
+ "summary": {
+  "es": "Secret Neighbor: Hello Neighbor Multiplayer lidera con unas 5,9 veces su nivel normal (de 122 a 769 jugadores), seguido por Shadow Corridor 2 雨ノ四葩 con unas 5,7 veces su nivel normal (de 31 a 225 jugadores) y Remothered: Tormented Fathers con unas 4,3 veces su nivel normal (de 15 a 99 jugadores); ambos primeros están rebajados significativamente. Los estrenos más jugados incluyen The Poker Saint con 41 jugadores, Sweetie's Motel con 20 y The Story of Mikagoyama con 16. Los más jugados en general son Dead by Daylight con 28.655 jugadores, Sons Of The Forest con 11.744 y R.E.P.O. con 10.998.",
+  "en": "Secret Neighbor: Hello Neighbor Multiplayer saw a surge with about 5.9 times its normal peak players, rising from 122 to 769, while Shadow Corridor 2 雨ノ四葩 jumped about 5.7 times its normal, from 31 to 225, and Escape the Backrooms spiked about 3.6 times its normal, from 4,024 to 14,561, with several of these games on sale. The most played new releases include The Poker Saint with 41 players, Sweetie's Motel with 20 players, and The Story of Mikagoyama with 16 players. Dead by Daylight leads overall with 28,655 players, followed by Sons Of The Forest with 11,744 and R.E.P.O. with 10,998."
+ },
+ "model": "qwen3:8b",
+ "notes": []
+}
