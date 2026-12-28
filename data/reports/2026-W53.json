@@ -1,0 +1,260 @@
+{
+ "facts": {
+  "week": "2026-W53",
+  "from": "2026-12-21",
+  "to": "2026-12-28",
+  "data_until": "2026-12-28T09:56Z",
+  "games_tracked": 4122,
+  "rising": {
+   "passing": 95,
+   "filter": {
+    "window_days": 7,
+    "min_players": 50,
+    "min_ratio": 1.5,
+    "only_new": false
+   },
+   "games": [
+    {
+     "rank": 1,
+     "name": "We Gotta Go",
+     "appid": 3967470,
+     "ratio": 10.2,
+     "recent": 167,
+     "baseline": 7,
+     "young": false,
+     "discount_pct": 60
+    },
+    {
+     "rank": 2,
+     "name": "CRYO",
+     "appid": 2564910,
+     "ratio": 7.39,
+     "recent": 1029,
+     "baseline": 131,
+     "young": false,
+     "discount_pct": 45
+    },
+    {
+     "rank": 3,
+     "name": "VERGE:Lost chapter",
+     "appid": 400740,
+     "ratio": 6.47,
+     "recent": 164,
+     "baseline": 17,
+     "young": false,
+     "discount_pct": 51
+    },
+    {
+     "rank": 4,
+     "name": "Decay: The Mare",
+     "appid": 323720,
+     "ratio": 4.1,
+     "recent": 254,
+     "baseline": 54,
+     "young": false,
+     "discount_pct": 84
+    },
+    {
+     "rank": 5,
+     "name": "Tattletail",
+     "appid": 568090,
+     "ratio": 3.08,
+     "recent": 74,
+     "baseline": 17,
+     "young": false,
+     "discount_pct": 50
+    },
+    {
+     "rank": 6,
+     "name": "The Callisto Protocol™",
+     "appid": 1544020,
+     "ratio": 3.02,
+     "recent": 331,
+     "baseline": 103,
+     "young": false,
+     "discount_pct": 90
+    },
+    {
+     "rank": 7,
+     "name": "Dead Space™ 3",
+     "appid": 1238060,
+     "ratio": 2.86,
+     "recent": 712,
+     "baseline": 243,
+     "young": false,
+     "discount_pct": 90
+    },
+    {
+     "rank": 8,
+     "name": "KLETKA",
+     "appid": 1699480,
+     "ratio": 2.81,
+     "recent": 621,
+     "baseline": 214,
+     "young": false,
+     "discount_pct": 60
+    },
+    {
+     "rank": 9,
+     "name": "Sons Of The Forest",
+     "appid": 1326470,
+     "ratio": 2.68,
+     "recent": 23530,
+     "baseline": 8767,
+     "young": false,
+     "discount_pct": 73
+    },
+    {
+     "rank": 10,
+     "name": "Five Nights at Freddy's: Secret of the Mimic",
+     "appid": 2215390,
+     "ratio": 2.65,
+     "recent": 162,
+     "baseline": 55,
+     "young": false,
+     "discount_pct": 50
+    }
+   ]
+  },
+  "new_releases": [
+   {
+    "rank": 1,
+    "name": "ZONE L.O.S.T.",
+    "appid": 4420660,
+    "release_date": "2026-11-05",
+    "players_now": 23
+   },
+   {
+    "rank": 2,
+    "name": "The Poker Saint",
+    "appid": 4413290,
+    "release_date": "2026-12-11",
+    "players_now": 21
+   },
+   {
+    "rank": 3,
+    "name": "Sanitarium Enhanced",
+    "appid": 4980620,
+    "release_date": "2026-12-15",
+    "players_now": 14
+   },
+   {
+    "rank": 4,
+    "name": "Sweetie's Motel",
+    "appid": 5553140,
+    "release_date": "2026-12-10",
+    "players_now": 8
+   },
+   {
+    "rank": 5,
+    "name": "Feierabend",
+    "appid": 5668070,
+    "release_date": "2026-12-18",
+    "players_now": 7
+   },
+   {
+    "rank": 6,
+    "name": "Sombie",
+    "appid": 3651370,
+    "release_date": "2026-11-26",
+    "players_now": 6
+   },
+   {
+    "rank": 7,
+    "name": "The Story of Mikagoyama",
+    "appid": 4113190,
+    "release_date": "2026-12-10",
+    "players_now": 6
+   },
+   {
+    "rank": 8,
+    "name": "PAWN SHIFT",
+    "appid": 5030960,
+    "release_date": "2026-12-26",
+    "players_now": 5
+   },
+   {
+    "rank": 9,
+    "name": "Kakushigami | 隠し神",
+    "appid": 5676970,
+    "release_date": "2026-12-24",
+    "players_now": 4
+   },
+   {
+    "rank": 10,
+    "name": "10 calls",
+    "appid": 3954930,
+    "release_date": "2026-12-15",
+    "players_now": 3
+   }
+  ],
+  "most_played": [
+   {
+    "rank": 1,
+    "name": "Dead by Daylight",
+    "appid": 381210,
+    "players_now": 30580
+   },
+   {
+    "rank": 2,
+    "name": "Sons Of The Forest",
+    "appid": 1326470,
+    "players_now": 13170
+   },
+   {
+    "rank": 3,
+    "name": "R.E.P.O.",
+    "appid": 3241660,
+    "players_now": 11006
+   },
+   {
+    "rank": 4,
+    "name": "Resident Evil 4",
+    "appid": 2050650,
+    "players_now": 9329
+   },
+   {
+    "rank": 5,
+    "name": "Dying Light",
+    "appid": 239140,
+    "players_now": 6803
+   },
+   {
+    "rank": 6,
+    "name": "The Outlast Trials",
+    "appid": 1304930,
+    "players_now": 5914
+   },
+   {
+    "rank": 7,
+    "name": "Phasmophobia",
+    "appid": 739630,
+    "players_now": 5476
+   },
+   {
+    "rank": 8,
+    "name": "The Forest",
+    "appid": 242760,
+    "players_now": 5415
+   },
+   {
+    "rank": 9,
+    "name": "Escape the Backrooms",
+    "appid": 1943950,
+    "players_now": 4658
+   },
+   {
+    "rank": 10,
+    "name": "Resident Evil Requiem",
+    "appid": 3764200,
+    "players_now": 4528
+   }
+  ]
+ },
+ "summary": {
+  "es": "We Gotta Go lidera con unas 10,2 veces su nivel normal (de 7 a 167 jugadores), seguido de CRYO con 7,4 veces su nivel normal (de 131 a 1.029 jugadores) y VERGE:Lost chapter con 6,5 veces su nivel normal (de 17 a 164 jugadores), todos rebajados significativamente, lo que podría estar relacionado con su subida. Los estrenos más jugados incluyen ZONE L.O.S.T. con 23 jugadores, The Poker Saint con 21 y Sanitarium Enhanced con 14. Los más jugados en general son Dead by Daylight con 30.580 jugadores, Sons Of The Forest con 13.170 y R.E.P.O. con 11.006.",
+  "en": "We Gotta Go saw a massive surge with about 10.2 times its normal peak players, jumping from 7 to 167, while CRYO and VERGE:Lost chapter also spiked significantly, reaching 1,029 and 164 players respectively, all on sale. The most played new releases are ZONE L.O.S.T., The Poker Saint, and Sanitarium Enhanced, with 23, 21, and 14 players respectively. Dead by Daylight leads overall with 30,580 players, followed by Sons Of The Forest and R.E.P.O."
+ },
+ "model": "qwen3:8b",
+ "notes": []
+}
